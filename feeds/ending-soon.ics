@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Free cloud offers ending
 BEGIN:VEVENT
 UID:b44309882558097e@free-cloud-tracker
-DTSTAMP:20261209T012131Z
+DTSTAMP:20261209T051438Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Vercel: ends - Muse Ember 1.1 is free on Vercel AI Gateway through December 15\, then standard billing.
 URL:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free
@@ -18,7 +18,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0496450af7f4d469@free-cloud-tracker
-DTSTAMP:20261209T012131Z
+DTSTAMP:20261209T051438Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Meta: ends - Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15.
 URL:https://research.meta.ai/blog/muse-ember-1-1
@@ -31,7 +31,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe75674f16c5f6a8@free-cloud-tracker
-DTSTAMP:20261209T012131Z
+DTSTAMP:20261209T051438Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Val Town: ends - Val Town is shutting down
 URL:https://www.val.town/pricing
