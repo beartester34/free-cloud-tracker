@@ -47,7 +47,7 @@
   "provider": "AWS",
   "type": "credits",
   "what": "$100 signup credit plus up to $100 earned by exploring key services; Free plan lasts up to 6 months.",
-  "card": "unknown",
+  "card": "conditional",
   "catch": "New customers only; Free plan closes after 6 months or when credits run out, whichever comes first; access limited to select services.",
   "checked": "2026-12-08",
   "source": "https://aws.amazon.com/free/",
@@ -55,14 +55,15 @@
   "what_formal": "$100 credit at signup + up to $100 more for trying key services, over 6 months",
   "catch_formal": "Credits run up to 6 months",
   "offer_kind": "credits_once",
-  "card_note": "",
+  "card_note": "AWS says most new customers don't need one, but it may ask for a card to verify your identity (many people do get asked)",
   "commercial_use": "unknown",
   "reset_period": "one-time",
   "ends": null,
   "subcategory": "cloud infrastructure",
   "hosting": "hosted",
-  "card_source": "page",
-  "rechecked": "2026-12-09"
+  "card_source": "https://aws.amazon.com/free/free-tier-faqs/",
+  "rechecked": "2026-12-09",
+  "card_proof": "A payment method isn't required to sign up for most new customers. In some cases, we may request additional information, such as a payment method, to verify your identity."
  },
  {
   "provider": "Azure",
