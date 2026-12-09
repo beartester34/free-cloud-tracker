@@ -72,10 +72,57 @@ Oracle has the biggest always-free tier of any big cloud. You get two small VMs,
 
 ## Gotchas
 
-- **Idle servers get reclaimed.** Oracle can take back an Always Free server if, over 7 days, 95th-percentile CPU is under 20%, network is under 20% and (Arm only) memory is under 20%. A server that sits doing nothing can disappear.
+- **Idle servers can get reclaimed** (free accounts). Oracle can take back an Always Free server if, over 7 days, 95th-percentile CPU is under 20%, network is under 20% and (Arm only) memory is under 20%. A server that sits doing nothing can disappear.
 - **Home region only.** Free block storage and the free MySQL system only count in your home region, the one you picked at sign-up.
 - **Port 25 is blocked.** You can't send email straight out on port 25 without asking Oracle for an exception. Use the free Email Delivery service instead.
 - **Disk decides your server count.** 200 GB of free disk and a 47 GB minimum boot disk means at most 4 servers, fewer if you give any of them a bigger disk.
+
+## Upgrade to Pay As You Go (and lock it so it can't bill you)
+
+Upgrading a free account to Pay As You Go is the move most people miss. Your Always Free stuff stays free. Oracle's docs say it doesn't charge for Always Free resources after you upgrade, only for use above the free limits.
+
+**What you get from upgrading:**
+
+- **Better odds of getting the Arm server.** Oracle's docs point to upgrading when you hit "out of host capacity", because paid accounts get access to more compute.
+- **Less risk of losing your servers.** Oracle's 2023 reclaim emails said idle Always Free servers are reclaimed "from Always Free customers only" (quoted on Oracle's community forum). And free accounts idle for 30+ days can be suspended (Oracle FAQ).
+- **Real support.** Pay As You Go accounts can open support tickets. Free-only accounts get the forums.
+
+**The catch:** a paid account *can* bill you. So lock it down the same day.
+
+### 1. Cap it with a quota
+
+Governance & Administration → Quota Policies → create one at the root. This stops anyone (you, a script, a leaked key) from creating anything bigger than the free shapes. Swap in your home region:
+
+```text
+zero compute-core quotas in tenancy
+zero compute-memory quotas in tenancy
+zero block-storage quotas in tenancy
+set compute-core quota standard-a1-core-count to 2 in tenancy where request.region = <your-home-region>
+set compute-core quota standard-a1-core-regional-count to 2 in tenancy where request.region = <your-home-region>
+set compute-memory quota standard-a1-memory-count to 12 in tenancy where request.region = <your-home-region>
+set compute-memory quota standard-a1-memory-regional-count to 12 in tenancy where request.region = <your-home-region>
+set compute-core quota standard-e2-micro-core-count to 2 in tenancy where request.region = <your-home-region>
+set block-storage quota total-storage-gb to 200 in tenancy where request.region = <your-home-region>
+set block-storage quota volume-count to 4 in tenancy where request.region = <your-home-region>
+```
+
+That allows exactly the free servers (2 Arm OCPUs / 12 GB, 2 AMD micros) and 200 GB of disk in your home region, and nothing anywhere else.
+
+### 2. Add a $1 budget alarm
+
+Billing & Cost Management → Budgets → monthly budget of **1** on the root compartment, with an alert rule that emails you on the first cent of actual spend. It's an alarm, not a cap: it won't stop anything, but it tells you the moment something costs money. The quota doesn't cover databases or load balancers, so this is your net for those.
+
+### 3. Check it's really locked
+
+From Cloud Shell (the `>_` icon in the console):
+
+```bash
+T=$OCI_TENANCY   # Cloud Shell sets this. Elsewhere: your tenancy OCID from Profile → Tenancy
+oci limits quota list --compartment-id "$T" --all --query 'data[].name'
+oci budgets budget budget list --compartment-id "$T" --all --query 'data[].{name:"display-name",amount:amount}'
+```
+
+You should see your quota policy and a budget with amount 1. Then try to create something outside the free shapes. It should fail with a quota error.
 
 ## When you go past free
 
