@@ -6,6 +6,6 @@ Whole setups you can run for $0, built only from free tiers in this repo. Limits
 
 - **[API + database + file storage, all on Cloudflare](api-db-storage-cloudflare.md)**: Cloudflare Workers + Cloudflare D1 + Cloudflare R2
 - **[Full-stack web app with logins and email](full-stack-app.md)**: Netlify + Supabase + Resend + Sentry
-- **[An always-on Linux server you control](always-on-server.md)**: Oracle Cloud + UptimeRobot + Grafana Cloud (card: Oracle Cloud)
+- **[An always-on Linux server you control](always-on-server.md)**: Oracle Cloud + UptimeRobot + Grafana Cloud
 - **[AI app with search over your own data](ai-app.md)**: Google Gemini API + Cloudflare Workers AI + Qdrant Cloud + Cloudflare Workers
-- **[Next.js SaaS starter](nextjs-saas.md)**: Vercel + Neon + Clerk + Resend
+- **[Next.js personal prototype](nextjs-prototype.md)**: Vercel + Neon + Clerk + Resend

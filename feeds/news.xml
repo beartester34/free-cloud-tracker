@@ -5,6 +5,7 @@
 <link rel="self" href="https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/news.xml"/>
 <id>https://github.com/beartester34/free-cloud-tracker/feeds/news</id>
 <updated>2026-12-09T00:00:00Z</updated>
+<author><name>free-cloud-tracker</name></author>
 <entry>
 <title>Oracle Cloud: Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote.</title>
 <link href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm"/>

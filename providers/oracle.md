@@ -91,7 +91,7 @@ Upgrading a free account to Pay As You Go is the move most people miss. Your Alw
 
 ### 1. Cap it with a quota
 
-Governance & Administration → Quota Policies → create one at the root. This stops anyone (you, a script, a leaked key) from creating anything bigger than the free shapes. Swap in your home region:
+Governance & Administration → Quota Policies → create one at the root. This blocks you, a script or a leaked key from creating Arm/AMD servers or disks beyond the free shapes. It doesn't cover everything (see below), so it isn't a promise of a $0 bill. Swap in your home region:
 
 ```text
 zero compute-core quotas in tenancy
@@ -106,7 +106,7 @@ set block-storage quota total-storage-gb to 200 in tenancy where request.region 
 set block-storage quota volume-count to 4 in tenancy where request.region = <your-home-region>
 ```
 
-This caps servers at the free shapes (2 Arm OCPUs / 12 GB, 2 AMD micros) in your home region. Two limits to know: it covers servers and disks only (databases, load balancers and storage buckets aren't capped by these lines), and Oracle counts the disk lines per availability domain, so in a region with several domains each one gets its own 200 GB. The budget alarm below is your backstop for both.
+This caps servers at the free shapes (2 Arm OCPUs / 12 GB, 2 AMD micros) in your home region. Two limits to know: it covers servers and disks only (databases, load balancers and storage buckets aren't capped by these lines), and Oracle applies the disk lines per availability domain, so in a region with three domains the line above allows up to 200 GB in *each*. If your region has more than one domain, add `request.ad` conditions so the domains you use add up to 200 GB at most (e.g. 200 in the one you use, 0 in the rest; [quota syntax](https://docs.oracle.com/en-us/iaas/Content/Quotas/Concepts/quota_policy_syntax.htm)), then check the result with `oci limits quota list`. The budget alarm below only warns you; it doesn't stop spending.
 
 ### 2. Add a $1 budget alarm
 
@@ -126,7 +126,7 @@ You should see your quota policy and a budget with amount 1. Then try to create 
 
 ### 4. Grab the Arm server
 
-Getting the free Arm server usually means fighting "Out of host capacity". [**oracle-arm-grabber**](../tools/oracle-arm-grabber/) keeps trying for you, never goes past the free limits, and hardens each server on first boot.
+Getting the free Arm server usually means fighting "Out of host capacity". [**oracle-arm-grabber**](../tools/oracle-arm-grabber/) keeps trying for you, re-counts your Arm servers and disks before every launch so it won't launch past the free limits it can see, and hardens each server on first boot. Use it together with the quota and budget above.
 
 ## When you go past free
 

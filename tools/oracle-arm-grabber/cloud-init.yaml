@@ -12,7 +12,7 @@ packages:
   - unattended-upgrades
 
 write_files:
-  - path: /etc/ssh/sshd_config.d/99-safe-public-ssh-hardening.conf
+  - path: /etc/ssh/sshd_config.d/00-safe-public-ssh-hardening.conf  # 00-: sshd keeps the FIRST value it reads, so this must sort before 50-cloud-init.conf
     permissions: '0644'
     content: |
       PermitRootLogin no
@@ -79,7 +79,19 @@ runcmd:
   # /run/sshd only exists once ssh has started (socket-activated on 24.04); create it so sshd -t/-T work
   - [sh, -c, 'mkdir -p /run/sshd; sshd -t && { systemctl reload ssh || true; }']
   - systemctl enable --now unattended-upgrades
-  # Proof file, checked later over SSH.
-  - [sh, -c, 'mkdir -p /run/sshd; { date -u; ufw status verbose; fail2ban-client status sshd; sshd -T | grep -E "^(passwordauthentication|permitrootlogin|pubkeyauthentication) "; } > /var/log/arm-firstboot.done 2>&1; true']
+  # Proof: the success file is written ONLY if every check passes; otherwise a FAILED file says what's wrong.
+  - - sh
+    - -c
+    - |
+      mkdir -p /run/sshd; R=/var/log/arm-firstboot; rm -f $R.done $R.FAILED
+      T=$(sshd -T 2>/dev/null); bad=""
+      echo "$T" | grep -qx "passwordauthentication no" || bad="$bad password-login"
+      echo "$T" | grep -qx "permitrootlogin no" || bad="$bad root-login"
+      echo "$T" | grep -qx "kbdinteractiveauthentication no" || bad="$bad kbd-interactive"
+      ufw status | grep -q "^Status: active" || bad="$bad ufw-off"
+      fail2ban-client status sshd >/dev/null 2>&1 || bad="$bad fail2ban-sshd-off"
+      systemctl is-enabled unattended-upgrades >/dev/null 2>&1 || bad="$bad auto-updates-off"
+      { date -u; ufw status verbose; fail2ban-client status sshd; echo "$T" | grep -E "^(passwordauthentication|permitrootlogin|pubkeyauthentication|kbdinteractiveauthentication) "; } > $R.log 2>&1
+      if [ -z "$bad" ]; then cp $R.log $R.done; else echo "FAILED:$bad" | tee $R.FAILED >> $R.log; fi
 
 final_message: "first-boot setup finished after $UPTIME seconds"

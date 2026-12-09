@@ -4,13 +4,15 @@
 
 **Good for:** Bots, cron jobs, self-hosted apps, anything that needs a real VM.
 
-| Part | Provider | Free amount | Watch out for | Card |
-|:--|:--|:--|:--|:--:|
-| Server | **[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)** | Always Free: 2 AMD micro VMs (1 GB each); Arm A1: up to 2 OCPUs/12 GB total; 200 GB block; US$300 for 30 days | Arm: 1,500 OCPU hours a month (2 OCPUs), not 4 OCPU / 24 GB. Idle instances can be reclaimed | 💳 Yes |
-| Uptime alerts | **[UptimeRobot](https://uptimerobot.com/pricing/)** | Free: 50 monitors, 5-minute checks, HTTP/port/ping and keywords, basic status pages; no card needed | 5 integrations only; no API, UDP, DNS, SSL/domain-expiration or location-specific monitoring | ✅ No |
-| Metrics and logs | **[Grafana Cloud](https://grafana.com/pricing/)** | Free tier includes 10k active metric series/month, 50 GB logs/month, 500 virtual user hours/month | Limits vary by service; extra usage may be pay-as-you-go | ✅ No |
+| Part | Provider | Free amount | Watch out for | Card | Commercial use |
+|:--|:--|:--|:--|:--:|:--:|
+| Server | **[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)** | 2 AMD micro VMs (1 GB each); Arm: 1,500 OCPU-hours and 9,000 GB-hours/month (2 OCPUs/12 GB); 200 GB combined boot/block storage. | Compute and block storage must be in the home region; capacity may be unavailable; idle compute instances may be reclaimed. | — not stated | — not stated |
+| Uptime alerts | **[UptimeRobot](https://uptimerobot.com/pricing/)** | 50 monitors with 5-minute checks; HTTP, port, ping and keyword monitoring; 1 basic status page; 3-month data retention. | Only 5 integrations; no notify or login seats; monthly email reports only for the first 3 months. | ✅ No | ✅ Yes |
+| Metrics and logs | **[Grafana Cloud](https://grafana.com/pricing/)** | Monthly: 10k active metric series; 50 GB each of logs, traces and profiles ingested; 500 virtual user hours; 3 active visualization users. | Free plan has usage limits and 14-day telemetry retention; pay-as-you-go overages require Pro, starting at $19/month plus usage. | ✅ No | ✅ Yes |
 
-**Card needed:** Oracle Cloud.
+**Card needed:** none of these say a card is required (not stated by: Oracle Cloud).
+
+**When you outgrow it:** each provider's own page (linked) says what happens past the free limit: some stop the service, some start billing. Check that before you put real users on it.
 
 **What runs out first:** check the *Watch out for* column; the tightest daily or monthly cap sets your ceiling.
 

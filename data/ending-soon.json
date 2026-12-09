@@ -12,6 +12,24 @@
   "url": "https://research.meta.ai/blog/muse-ember-1-1"
  },
  {
+  "date": "2026-12-31",
+  "provider": "IBM Cloud",
+  "what": "40+ always-free Lite products; USD 200 credit valid for 30 days for first-time Pay-as-you-go accounts.",
+  "url": "https://www.ibm.com/cloud/free"
+ },
+ {
+  "date": "2026-12-31",
+  "provider": "Pinecone",
+  "what": "Starter: 2 GB storage, 2M write units/month, 1M read units/month, 1 GB egress/month; Standard trial: $300 credits for 3 weeks.",
+  "url": "https://www.pinecone.io/pricing/"
+ },
+ {
+  "date": "2026-12-31",
+  "provider": "Unkey",
+  "what": "150,000 billable operations/month, 1,000 API keys, 7-day request logs, 30-day audit logs; separate $5 first-month Compute credit.",
+  "url": "https://www.unkey.com/docs/platform/billing/plans"
+ },
+ {
   "date": "2027-01-10",
   "provider": "Val Town",
   "what": "Val Town is shutting down",

@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """oracle-arm-grabber: keep trying to launch Oracle Cloud Always Free Arm servers
-(VM.Standard.A1.Flex) until they land, without ever going past the free limits.
+(VM.Standard.A1.Flex) until they land, while counting your Arm usage so it doesn't launch past the free limits.
 
-Hard caps, re-counted at start, every 15 min, and after anything but a plain capacity miss:
+What it can and can't do: it counts what it can see right before every launch. It can't stop another person,
+script or console click from creating resources at the same time, and it is not a billing cap. Use the quotas
+and budget in providers/oracle.md as the real backstop.
+
+Caps checked right before every launch:
   * all live A1 servers together stay within 2 OCPU / 12 GB (the Always Free allowance)
   * boot + block volumes + the new boot disk stay within 200 GB
 
 Exit codes: 0 = goal reached | 3 = fatal, don't restart | anything else = crash (let systemd restart it)
 Run with --dry-run first: it checks everything and launches nothing.
 """
-import argparse, base64, datetime as dt, hashlib, json, os, random, sqlite3, sys, time, urllib.request, uuid
+import argparse, base64, datetime as dt, fcntl, hashlib, json, os, random, sqlite3, sys, time, urllib.request, uuid
 
 import oci
 from oci._vendor import requests
@@ -112,20 +116,39 @@ def db():
         id INTEGER PRIMARY KEY, ts_utc TEXT, hour_local INTEGER, name TEXT, result TEXT,
         status INTEGER, code TEXT, message TEXT, latency_ms INTEGER, interval_s REAL)""")
     con.execute("CREATE TABLE IF NOT EXISTS pending(id INTEGER PRIMARY KEY CHECK (id=1), name TEXT, token TEXT, ts_utc TEXT)")
+    cols = [r[1] for r in con.execute("PRAGMA table_info(pending)")]
+    if "request" not in cols:
+        con.execute("ALTER TABLE pending ADD COLUMN request TEXT")
     con.commit()
     return con
 
 
-def load_pending(con):
-    row = con.execute("SELECT name, token FROM pending WHERE id=1").fetchone()
-    return (row[0], row[1]) if row else None
+TOKEN_TTL_S = 23 * 3600   # Oracle keeps a retry token for 24 h; after that a retry is a NEW request
 
 
-def save_pending(con, p):
-    """A launch whose outcome is unknown survives restarts, so the retry reuses the SAME token."""
+def load_pending(con, request):
+    """Reuse a saved token only for the SAME request, and only while Oracle still remembers it."""
+    row = con.execute("SELECT name, token, ts_utc, request FROM pending WHERE id=1").fetchone()
+    if not row:
+        return None
+    name, token, ts, req = row
+    age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ts)).total_seconds() if ts else 1e9
+    if req != request or age > TOKEN_TTL_S:
+        log(f"dropping saved launch token for {name} ({'request changed' if req != request else 'older than 23 h'}); "
+            "live servers are re-counted before any new launch")
+        save_pending(con, None)
+        return None
+    return name, token
+
+
+def save_pending(con, p, request=None):
+    """A launch whose outcome is unknown survives restarts, so the retry reuses the SAME token.
+    The first save time is kept, so the 24 h token lifetime is measured from the first attempt."""
     if p:
-        con.execute("INSERT OR REPLACE INTO pending(id,name,token,ts_utc) VALUES(1,?,?,?)",
-                    (p[0], p[1], dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")))
+        row = con.execute("SELECT token, ts_utc FROM pending WHERE id=1").fetchone()
+        ts = row[1] if row and row[0] == p[1] else dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+        con.execute("INSERT OR REPLACE INTO pending(id,name,token,ts_utc,request) VALUES(1,?,?,?,?)",
+                    (p[0], p[1], ts, request))
     else:
         con.execute("DELETE FROM pending WHERE id=1")
     con.commit()
@@ -198,7 +221,10 @@ class Cloud:
                 raise Fatal(f"region {self.region} is not your home region {regions[home_key]}; "
                             "Always Free servers only count in the home region")
         except oci.exceptions.ServiceError as e:
-            log(f"WARNING: couldn't confirm the home region ({e.status} {e.code}); make sure {self.region} is your home region")
+            raise Fatal(f"couldn't confirm the home region ({e.status} {e.code}); refusing to launch. "
+                        "The policy needs 'inspect tenancies' (or run from an admin profile once to check)")
+        if not regions.get(home_key):
+            raise Fatal(f"couldn't map home region key {home_key}; refusing to launch")
         self.ads = [x.name for x in self.ident.list_availability_domains(self.ten).data]
         self.ad = a.ad or self.ads[0]
         self.subnet_id = a.subnet
@@ -332,6 +358,8 @@ def dry_run(a):
     log(f"subnet: {sub.display_name} {sub.cidr_block} | image: {img.display_name} | ssh keys: {len(keys.splitlines())}")
     if action == "goal":
         log("decision: GOAL ALREADY REACHED -> would exit 0, launch nothing")
+    elif action == "wait":
+        log("decision: a server is still starting -> would wait and re-check, launch nothing")
     else:
         o, m, s = info["after"]
         log(f"decision: WOULD LAUNCH {info['name']} ({a.ocpus} OCPU / {a.memory} GB, {BOOT_GB} GB boot) "
@@ -340,19 +368,31 @@ def dry_run(a):
     log("DRY RUN done, nothing launched")
 
 
+def single_instance():
+    """Two grabbers on one machine would both count the same free room and both launch."""
+    f = open(os.path.join(HERE, ".grabber.lock"), "w")
+    try:
+        fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        raise Fatal("another grabber is already running from this folder")
+    return f
+
+
 def main_loop(a):
+    lock = single_instance()  # noqa: F841 (held for the life of the process)
     con, cloud = db(), Cloud(a)
     keys = ssh_keys(a.ssh_key)
     ud, ud_sha, _ = user_data()
+    request = json.dumps([cloud.ten, cloud.region, cloud.ad, SHAPE, a.ocpus, a.memory, BOOT_GB, a.name_prefix, ud_sha])
     log(f"started region={cloud.region} ad={cloud.ad} goal={a.count}x {a.ocpus}/{a.memory} setup#{ud_sha}")
     log(stats_text(con))
-    backoff429, pending, last_stats = 0, load_pending(con), time.time()
+    backoff429, pending, last_stats = 0, load_pending(con, request), time.time()
     if pending:
         log(f"found an unconfirmed launch of {pending[0]} from a previous run; will re-check before retrying")
     last_plan, last_plan_t, need_recount = None, 0.0, True
     while True:
         sleep_for, name, t0 = None, "-", None
-        recount = need_recount or last_plan is None or time.time() - last_plan_t >= RECOUNT_S
+        recount = True   # always re-count right before a launch: something else may have created servers
         need_recount = True
         try:
             if recount:
@@ -376,7 +416,7 @@ def main_loop(a):
                 save_pending(con, None)
             token = pending[1] if pending and pending[0] == name else uuid.uuid4().hex
             pending = (name, token)
-            save_pending(con, pending)   # written BEFORE the call: a crash mid-launch keeps the token
+            save_pending(con, pending, request)   # written BEFORE the call: a crash mid-launch keeps the token
             subnet, image = cloud.lookup()
             t0 = time.time()
             try:
