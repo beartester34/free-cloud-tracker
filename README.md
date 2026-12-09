@@ -15,7 +15,7 @@
 
 <p align="center"><a href="#whats-new">What's new</a> · <a href="#free-tiers-and-credits">Free tiers</a> · <a href="#vps-prices">VPS prices</a> · <a href="#use-the-data">Use the data</a> · <a href="https://cloud.bearbuilds.dev">Website</a></p>
 
-**Full breakdowns:** [Oracle](providers/oracle.md)
+<p align="center">[💸 $0 stacks](stacks/README.md) · [🪦 Free tier graveyard](graveyard.md) · [📡 RSS feed](https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/news.xml) · [📅 Ending-soon calendar](https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/ending-soon.ics) · Full breakdowns: [Oracle](providers/oracle.md)</p>
 
 ## What's new
 
@@ -29,6 +29,16 @@
 | 4&nbsp;Dec | **[Railway](https://railway.com/changelog/2026-12-04-free-plan-5-dollars)** | Free plan raised from $1 to $5 of usage a month, no credit card; existing free workspaces moved automatically | — |
 
 <sub>Older stuff: <a href="data/news/"><code>data/news/</code></a></sub>
+
+## Ending soon
+
+| Ends | Provider | What |
+|:--|:--|:--|
+| **15&nbsp;Dec** | [Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing. |
+| **15&nbsp;Dec** | [Meta](https://research.meta.ai/blog/muse-ember-1-1) | Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15. |
+| **10&nbsp;Jan&nbsp;2027** | [Val Town](https://www.val.town/pricing) | Val Town is shutting down |
+
+<sub>Add these to your calendar: <a href="https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/ending-soon.ics"><code>ending-soon.ics</code></a> (reminds you 3 days before).</sub>
 
 ## Free tiers and credits
 
@@ -269,6 +279,8 @@ It's all plain JSON. Grab it for your own bots, sites or spreadsheets.
 | [`data/free/free-tiers.json`](data/free/free-tiers.json) | Free tiers and credits, with card rule, catch, source and check date |
 | [`data/vps/*.json`](data/vps/) | Every VPS plan per provider: vCPU, RAM, disk, traffic, price, source |
 | [`data/news/*.jsonl`](data/news/) | New free offers, cuts and changes, one per line, with the official link |
+| [`data/changes.jsonl`](data/changes.jsonl) | Every change to a free tier, before and after, dated |
+| [`feeds/`](feeds/) | Atom and JSON feeds of new offers, plus an `.ics` calendar of offers ending soon |
 | [`data/meta.json`](data/meta.json) | Build date and counts |
 
 ```bash

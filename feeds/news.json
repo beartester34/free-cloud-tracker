@@ -1,0 +1,68 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "free-cloud-tracker: new free tiers, credits and cuts",
+ "home_page_url": "https://github.com/beartester34/free-cloud-tracker",
+ "feed_url": "https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/news.json",
+ "items": [
+  {
+   "id": "64fcb5424e95830c",
+   "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
+   "title": "Oracle Cloud: Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote.",
+   "content_text": "Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote.",
+   "date_published": "2026-12-09T00:00:00Z",
+   "tags": [
+    "correction"
+   ]
+  },
+  {
+   "id": "41b34e7f35031989",
+   "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+   "title": "Vercel: Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing.",
+   "content_text": "Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing. Ends 2026-12-15.",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "credits_promo"
+   ]
+  },
+  {
+   "id": "195782b9f610b64b",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "title": "Meta: Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15.",
+   "content_text": "Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15. Ends 2026-12-15.",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "credits_promo"
+   ]
+  },
+  {
+   "id": "70b2d5b1dd46d675",
+   "url": "https://supabase.com/builderday",
+   "title": "Supabase: Builder Day on Dec 10 in 14 cities; prizes include Supabase credits.",
+   "content_text": "Builder Day on Dec 10 in 14 cities; prizes include Supabase credits. Ends 2026-12-10.",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "contest"
+   ]
+  },
+  {
+   "id": "da4743a85d2c903d",
+   "url": "https://developers.cloudflare.com/r2/pricing/",
+   "title": "Cloudflare: R2 Standard storage goes from $0.015 to $0.0185 per GB-month: from 1 Jan 2027 for new subscriptions, 15 Mar 2027 for existing ones. Free 10 GB and free egress stay.",
+   "content_text": "R2 Standard storage goes from $0.015 to $0.0185 per GB-month: from 1 Jan 2027 for new subscriptions, 15 Mar 2027 for existing ones. Free 10 GB and free egress stay.",
+   "date_published": "2026-12-08T00:00:00Z",
+   "tags": [
+    "free_tier_changed"
+   ]
+  },
+  {
+   "id": "7770f7f1b33a8caa",
+   "url": "https://railway.com/changelog/2026-12-04-free-plan-5-dollars",
+   "title": "Railway: Free plan raised from $1 to $5 of usage a month, no credit card; existing free workspaces moved automatically",
+   "content_text": "Free plan raised from $1 to $5 of usage a month, no credit card; existing free workspaces moved automatically",
+   "date_published": "2026-12-04T00:00:00Z",
+   "tags": [
+    "free_tier_changed"
+   ]
+  }
+ ]
+}

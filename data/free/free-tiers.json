@@ -405,7 +405,9 @@
   "card_source": "https://docs.val.town/llms-full.txt",
   "card_proof": "There is a generous free plan, and no credit card required.",
   "what_formal": "Free plan: 100,000 runs/day, unlimited public vals, 15-minute cron intervals, 1-minute run time, 3-day log retention, and more.",
-  "catch_formal": "No custom domains; Val Town is shutting down on January 10, 2027."
+  "catch_formal": "No custom domains; Val Town is shutting down on January 10, 2027.",
+  "ends": "2027-01-10",
+  "ends_what": "Val Town is shutting down"
  },
  {
   "provider": "Leapcell",

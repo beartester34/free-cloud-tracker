@@ -1,0 +1,20 @@
+[
+ {
+  "date": "2026-12-15",
+  "provider": "Vercel",
+  "what": "Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing.",
+  "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free"
+ },
+ {
+  "date": "2026-12-15",
+  "provider": "Meta",
+  "what": "Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15.",
+  "url": "https://research.meta.ai/blog/muse-ember-1-1"
+ },
+ {
+  "date": "2027-01-10",
+  "provider": "Val Town",
+  "what": "Val Town is shutting down",
+  "url": "https://www.val.town/pricing"
+ }
+]

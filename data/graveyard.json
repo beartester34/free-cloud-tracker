@@ -1,0 +1,26 @@
+[
+ {
+  "provider": "Heroku",
+  "what_ended": "Free dynos, free Heroku Postgres (hobby-dev) and free Heroku Data for Redis",
+  "ended_on": "2022-11-28",
+  "source": "https://devcenter.heroku.com/changelog-items/2502"
+ },
+ {
+  "provider": "PlanetScale",
+  "what_ended": "Hobby (free) plan retired",
+  "ended_on": "2024-04-08",
+  "source": "https://planetscale.com/changelog/hobby-deprecated"
+ },
+ {
+  "provider": "Glitch",
+  "what_ended": "Project hosting ended (the free way to run apps on Glitch)",
+  "ended_on": "2025-07",
+  "source": "https://blog.glitch.com/post/goodbye-glitch"
+ },
+ {
+  "provider": "Railway",
+  "what_ended": "Free Starter plan with monthly credits became a one-time Trial (a free plan came back later: now $5 a month)",
+  "ended_on": "2023-08",
+  "source": "https://blog.railway.com/p/pricing-and-plans-migration-guide-2023"
+ }
+]
