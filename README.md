@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--09-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
-  <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-81-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-80-0b0b0b?style=flat-square" alt=""></a>
   <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-361-0b0b0b?style=flat-square" alt=""></a>
-  <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-64-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-63-0b0b0b?style=flat-square" alt=""></a>
   <a href="#use-the-data"><img src="https://img.shields.io/badge/data-JSON-0b0b0b?style=flat-square" alt=""></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-0b0b0b?style=flat-square" alt=""></a>
 </p>
@@ -40,7 +40,7 @@
 | Provider | What you get | Watch out for | Card |
 |:--|:--|:--|:--:|
 | **[Alibaba Cloud](https://www.alibabacloud.com/free)**<br><sub>always free · credits</sub> | 80+ free-tier products; ECS $90 credits for 3 months; free Model Studio tokens for 400+ models; more trials/quotas | ECS: eligible new computing-product users; add payment method. Free tier generally needs first use | 💳&nbsp;Yes |
-| **[AWS](https://aws.amazon.com/free/)**<br><sub>credits</sub> | $100 credit at signup, up to $100 more for trying key services, over 6 months | Credits last up to 6 months | ✅&nbsp;No |
+| **[AWS](https://aws.amazon.com/free/)**<br><sub>credits</sub> | $100 credit at signup, up to $100 more for trying key services, over 6 months | Credits last up to 6 months | — |
 | **[Azure](https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account)**<br><sub>trial · always free</sub> | 30-day free trial; 20+ services free for 12 months for new customers; 65+ always-free services | 12-month offers are only for new customers | 💳&nbsp;Yes |
 | **[Civo](https://www.civo.com/pricing)**<br><sub>credits</sub> | $250 free credit for the first month you sign up | New customers only; valid for the first month after signup | ✅&nbsp;No |
 | **[Google Cloud](https://cloud.google.com/free)**<br><sub>always free · credits</sub> | 1 e2-micro VM per month, 5 GB-months storage and more; $300 credit for new customers | No charges until you upgrade | 💳&nbsp;Yes |
@@ -61,11 +61,11 @@
 | **[Firebase](https://firebase.google.com/pricing)**<br><sub>always free · credits</sub> | Spark has no-cost usage limits; eligible Blaze upgrades get $300 free credit | $300 credit needs an eligible upgrade to Blaze | ✅&nbsp;No |
 | **[Fly.io](https://docs.fly.io/about/free-trial)**<br><sub>always free</sub> | With a card: $5 every month, incl. a Developer Managed Postgres. Without a card: $1 one-time for 7 days | Use up $5: auto-switch to Pay As You Go; the whole month is billed from the first cent, not just extra | 💳&nbsp;Yes |
 | **[Leapcell](https://leapcell.io/pricing)**<br><sub>always free</sub> | Hobby: $0 per seat/month; 20 projects, 100,000 serverless invocations/month, 3 GB-hours/month, 1 free PostgreSQL DB | Usage quotas apply; going over may cost extra | — |
-| **[Netlify](https://www.netlify.com/pricing/)**<br><sub>always free</sub> | Free plan, $0 forever | — | ✅&nbsp;No |
+| **[Netlify](https://www.netlify.com/pricing/)**<br><sub>always free</sub> | Free plan, $0 forever | — | — |
 | **[Nhost](https://nhost.io/pricing)**<br><sub>always free</sub> | Starter is free forever: 1 project, 1 GB database, 1 GB storage, 5 GB egress and listed platform features | 1 project max; pauses after 1 week of inactivity | ✅&nbsp;No |
 | **[Northflank](https://northflank.com/pricing)**<br><sub>always free</sub> | Free Sandbox: 2 services, 2 jobs, 1 database; up to $20/month Cloud resources; 1 BYOC cluster up to 12 vCPU/48 GB | Valid payment method needed; your cloud provider bills BYOC infrastructure | 💳&nbsp;Yes |
 | **[Railway](https://railway.com/pricing)**<br><sub>always free · trial</sub> | Free: $5 every month (up from $1 on 4 Dec 2026); 1 vCPU / 0.5 GB per service. Trial: $5 one-time for 30 days | Free services sleep after 5-10 min with no outbound traffic | ✅&nbsp;No |
-| **[Render](https://render.com/pricing)**<br><sub>always free</sub> | Run a small full-stack app free: web services, Key Value, Postgres, static sites | — | ✅&nbsp;No |
+| **[Render](https://render.com/docs/free)**<br><sub>always free</sub> | Free web services (750 hours a month per workspace), free Postgres (1 GB), Key Value and static sites | Web services sleep after 15 min idle (~1 min to wake) and lose local files. Free Postgres expires 30 days after creation | ✅&nbsp;No |
 | **[Val Town](https://www.val.town/pricing)**<br><sub>always free</sub> | Free: 100,000 runs/day, unlimited public vals, 15-minute cron, 1-minute runtime, 3-day logs and more | No custom domains; Val Town shuts down on January 10, 2027 | ✅&nbsp;No |
 | **[Vercel](https://vercel.com/pricing)**<br><sub>always free</sub> | Free Hobby plan for personal projects | Hobby usage is capped; free accounts can't buy extra usage | — |
 | **[Zeabur](https://zeabur.com/pricing)**<br><sub>trial</sub> | Free plan ($0); new users get a 14-day free trial of Dev or Pro | Trial is for Dev or Pro; no free trial for Team | ✅&nbsp;No |
@@ -83,7 +83,7 @@
 | **[Pinecone](https://www.pinecone.io/pricing/)**<br><sub>always free · credits</sub> | Free Starter: monthly allowances. Eligible Starter/Builder organizations: Standard trial, 3 weeks, $300 credits | Starter/Builder usage capped; overages blocked until reset or upgrade. Credits are for Standard trial | — |
 | **[Prisma Postgres](https://www.prisma.io/pricing)**<br><sub>always free</sub> | Free forever: 200k database operations, 2 GB storage, 1M Compute requests, 360 GB-hours memory monthly | Also 4 vCPU-hours and 10 GB outbound bandwidth monthly. Production apps within Free limits; no backups | ✅&nbsp;No |
 | **[Qdrant Cloud](https://qdrant.tech/pricing/)**<br><sub>always free</sub> | Free forever: single-node cluster, 0.5 vCPU, 1GB RAM, 4GB disk; free inference on Qdrant-hosted models | Single-node only, 1GB RAM and 4GB disk; meant for testing and prototypes | ✅&nbsp;No |
-| **[Redis Cloud](https://redis.io/pricing/)**<br><sub>always free · credits</sub> | Free: up to 30 MB, one database. Pro: first $200 free | Free caps at 30 MB and one database; Pro has a $200/month minimum | ✅&nbsp;No |
+| **[Redis Cloud](https://redis.io/pricing/)**<br><sub>always free · credits</sub> | Free: up to 30 MB, one database. Pro: first $200 free | Free caps at 30 MB and one database; Pro has a $200/month minimum | — |
 | **[Supabase](https://supabase.com/pricing)**<br><sub>always free</sub> | Free plan with 2 active projects | Free projects pause after 1 week of inactivity | — |
 | **[Turso](https://turso.tech/pricing)**<br><sub>always free</sub> | Free plan | — | ✅&nbsp;No |
 | **[Upstash Redis](https://upstash.com/pricing)**<br><sub>always free</sub> | 1 free database, 10,000 commands/sec max, 100 MB max record | Aimed at prototypes and hobby projects | ✅&nbsp;No |
@@ -103,7 +103,7 @@
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/platform/pricing/)**<br><sub>always free</sub> | 10,000 Neurons per day free; resets daily at 00:00 UTC | Over 10,000 Neurons per day needs Workers Paid | ✅&nbsp;No |
 | **[Cohere](https://cohere.com/pricing)**<br><sub>always free</sub> | Free API calls with a Trial API key; rate limits apply, no production or commercial use | Trial calls are rate limited; no production or commercial use | — |
 | **[Google Gemini API](https://ai.google.dev/gemini-api/docs/pricing)**<br><sub>always free</sub> | Free input/output tokens on certain models; Google AI Studio access. Some models have free daily usage caps | Model access and usage are limited; free-tier content may help improve Google products | — |
-| **[Hugging Face](https://huggingface.co/pricing)**<br><sub>always free</sub> | Free HF Hub account; CPU Basic Spaces and ZeroGPU hardware listed as FREE | The listed $2 monthly inference credits come with paid PRO | ✅&nbsp;No |
+| **[Hugging Face](https://huggingface.co/pricing)**<br><sub>always free</sub> | Free HF Hub account; CPU Basic Spaces and ZeroGPU hardware listed as FREE | The listed $2 monthly inference credits come with paid PRO | — |
 | **[Together AI](https://www.together.ai/pricing)**<br><sub>always free</sub> | Ternary Bonsai 27B serverless inference lists free input and output | Free pricing is for Ternary Bonsai 27B; no usage limits stated | — |
 
 ### 🛠️ Code & CI
@@ -121,7 +121,7 @@
 | Provider | What you get | Watch out for | Card |
 |:--|:--|:--|:--:|
 | **[Axiom](https://axiom.co/pricing)**<br><sub>always free</sub> | Free permanently: Personal plan, 500 GB/mo data loading compute, 10 GB-hours query compute, 25 GB storage | 30-day retention; usage above free allowances on Axiom Cloud is paid | ✅&nbsp;No |
-| **[Better Stack](https://betterstack.com/pricing)**<br><sub>always free</sub> | Free for personal projects: 10 monitors and heartbeats, 1 status page, 100,000 exceptions/month | 5,000 session replays; included logs, traces, metrics, web events. Personal projects only; usage caps | ✅&nbsp;No |
+| **[Better Stack](https://betterstack.com/pricing)**<br><sub>always free</sub> | Free for personal projects: 10 monitors and heartbeats, 1 status page, 100,000 exceptions/month | 5,000 session replays; included logs, traces, metrics, web events. Personal projects only; usage caps | — |
 | **[Datadog](https://www.datadoghq.com/pricing/)**<br><sub>always free</sub> | Free: up to 5 Basic hosts, 1-day metric retention; Agent Observability: 40K LLM spans/month, 15-day retention | Agent Observability: unlimited context/evaluations; up to 40K LLM spans per month. Infra: 5 Basic hosts | ✅&nbsp;No |
 | **[Grafana Cloud](https://grafana.com/pricing/)**<br><sub>always free</sub> | Free tier includes 10k active metric series/month, 50 GB logs/month, 500 virtual user hours/month | Limits vary by service; extra usage may be pay-as-you-go | ✅&nbsp;No |
 | **[New Relic](https://newrelic.com/pricing)**<br><sub>always free</sub> | Always free: 100 GB data ingest/month, one full platform user, unlimited basic users, 500 synthetic checks | Default retention at least 8 days. Over 100 GB/month: ingest/access pause until next month or upgrade | ✅&nbsp;No |
@@ -144,7 +144,7 @@
 
 ## VPS prices
 
-Cheapest plan from each provider, cheapest first. Monthly, before tax.
+Cheapest plan from each provider, cheapest first. Monthly, before tax unless marked.
 
 | Provider | Plan | vCPU | RAM | Disk | Traffic | Price / mo | Per GB RAM |
 |:--|:--|--:|--:|--:|--:|--:|--:|
@@ -152,7 +152,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax.
 | **[Vultr](https://api.vultr.com/v2/plans)** | `vc2-1c-0.5gb-v6`<br><sub>⚠️ IPv6 only</sub> | 1 | 0.5 GB | 10 GB | 512 GB | **$2.50** | $5.00 |
 | **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 1 | 2 GB | 40 GB | 2 TB | **$3.00** | $1.50 |
 | **[AWS Lightsail](https://aws.amazon.com/lightsail/pricing/)** | `Linux/Unix General Purpose (IPv6 only)`<br><sub>⚠️ IPv6 address only</sub> | 2 | 0.512 GB | 20 GB | 1 TB | **$3.50** | $6.84 |
-| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 1024` | 1 | 1 GB | 20 GB | — | **$3.50** | $3.50 |
+| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 1024` | 1 | 1 GB | 20 GB | Unmetered | **$3.50** | $3.50 |
 | **[UpCloud](https://upcloud.com/pricing/)** | `Starter — 1 GB RAM, 1 CPU core`<br><sub>⚠️ Limited to 5 concurrent deployments per customer</sub> | 1 | 1 GB | 10 GB | — | **$3.50** | $3.50 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-512mb-10gb` | 1 | 0.5 GB | 10 GB | 500 GB | **$4.00** | $8.00 |
 | **[Kamatera](https://www.kamatera.com/pricing/)** | `Basic` | 1 | 1 GB | 20 GB | 5 TB | **$4.00** | $4.00 |
@@ -168,7 +168,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax.
 | **[Scaleway](https://www.scaleway.com/en/pricing/virtual-instances/)** | `STARDUST1-S`<br><sub>⚠️ IPv6 only at this price; disk and public IPv4 cost extra</sub> | 1 | 1 GB | — | — | **€0.43** <sub>+VAT</sub> | €0.43 |
 | **[Time4VPS](https://www.time4vps.com/linux-vps/)** | `Linux 2`<br><sub>⚠️ Two-year offer; renews at €5.77/month</sub> | 1 | 2 GB | 25 GB | 4 TB | **€2.88** <sub>+VAT</sub> | €1.44 |
 | **[Hetzner](https://www.hetzner.com/cloud/regular-performance/)** | `CPX02` | 1 | 1 GB | 20 GB | 20 TB | **€5.49** <sub>+VAT</sub> | €5.49 |
-| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 4`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 4 | 8 GB | 100 GB | — | **€5.76** | €0.72 |
+| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 4`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 4 | 8 GB | 100 GB | — | **€5.76** <sub>incl. tax</sub> | €0.72 |
 | **[netcup](https://www.netcup.com/en/server/vps)** | `VPS 500 G12.5`<br><sub>⚠️ 12-month contract period</sub> | 2 | 4 GB | 64 GB | — | **€8.26** <sub>+VAT</sub> | €2.06 |
 
 <details>
@@ -182,14 +182,14 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax.
 | **[AWS Lightsail](https://aws.amazon.com/lightsail/pricing/)** | `Linux/Unix General Purpose (public IPv4)` | 2 | 0.5 GB | 20 GB | 1 TB | **$5.00** | $10.00 |
 | **[AWS Lightsail](https://aws.amazon.com/lightsail/pricing/)** | `Linux/Unix General Purpose (IPv6 only)`<br><sub>⚠️ IPv6 address only</sub> | 2 | 1 GB | 40 GB | 2 TB | **$5.00** | $5.00 |
 | **[AWS Lightsail](https://aws.amazon.com/lightsail/pricing/)** | `Linux/Unix General Purpose (public IPv4)` | 2 | 1 GB | 40 GB | 2 TB | **$7.00** | $7.00 |
-| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 2048` | 1 | 2 GB | 40 GB | — | **$7.00** | $3.50 |
-| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 4096` | 1 | 4 GB | 80 GB | — | **$15.00** | $3.75 |
-| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `HIGH VOLUME VPS — 2 Cores` | 2 | 8 GB | 160 GB | — | **$30.00** | $3.75 |
+| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 2048` | 1 | 2 GB | 40 GB | Unmetered | **$7.00** | $3.50 |
+| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 4096` | 1 | 4 GB | 80 GB | Unmetered | **$15.00** | $3.75 |
+| **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `HIGH VOLUME VPS — 2 Cores` | 2 | 8 GB | 160 GB | Unmetered | **$30.00** | $3.75 |
 | **[Civo](https://www.civo.com/pricing)** | `Standard compute Small` | 1 | 2 GB | 25 GB | — | **$10.86** | $5.43 |
 | **[Civo](https://www.civo.com/pricing)** | `Standard compute Medium` | 2 | 4 GB | 50 GB | — | **$21.73** | $5.43 |
 | **[Civo](https://www.civo.com/pricing)** | `Standard compute Large` | 4 | 8 GB | 100 GB | — | **$43.45** | $5.43 |
-| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 16`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 16 | 64 GB | 500 GB | — | **€32.00** | €0.50 |
-| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 18`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 18 | 96 GB | 600 GB | — | **€39.00** | €0.41 |
+| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 16`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 16 | 64 GB | 500 GB | — | **€32.00** <sub>incl. tax</sub> | €0.50 |
+| **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 18`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including…</sub> | 18 | 96 GB | 600 GB | — | **€39.00** <sub>incl. tax</sub> | €0.41 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-1gb` | 1 | 1 GB | 25 GB | 1 TB | **$6.00** | $6.00 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-2gb` | 1 | 2 GB | 50 GB | 2 TB | **$12.00** | $6.00 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-2vcpu-2gb` | 2 | 2 GB | 60 GB | 3 TB | **$18.00** | $9.00 |
@@ -245,16 +245,16 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax.
 <details>
 <summary><b>Most RAM per dollar</b> (USD providers)</summary>
 
-| Provider | Plan | RAM | Price / mo | Per GB RAM |
-|:--|:--|--:|--:|--:|
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 4` | 16 GB | $12.99 | **$0.81** |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 8` | 32 GB | $25.99 | **$0.81** |
-| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-4` | 24 GB | $23.37 | **$0.97** |
-| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-3` | 12 GB | $12.32 | **$1.03** |
-| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-2` | 8 GB | $8.50 | **$1.06** |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.79 | **$1.10** |
-| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-1` | 4 GB | $4.54 | **$1.14** |
-| **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 2 GB | $3.00 | **$1.50** |
+| Provider | Plan | RAM | Price / mo | Per GB RAM | Note |
+|:--|:--|--:|--:|--:|:--|
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 4` | 16 GB | $12.99 | **$0.81** | 24-month term, paid upfront ($311.76 today); renews at $28.99/mo for 24… |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 8` | 32 GB | $25.99 | **$0.81** | 24-month term, paid upfront ($623.76 today); renews at $49.99/mo for 24… |
+| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-4` | 24 GB | $23.37 | **$0.97** | — |
+| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-3` | 12 GB | $12.32 | **$1.03** | — |
+| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-2` | 8 GB | $8.50 | **$1.06** | — |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.79 | **$1.10** | 24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24… |
+| **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-1` | 4 GB | $4.54 | **$1.14** | — |
+| **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 2 GB | $3.00 | **$1.50** | — |
 
 </details>
 
@@ -268,7 +268,7 @@ It's all plain JSON. Grab it for your own bots, sites or spreadsheets.
 |:--|:--|
 | [`data/free/free-tiers.json`](data/free/free-tiers.json) | Free tiers and credits, with card rule, catch, source and check date |
 | [`data/vps/*.json`](data/vps/) | Every VPS plan per provider: vCPU, RAM, disk, traffic, price, source |
-| [`data/news/*.jsonl`](data/news/) | Verified new offers, one per line, with the X post and the official link |
+| [`data/news/*.jsonl`](data/news/) | New free offers, cuts and changes, one per line, with the official link |
 | [`data/meta.json`](data/meta.json) | Build date and counts |
 
 ```bash

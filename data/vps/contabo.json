@@ -11,7 +11,8 @@
   "note": "Effective monthly rate for a 24-month subscription, including applicable taxes; one-time setup fee applies to new Cloud VPS 4 instances on monthly contracts.",
   "gpu": false,
   "source": "https://contabo.com/en/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-09",
+  "vat": "incl"
  },
  {
   "provider": "Contabo",
@@ -25,7 +26,8 @@
   "note": "Effective monthly rate for a 24-month subscription, including applicable taxes.",
   "gpu": false,
   "source": "https://contabo.com/en/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-09",
+  "vat": "incl"
  },
  {
   "provider": "Contabo",
@@ -39,6 +41,7 @@
   "note": "Effective monthly rate for a 24-month subscription, including applicable taxes.",
   "gpu": false,
   "source": "https://contabo.com/en/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-09",
+  "vat": "incl"
  }
 ]

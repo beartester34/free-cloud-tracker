@@ -7,16 +7,16 @@ Oracle's free Arm servers are hard to get. Click "Create" and you'll usually see
 ## What it does
 
 - Tries to launch `VM.Standard.A1.Flex` servers (default: 2 servers × 1 OCPU / 6 GB) until you have them, then stops.
-- **Before every launch** it counts what you already run and refuses to go past the free Arm allowance (2 OCPU / 12 GB total) or 200 GB of disk.
+- **Before every launch** it counts what you already run, across every compartment and availability domain, and refuses to go past the free Arm allowance (2 OCPU / 12 GB total) or 200 GB of disk.
 - Paces itself: about one try every 90–120 seconds. If Oracle answers 429 (too many requests), it backs off exponentially, up to 15 minutes.
-- If a launch times out, it re-sends with the **same retry token**, so it can't end up creating two servers.
+- If a launch times out or the script restarts mid-launch, it re-sends with the **same retry token** (saved to disk), so it can't end up creating two servers.
 - Remembers every try in a small SQLite file and tries a bit faster in the hours that worked before.
 - Every server boots with [`cloud-init.yaml`](cloud-init.yaml): updates + automatic security updates, UFW firewall, fail2ban, SSH keys only (no passwords, no root login). Old-style instance metadata (IMDS v1) is switched off.
 - Optional: pings a Discord webhook when a server lands.
 
 ## Before you start
 
-1. **Lock your account first.** Set up the quota cap and $1 budget from the [Oracle page](../../providers/oracle.md#upgrade-to-pay-as-you-go-and-lock-it-so-it-cant-bill-you). Then even a bug can't create anything that costs money.
+1. **Lock your account first.** Set up the quota cap and $1 budget from the [Oracle page](../../providers/oracle.md#upgrade-to-pay-as-you-go-and-lock-it-down). Then even a bug can't create servers or disks beyond the free shapes.
 2. **A VCN with a public subnet** in your home region (the console's "VCN wizard" makes one).
 3. **A separate API user with only the rights it needs.** Don't use your own admin key. Make a user + group (say `arm-grabbers`), add an API key, and give the group this policy (swap in your region key, e.g. `HYD`, `FRA`, `IAD`):
 
@@ -27,9 +27,10 @@ Allow group arm-grabbers to read app-catalog-listing in tenancy
 Allow group arm-grabbers to use vnics in tenancy where request.region = '<REGION-KEY>'
 Allow group arm-grabbers to use subnets in tenancy where request.region = '<REGION-KEY>'
 Allow group arm-grabbers to inspect volume-family in tenancy where request.region = '<REGION-KEY>'
+Allow group arm-grabbers to inspect compartments in tenancy
 ```
 
-It can **create** servers and read what it needs to count. It can't stop, delete or change anything. Delete the user once your servers land.
+It can **create** servers and read what it needs to count (including listing compartments, so it sees everything that uses your allowance). It can't stop, delete or change anything. Delete the user once your servers land.
 
 4. Put that user's key in `~/.oci/config` under a profile, e.g. `[GRABBER]`.
 
@@ -90,7 +91,7 @@ Exit code 0 means it got your servers. Exit code 3 means it stopped on purpose: 
 
 - Wait 5–15 minutes for the first-boot hardening, then `ssh ubuntu@<ip>`. Proof it ran: `/var/log/arm-firstboot.done`.
 - Delete the grabber's API user and policy.
-- Keep the servers doing something. Oracle can reclaim idle Always Free servers (under 20% CPU, network and memory for 7 days) on free accounts.
+- Keep the servers doing something. Oracle can reclaim idle Always Free servers (under 20% CPU, network and memory over 7 days).
 
 ---
 

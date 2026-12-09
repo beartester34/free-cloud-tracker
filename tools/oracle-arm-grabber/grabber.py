@@ -111,8 +111,24 @@ def db():
     con.execute("""CREATE TABLE IF NOT EXISTS attempts(
         id INTEGER PRIMARY KEY, ts_utc TEXT, hour_local INTEGER, name TEXT, result TEXT,
         status INTEGER, code TEXT, message TEXT, latency_ms INTEGER, interval_s REAL)""")
+    con.execute("CREATE TABLE IF NOT EXISTS pending(id INTEGER PRIMARY KEY CHECK (id=1), name TEXT, token TEXT, ts_utc TEXT)")
     con.commit()
     return con
+
+
+def load_pending(con):
+    row = con.execute("SELECT name, token FROM pending WHERE id=1").fetchone()
+    return (row[0], row[1]) if row else None
+
+
+def save_pending(con, p):
+    """A launch whose outcome is unknown survives restarts, so the retry reuses the SAME token."""
+    if p:
+        con.execute("INSERT OR REPLACE INTO pending(id,name,token,ts_utc) VALUES(1,?,?,?)",
+                    (p[0], p[1], dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")))
+    else:
+        con.execute("DELETE FROM pending WHERE id=1")
+    con.commit()
 
 
 def record(con, name, result, status=None, code=None, message=None, latency_ms=None, interval_s=None):
@@ -175,21 +191,37 @@ class Cloud:
         self.net = oci.core.VirtualNetworkClient(cfg, **kw)
         self.block = oci.core.BlockstorageClient(cfg, **kw)
         self.ident = oci.identity.IdentityClient(cfg, **kw)
-        self.ad = a.ad or self.ident.list_availability_domains(self.ten).data[0].name
+        self.ads = [x.name for x in self.ident.list_availability_domains(self.ten).data]
+        self.ad = a.ad or self.ads[0]
         self.subnet_id = a.subnet
         self._subnet = self._image = None
         self._looked_up = 0
 
+    def compartments(self):
+        """The tenancy plus every active compartment under it. The free allowance is per tenancy,
+        so servers and disks in ANY compartment count. Needs 'inspect compartments'."""
+        try:
+            subs = oci.pagination.list_call_get_all_results(
+                self.ident.list_compartments, self.ten, compartment_id_in_subtree=True, access_level="ACCESSIBLE").data
+        except oci.exceptions.ServiceError as e:
+            raise Fatal(f"can't list compartments ({e.status} {e.code}); add 'inspect compartments' to the policy")
+        return [self.ten] + [c.id for c in subs if c.lifecycle_state == "ACTIVE"]
+
     def a1_live(self):
-        xs = oci.pagination.list_call_get_all_results(self.compute.list_instances, self.ten).data
-        return [i for i in xs if i.shape == SHAPE and i.lifecycle_state not in DEAD]
+        out = []
+        for c in self.compartments():
+            xs = oci.pagination.list_call_get_all_results(self.compute.list_instances, c).data
+            out += [i for i in xs if i.shape == SHAPE and i.lifecycle_state not in DEAD]
+        return out
 
     def storage_used(self):
-        bv = oci.pagination.list_call_get_all_results(self.block.list_boot_volumes,
-                                                      availability_domain=self.ad, compartment_id=self.ten).data
-        bl = oci.pagination.list_call_get_all_results(self.block.list_volumes, compartment_id=self.ten).data
-        live = [x for x in bv + bl if x.lifecycle_state not in DEAD]
-        return sum(x.size_in_gbs for x in live)
+        live = []
+        for c in self.compartments():
+            for ad in self.ads:
+                live += oci.pagination.list_call_get_all_results(self.block.list_boot_volumes,
+                                                                 availability_domain=ad, compartment_id=c).data
+            live += oci.pagination.list_call_get_all_results(self.block.list_volumes, compartment_id=c).data
+        return sum(x.size_in_gbs for x in live if x.lifecycle_state not in DEAD)
 
     def lookup(self, force=False):
         """Subnet + newest Ubuntu 24.04 aarch64 image; refreshed every 6 h."""
@@ -298,7 +330,9 @@ def main_loop(a):
     ud, ud_sha, _ = user_data()
     log(f"started region={cloud.region} ad={cloud.ad} goal={a.count}x {a.ocpus}/{a.memory} setup#{ud_sha}")
     log(stats_text(con))
-    backoff429, pending, last_stats = 0, None, time.time()
+    backoff429, pending, last_stats = 0, load_pending(con), time.time()
+    if pending:
+        log(f"found an unconfirmed launch of {pending[0]} from a previous run; will re-check before retrying")
     last_plan, last_plan_t, need_recount = None, 0.0, True
     while True:
         sleep_for, name, t0 = None, "-", None
@@ -317,20 +351,23 @@ def main_loop(a):
             name = info["name"]
             if pending and any(x[0] == pending[0] for x in info["a1"]):
                 pending = None   # a timed-out launch did land; plan() already counted it
+                save_pending(con, None)
             token = pending[1] if pending and pending[0] == name else uuid.uuid4().hex
-            pending = None
+            pending = (name, token)
+            save_pending(con, pending)   # written BEFORE the call: a crash mid-launch keeps the token
             subnet, image = cloud.lookup()
             t0 = time.time()
             try:
                 inst = cloud.launch(a, name, subnet, image, keys, token, ud)
             except NET_ERRORS as e:
                 lat = int((time.time() - t0) * 1000)
-                pending = (name, token)   # unknown outcome: re-send with the SAME token so it can't double-create
+                # unknown outcome: pending stays saved, so the retry re-sends the SAME token
                 record(con, name, "network", None, type(e).__name__, str(e), lat)
                 log(f"{name}: network/timeout after {lat}ms -> re-count and retry")
                 sleep_for = MIN_INTERVAL
                 continue
             lat = int((time.time() - t0) * 1000)
+            pending = None; save_pending(con, None)
             record(con, name, "success", 200, "OK", inst.id, lat)
             backoff429 = 0
             log(f"LAUNCHED {name} ({inst.lifecycle_state})"); notify(f"oracle-arm-grabber: launched {name}")
@@ -344,6 +381,9 @@ def main_loop(a):
         except oci.exceptions.ServiceError as e:
             lat = int((time.time() - t0) * 1000) if t0 else None
             m = e.message or ""
+            definite = (e.status == 500 and "capacity" in m.lower()) or e.status == 429 or 400 <= e.status < 500
+            if t0 is not None and definite:   # Oracle clearly refused the launch, so nothing was created
+                pending = None; save_pending(con, None)
             if e.status == 500 and "capacity" in m.lower():
                 record(con, name, "capacity", e.status, e.code, m, lat)
                 backoff429 = max(0, backoff429 - 1)
