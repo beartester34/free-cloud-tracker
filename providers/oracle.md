@@ -124,6 +124,10 @@ oci budgets budget budget list --compartment-id "$T" --all --query 'data[].{name
 
 You should see your quota policy and a budget with amount 1. Then try to create something outside the free shapes. It should fail with a quota error.
 
+### 4. Grab the Arm server
+
+Getting the free Arm server usually means fighting "Out of host capacity". [**oracle-arm-grabber**](../tools/oracle-arm-grabber/) keeps trying for you, never goes past the free limits, and hardens each server on first boot.
+
 ## When you go past free
 
 Arm is billed by the hour once you use more than the free allowance. Monthly prices (744 hours, server only, disk extra):

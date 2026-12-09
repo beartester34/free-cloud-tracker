@@ -279,7 +279,7 @@ curl -s https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master
 
 ## License
 
-[CC BY 4.0](LICENSE). Use it for anything, commercial too. Just link back here.
+Data: [CC BY 4.0](LICENSE). Use it for anything, commercial too. Just link back here. Code in [`tools/`](tools/): MIT.
 
 ---
 

@@ -1,0 +1,85 @@
+#cloud-config
+# First-boot setup for new Always Free Arm servers (sent as user_data by grabber.py).
+# Updates + auto security updates, UFW (Oracle's iptables-persistent removed first), fail2ban sshd jail, keys-only SSH.
+# No secrets in this file: Oracle instance metadata is readable.
+
+package_update: true
+package_upgrade: true
+package_reboot_if_required: true
+packages:
+  - ufw
+  - fail2ban
+  - unattended-upgrades
+
+write_files:
+  - path: /etc/ssh/sshd_config.d/99-safe-public-ssh-hardening.conf
+    permissions: '0644'
+    content: |
+      PermitRootLogin no
+      PubkeyAuthentication yes
+      PasswordAuthentication no
+      KbdInteractiveAuthentication no
+      MaxAuthTries 6
+      LoginGraceTime 30
+      MaxSessions 3
+      MaxStartups 10:30:60
+      X11Forwarding no
+      ClientAliveInterval 300
+      ClientAliveCountMax 2
+  - path: /etc/fail2ban/jail.local
+    permissions: '0644'
+    content: |
+      [DEFAULT]
+      bantime = 3600
+      maxretry = 3
+      findtime = 600
+      banaction = ufw
+
+      [sshd]
+      enabled = true
+      port = 22
+      filter = sshd
+      logpath = /var/log/auth.log
+      maxretry = 3
+  - path: /etc/fail2ban/jail.d/sshd-public-hardening.local
+    permissions: '0644'
+    content: |
+      [sshd]
+      enabled = true
+      port = 22
+      maxretry = 3
+      findtime = 10m
+      bantime = 1h
+      bantime.increment = true
+      bantime.factor = 2
+      bantime.maxtime = 7d
+      ignoreip = 127.0.0.1/8 ::1
+  - path: /etc/apt/apt.conf.d/20auto-upgrades
+    permissions: '0644'
+    content: |
+      APT::Periodic::Update-Package-Lists "1";
+      APT::Periodic::Unattended-Upgrade "1";
+
+runcmd:
+  # Oracle's own firewall loader goes first (Oracle warns UFW can clash with it).
+  - [sh, -c, 'DEBIAN_FRONTEND=noninteractive apt-get remove -y iptables-persistent netfilter-persistent || true']
+  # Clear Oracle's preloaded rules so only UFW's apply.
+  - [sh, -c, 'for t in iptables ip6tables; do $t -P INPUT ACCEPT; $t -P FORWARD ACCEPT; $t -P OUTPUT ACCEPT; $t -F; $t -X; done']
+  - ufw default deny incoming
+  - ufw default allow outgoing
+  - ufw default deny routed
+  - ufw logging low
+  - ufw limit 22/tcp
+  - ufw deny 111
+  - ufw deny 111/tcp
+  - ufw deny 111/udp
+  - ufw --force enable
+  - systemctl enable --now fail2ban
+  - systemctl restart fail2ban
+  # /run/sshd only exists once ssh has started (socket-activated on 24.04); create it so sshd -t/-T work
+  - [sh, -c, 'mkdir -p /run/sshd; sshd -t && { systemctl reload ssh || true; }']
+  - systemctl enable --now unattended-upgrades
+  # Proof file, checked later over SSH.
+  - [sh, -c, 'mkdir -p /run/sshd; { date -u; ufw status verbose; fail2ban-client status sshd; sshd -T | grep -E "^(passwordauthentication|permitrootlogin|pubkeyauthentication) "; } > /var/log/arm-firstboot.done 2>&1; true']
+
+final_message: "first-boot setup finished after $UPTIME seconds"
