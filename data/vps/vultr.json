@@ -6,7 +6,7 @@
   "vcpu": 1,
   "ram_gb": 0.5,
   "disk_gb": 10,
-  "traffic_tb": 0.0,
+  "traffic_tb": null,
   "usd_month": 0,
   "usd_hour": 0,
   "gpu": false,

@@ -93,7 +93,7 @@
  },
  {
   "provider": "Render",
-  "type": "always free",
+  "type": "always free + trial",
   "what": "Free web services (750 hours a month per workspace), free Postgres (1 GB), Key Value and static sites",
   "card": "no",
   "catch": "Web services sleep after 15 min idle (~1 min to wake) and lose local files. Free Postgres expires 30 days after creation",

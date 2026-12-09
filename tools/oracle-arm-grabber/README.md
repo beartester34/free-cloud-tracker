@@ -6,8 +6,9 @@ Oracle's free Arm servers are hard to get. Click "Create" and you'll usually see
 
 ## What it does
 
-- Tries to launch `VM.Standard.A1.Flex` servers (default: 2 servers × 1 OCPU / 6 GB) until you have them, then stops.
-- **Before every launch** it counts what you already run, across every compartment and availability domain, and refuses to go past the free Arm allowance (2 OCPU / 12 GB total) or 200 GB of disk.
+- Tries to launch `VM.Standard.A1.Flex` servers (default: 2 servers × 1 OCPU / 6 GB) until they are all RUNNING, then stops. It waits while a server is still starting, and stops with a message if a stopped server is using your allowance.
+- Checks you are in your home region (Always Free only counts there).
+- It counts what you already run, across every compartment and availability domain (at start, every 15 minutes, and after anything that could have created a server), and refuses to go past the free Arm allowance (2 OCPU / 12 GB total) or 200 GB of disk.
 - Paces itself: about one try every 90–120 seconds. If Oracle answers 429 (too many requests), it backs off exponentially, up to 15 minutes.
 - If a launch times out or the script restarts mid-launch, it re-sends with the **same retry token** (saved to disk), so it can't end up creating two servers.
 - Remembers every try in a small SQLite file and tries a bit faster in the hours that worked before.

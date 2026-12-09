@@ -106,7 +106,7 @@ set block-storage quota total-storage-gb to 200 in tenancy where request.region 
 set block-storage quota volume-count to 4 in tenancy where request.region = <your-home-region>
 ```
 
-That allows exactly the free servers (2 Arm OCPUs / 12 GB, 2 AMD micros) and 200 GB of disk in your home region. It covers servers and disks only: other services (databases, load balancers, storage buckets) aren't capped by these lines.
+This caps servers at the free shapes (2 Arm OCPUs / 12 GB, 2 AMD micros) in your home region. Two limits to know: it covers servers and disks only (databases, load balancers and storage buckets aren't capped by these lines), and Oracle counts the disk lines per availability domain, so in a region with several domains each one gets its own 200 GB. The budget alarm below is your backstop for both.
 
 ### 2. Add a $1 budget alarm
 

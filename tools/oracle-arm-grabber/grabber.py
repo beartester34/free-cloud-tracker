@@ -2,7 +2,7 @@
 """oracle-arm-grabber: keep trying to launch Oracle Cloud Always Free Arm servers
 (VM.Standard.A1.Flex) until they land, without ever going past the free limits.
 
-Hard caps, checked before EVERY launch:
+Hard caps, re-counted at start, every 15 min, and after anything but a plain capacity miss:
   * all live A1 servers together stay within 2 OCPU / 12 GB (the Always Free allowance)
   * boot + block volumes + the new boot disk stay within 200 GB
 
@@ -191,6 +191,14 @@ class Cloud:
         self.net = oci.core.VirtualNetworkClient(cfg, **kw)
         self.block = oci.core.BlockstorageClient(cfg, **kw)
         self.ident = oci.identity.IdentityClient(cfg, **kw)
+        try:
+            home_key = self.ident.get_tenancy(self.ten).data.home_region_key
+            regions = {r.key: r.name for r in self.ident.list_regions().data}
+            if regions.get(home_key) and regions[home_key] != self.region:
+                raise Fatal(f"region {self.region} is not your home region {regions[home_key]}; "
+                            "Always Free servers only count in the home region")
+        except oci.exceptions.ServiceError as e:
+            log(f"WARNING: couldn't confirm the home region ({e.status} {e.code}); make sure {self.region} is your home region")
         self.ads = [x.name for x in self.ident.list_availability_domains(self.ten).data]
         self.ad = a.ad or self.ads[0]
         self.subnet_id = a.subnet
@@ -204,7 +212,9 @@ class Cloud:
             subs = oci.pagination.list_call_get_all_results(
                 self.ident.list_compartments, self.ten, compartment_id_in_subtree=True, access_level="ACCESSIBLE").data
         except oci.exceptions.ServiceError as e:
-            raise Fatal(f"can't list compartments ({e.status} {e.code}); add 'inspect compartments' to the policy")
+            if e.status in (401, 403, 404):
+                raise Fatal(f"can't list compartments ({e.status} {e.code}); add 'inspect compartments' to the policy")
+            raise   # 429 / 5xx: the main loop backs off and retries
         return [self.ten] + [c.id for c in subs if c.lifecycle_state == "ACTIVE"]
 
     def a1_live(self):
@@ -290,10 +300,16 @@ def plan(cloud, a):
                 ocpu=ocpu, mem=mem, storage_used=used)
     if ocpu > CAP_OCPU or mem > CAP_MEM:
         raise Fatal(f"Arm usage {ocpu} OCPU / {mem} GB is ALREADY over the free {CAP_OCPU}/{CAP_MEM}")
-    if len(a1) >= a.count:
+    running = [i for i in a1 if i.lifecycle_state == "RUNNING"]
+    starting = [i for i in a1 if i.lifecycle_state in ("PROVISIONING", "STARTING", "CREATING_IMAGE", "MOVING")]
+    if len(running) >= a.count:
         return "goal", info
+    if starting:
+        return "wait", info       # a server is still coming up: don't launch more, check again soon
     if ocpu + a.ocpus > CAP_OCPU or mem + a.memory > CAP_MEM:
-        raise Fatal(f"one more {a.ocpus}/{a.memory} server would go over the free cap ({ocpu}/{mem} used)")
+        stopped = [i.display_name for i in a1 if i.lifecycle_state not in ("RUNNING",)]
+        raise Fatal(f"one more {a.ocpus}/{a.memory} server would go over the free cap ({ocpu}/{mem} used)"
+                    + (f"; these Arm servers aren't running: {stopped} (start or delete them)" if stopped else ""))
     if used + BOOT_GB > STORAGE_CAP_GB:
         raise Fatal(f"storage {used} GB + {BOOT_GB} GB would go over the free {STORAGE_CAP_GB} GB")
     taken = {i.display_name for i in a1}
@@ -344,11 +360,17 @@ def main_loop(a):
                 last_plan, last_plan_t = (action, info), time.time()
             else:
                 action, info = last_plan   # a capacity miss creates nothing, so the counts still hold
+            if action == "wait":
+                log(f"a server is still starting: {info['a1']} -> checking again in 60s")
+                sleep_for = 60
+                continue
             if action == "goal":
                 msg = f"GOAL REACHED: {info['a1']} ({info['ocpu']} OCPU / {info['mem']} GB)."
                 log(msg); notify(f"oracle-arm-grabber: {msg}")
                 return EXIT_GOAL
             name = info["name"]
+            if pending and not any(x[0] == pending[0] for x in info["a1"]):
+                name = pending[0]   # retry the unresolved launch under its original name and token
             if pending and any(x[0] == pending[0] for x in info["a1"]):
                 pending = None   # a timed-out launch did land; plan() already counted it
                 save_pending(con, None)
