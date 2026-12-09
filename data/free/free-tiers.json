@@ -3,7 +3,7 @@
   "provider": "Oracle Cloud",
   "type": "always free + credits",
   "what": "2 AMD micro VMs (1 GB each); Arm: 1,500 OCPU-hours and 9,000 GB-hours/month (2 OCPUs/12 GB); 200 GB combined boot/block storage.",
-  "card": "unknown",
+  "card": "yes",
   "catch": "Compute and block storage must be in the home region; capacity may be unavailable; idle compute instances may be reclaimed.",
   "checked": "2026-12-09",
   "source": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
@@ -11,14 +11,15 @@
   "what_formal": "Always Free: 2 AMD micro VMs (1 GB each) + Arm A1 up to 2 OCPUs and 12 GB in total, 200 GB block storage; plus US$300 credit for 30 days",
   "catch_formal": "Arm allowance is 1,500 OCPU hours a month (2 OCPUs), not the 4 OCPU / 24 GB many guides still quote. Idle instances can be reclaimed",
   "offer_kind": "always_free",
-  "card_note": "Page does not state card requirements or prepaid/virtual card restrictions.",
+  "card_note": "Needed for identity verification; no PIN debit, virtual, single-use or prepaid cards",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
   "subcategory": "vps",
   "hosting": "hosted",
-  "card_source": "page",
-  "rechecked": "2026-12-09"
+  "card_source": "https://www.oracle.com/cloud/free/faq/",
+  "rechecked": "2026-12-09",
+  "card_proof": "We use your contact information and credit/debit card information for account setup and identity verification."
  },
  {
   "provider": "Google Cloud",
@@ -261,7 +262,7 @@
   "provider": "Neon",
   "type": "always free",
   "what": "100 projects; each gets 100 CU-hours/month, 1 GB Postgres storage and 5 GB egress/month; total Postgres storage capped at 20 GB.",
-  "card": "conditional",
+  "card": "no",
   "catch": "Compute scales to zero after 5 idle minutes; monthly compute or egress exhaustion suspends that project's compute until next period.",
   "checked": "2026-12-09",
   "source": "https://neon.com/pricing",
@@ -269,7 +270,7 @@
   "what_formal": "Free Postgres plan",
   "catch_formal": "Compute suspends after 5 min idle; can't be turned off on Free",
   "offer_kind": "always_free",
-  "card_note": "Free plan requires no card; AI Gateway requires a card and purchased prepaid credits ($5 minimum).",
+  "card_note": "Free plan needs no card; the optional AI Gateway needs a card and prepaid credits",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
@@ -382,7 +383,8 @@
   "subcategory": "cloud services",
   "hosting": "hosted",
   "card_source": "page",
-  "rechecked": "2026-12-09"
+  "rechecked": "2026-12-09",
+  "ends_what": "Promotions listed on IBM's free page end on this date; the Lite products themselves don't"
  },
  {
   "provider": "Alibaba Cloud",
@@ -502,7 +504,7 @@
   "type": "always free",
   "what": "Hobby: $0/month; 1M CDN requests, 100 GB data transfer, 1M function invocations, 4 CPU hours and 360 GB-hours memory per month.",
   "card": "unknown",
-  "catch": "Hobby usage is capped; additional usage cannot be purchased. Includes 1 developer seat.",
+  "catch": "Hobby usage is capped; additional usage cannot be purchased. Includes 1 developer seat. Hobby is for personal, non-commercial use only (Vercel terms).",
   "proof": "Our Hobby plan is free",
   "checked": "2026-12-09",
   "source": "https://vercel.com/pricing",
@@ -510,7 +512,7 @@
   "catch_formal": "Hobby usage is capped; free accounts cannot purchase additional usage.",
   "offer_kind": "always_free",
   "card_note": "The page does not state whether a card is required.",
-  "commercial_use": "unknown",
+  "commercial_use": "no",
   "reset_period": "monthly",
   "ends": null,
   "subcategory": "web hosting",
@@ -875,7 +877,8 @@
   "subcategory": "vector database",
   "hosting": "hosted",
   "card_source": "page",
-  "rechecked": "2026-12-09"
+  "rechecked": "2026-12-09",
+  "ends_what": "Doubled embedding-token promotion ends; the Starter plan continues"
  },
  {
   "provider": "Qdrant Cloud",
@@ -2088,7 +2091,8 @@
   "subcategory": "api management",
   "hosting": "hosted",
   "card_source": "page",
-  "rechecked": "2026-12-09"
+  "rechecked": "2026-12-09",
+  "ends_what": "$5 first-month Compute promotion ends; the free API tier continues"
  },
  {
   "provider": "Cerbos Hub",

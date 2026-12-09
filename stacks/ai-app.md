@@ -11,7 +11,7 @@
 | Vector database | **[Qdrant Cloud](https://qdrant.tech/pricing/)** | 1 single-node cluster with 0.5 vCPU, 1 GB RAM and 4 GB disk; free Cloud Inference on all Qdrant-hosted models. | For testing and prototypes; single-node cluster without high availability; upgrade for larger resources. | ✅ No | — not stated |
 | API hosting | **[Cloudflare Workers](https://developers.cloudflare.com/workers/platform/pricing/)** | 100,000 requests/day; 10 ms CPU time/invocation; no duration charge. | Free Workers requests are shared with Workflows; Pages Functions are billed as Workers. | ✅ No | — not stated |
 
-**Card needed:** none of these say a card is required (not stated by: Google Gemini API).
+**Card:** — not stated: Google Gemini API · ⚠️ Sometimes: Cloudflare Workers AI · ✅ No: Qdrant Cloud, Cloudflare Workers.
 
 **When you outgrow it:** each provider's own page (linked) says what happens past the free limit: some stop the service, some start billing. Check that before you put real users on it.
 

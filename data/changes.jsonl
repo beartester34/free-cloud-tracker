@@ -229,3 +229,6 @@
 {"date": "2026-12-09", "provider": "LocalXpose", "field": "added", "before": null, "after": "2 active HTTP tunnels, unlimited bandwidth, SSL encryption, unique subdomains", "id": "53e287d754488d30"}
 {"date": "2026-12-09", "provider": "Xirsys", "field": "added", "before": null, "after": "Free forever: 1 testing region, 2 channels, unlimited STUN, and 500 MB/mo TURN; first 30 days include all 12 regions and production features.", "id": "94ab6c19f2aa64aa"}
 {"date": "2026-12-09", "provider": "ZeroTier", "field": "added", "before": null, "after": "Personal plan: 10 devices, one network, one network admin; personal, non-commercial use.", "id": "eab5ff00ed027d89"}
+{"date": "2026-12-09", "provider": "Oracle Cloud", "field": "card", "before": "unknown", "after": "yes", "id": "670856284371e7a9"}
+{"date": "2026-12-09", "provider": "Neon", "field": "card", "before": "conditional", "after": "no", "id": "e6a15995f940e470"}
+{"date": "2026-12-09", "provider": "Vercel", "field": "catch", "before": "Hobby usage is capped; additional usage cannot be purchased. Includes 1 developer seat.", "after": "Hobby usage is capped; additional usage cannot be purchased. Includes 1 developer seat. Hobby is for personal, non-commercial use only (Vercel terms).", "id": "32eb22f40329a547"}

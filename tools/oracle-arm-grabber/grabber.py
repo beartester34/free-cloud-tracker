@@ -126,19 +126,25 @@ def db():
 TOKEN_TTL_S = 23 * 3600   # Oracle keeps a retry token for 24 h; after that a retry is a NEW request
 
 
-def load_pending(con, request):
-    """Reuse a saved token only for the SAME request, and only while Oracle still remembers it."""
-    row = con.execute("SELECT name, token, ts_utc, request FROM pending WHERE id=1").fetchone()
+def load_pending(con):
+    """The unresolved launch, if any: (name, token). Its request and first-attempt time stay in the db."""
+    row = con.execute("SELECT name, token FROM pending WHERE id=1").fetchone()
+    return (row[0], row[1]) if row else None
+
+
+def pending_reusable(con, request):
+    """A saved token may only be re-sent for the SAME full request (incl. image, subnet, keys, setup)
+    and while Oracle still remembers it (24 h from the FIRST attempt; we stop at 23 h)."""
+    row = con.execute("SELECT ts_utc, request FROM pending WHERE id=1").fetchone()
     if not row:
-        return None
-    name, token, ts, req = row
+        return False, "none"
+    ts, req = row
     age = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ts)).total_seconds() if ts else 1e9
-    if req != request or age > TOKEN_TTL_S:
-        log(f"dropping saved launch token for {name} ({'request changed' if req != request else 'older than 23 h'}); "
-            "live servers are re-counted before any new launch")
-        save_pending(con, None)
-        return None
-    return name, token
+    if age > TOKEN_TTL_S:
+        return False, "older than 23 h"
+    if req != request:
+        return False, "request changed"
+    return True, "ok"
 
 
 def save_pending(con, p, request=None):
@@ -259,9 +265,9 @@ class Cloud:
             live += oci.pagination.list_call_get_all_results(self.block.list_volumes, compartment_id=c).data
         return sum(x.size_in_gbs for x in live if x.lifecycle_state not in DEAD)
 
-    def lookup(self, force=False):
-        """Subnet + newest Ubuntu 24.04 aarch64 image; refreshed every 6 h."""
-        if not force and self._subnet and time.time() - self._looked_up < 6 * 3600:
+    def lookup(self, force=False, freeze=False):
+        """Subnet + newest Ubuntu 24.04 aarch64 image; refreshed every 6 h, never while a launch is unresolved (freeze)."""
+        if not force and self._subnet and (freeze or time.time() - self._looked_up < 6 * 3600):
             return self._subnet, self._image
         if self.subnet_id:
             sub = self.net.get_subnet(self.subnet_id).data
@@ -383,10 +389,14 @@ def main_loop(a):
     con, cloud = db(), Cloud(a)
     keys = ssh_keys(a.ssh_key)
     ud, ud_sha, _ = user_data()
-    request = json.dumps([cloud.ten, cloud.region, cloud.ad, SHAPE, a.ocpus, a.memory, BOOT_GB, a.name_prefix, ud_sha])
+    keys_sha = hashlib.sha256(keys.encode()).hexdigest()[:16]
+
+    def request_id(subnet, image):
+        return json.dumps([cloud.ten, cloud.region, cloud.ad, SHAPE, a.ocpus, a.memory, BOOT_GB, a.name_prefix,
+                           ud_sha, keys_sha, subnet.id, image.id])
     log(f"started region={cloud.region} ad={cloud.ad} goal={a.count}x {a.ocpus}/{a.memory} setup#{ud_sha}")
     log(stats_text(con))
-    backoff429, pending, last_stats = 0, load_pending(con, request), time.time()
+    backoff429, pending, last_stats = 0, load_pending(con), time.time()
     if pending:
         log(f"found an unconfirmed launch of {pending[0]} from a previous run; will re-check before retrying")
     last_plan, last_plan_t, need_recount = None, 0.0, True
@@ -409,15 +419,27 @@ def main_loop(a):
                 log(msg); notify(f"oracle-arm-grabber: {msg}")
                 return EXIT_GOAL
             name = info["name"]
-            if pending and not any(x[0] == pending[0] for x in info["a1"]):
-                name = pending[0]   # retry the unresolved launch under its original name and token
+            subnet, image = cloud.lookup(freeze=bool(pending))
+            request = request_id(subnet, image)
             if pending and any(x[0] == pending[0] for x in info["a1"]):
-                pending = None   # a timed-out launch did land; plan() already counted it
+                log(f"earlier launch of {pending[0]} did land; plan() already counted it")
+                pending = None   # a timed-out launch did land
                 save_pending(con, None)
-            token = pending[1] if pending and pending[0] == name else uuid.uuid4().hex
+            if pending:
+                ok, why = pending_reusable(con, request)
+                if not ok:
+                    # reconcile: plan() just re-counted every compartment and the server isn't there,
+                    # so the old attempt didn't create one; its token can't be re-sent safely any more.
+                    log(f"earlier launch of {pending[0]} not found after a full re-count and its token is unusable ({why}); "
+                        "starting a NEW request"); notify(f"oracle-arm-grabber: old launch token for {pending[0]} dropped ({why})")
+                    pending = None
+                    save_pending(con, None)
+            if pending:
+                name, token = pending   # retry the unresolved launch: same name, same token, same request
+            else:
+                token = uuid.uuid4().hex
             pending = (name, token)
             save_pending(con, pending, request)   # written BEFORE the call: a crash mid-launch keeps the token
-            subnet, image = cloud.lookup()
             t0 = time.time()
             try:
                 inst = cloud.launch(a, name, subnet, image, keys, token, ud)

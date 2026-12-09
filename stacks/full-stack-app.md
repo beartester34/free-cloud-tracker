@@ -11,7 +11,7 @@
 | Transactional email | **[Resend](https://resend.com/pricing)** | 3,000 transactional emails/month, max 100/day; 1,000 marketing contacts; 10,000 automation runs/month; 3 inboxes; 5 AI credits/month. | Inbound and inbox emails share the transactional quota; broadcasts only to existing contacts; no automation overage on Free. | ✅ No | — not stated |
 | Error tracking | **[Sentry](https://sentry.io/pricing/)** | 5,000 errors, 5M spans, 50 replays, 5 GB logs, 1 GB attachments, 5 GB application metrics, 1 uptime monitor, 1 cron monitor. | One user, 10 custom dashboards; Developer cannot add volume beyond the included allowances. | — not stated | — not stated |
 
-**Card needed:** none of these say a card is required (not stated by: Netlify, Supabase, Sentry).
+**Card:** — not stated: Netlify, Supabase, Sentry · ✅ No: Resend.
 
 **When you outgrow it:** each provider's own page (linked) says what happens past the free limit: some stop the service, some start billing. Check that before you put real users on it.
 

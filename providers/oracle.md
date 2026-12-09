@@ -102,11 +102,11 @@ set compute-core quota standard-a1-core-regional-count to 2 in tenancy where req
 set compute-memory quota standard-a1-memory-count to 12 in tenancy where request.region = <your-home-region>
 set compute-memory quota standard-a1-memory-regional-count to 12 in tenancy where request.region = <your-home-region>
 set compute-core quota standard-e2-micro-core-count to 2 in tenancy where request.region = <your-home-region>
-set block-storage quota total-storage-gb to 200 in tenancy where request.region = <your-home-region>
-set block-storage quota volume-count to 4 in tenancy where request.region = <your-home-region>
+set block-storage quota total-storage-gb to 200 in tenancy where all {request.region = <your-home-region>, request.ad = '<your-AD-name>'}
+set block-storage quota volume-count to 4 in tenancy where all {request.region = <your-home-region>, request.ad = '<your-AD-name>'}
 ```
 
-This caps servers at the free shapes (2 Arm OCPUs / 12 GB, 2 AMD micros) in your home region. Two limits to know: it covers servers and disks only (databases, load balancers and storage buckets aren't capped by these lines), and Oracle applies the disk lines per availability domain, so in a region with three domains the line above allows up to 200 GB in *each*. If your region has more than one domain, add `request.ad` conditions so the domains you use add up to 200 GB at most (e.g. 200 in the one you use, 0 in the rest; [quota syntax](https://docs.oracle.com/en-us/iaas/Content/Quotas/Concepts/quota_policy_syntax.htm)), then check the result with `oci limits quota list`. The budget alarm below only warns you; it doesn't stop spending.
+This caps servers at the free shapes (2 Arm OCPUs / 12 GB, 2 AMD micros) in your home region. Two limits to know: it covers servers and disks only (databases, load balancers and storage buckets aren't capped by these lines), and disk quotas apply per availability domain, so the disk lines name one domain (`<your-AD-name>`, e.g. `xyzA:AP-HYDERABAD-1-AD-1`; list yours with `oci iam availability-domain list`). The `zero` lines above keep every other domain at 0, so the total stays at 200 GB. Use the same domain in the grabber (`--ad`). Check the result with `oci limits quota list`. The budget alarm below only warns you; it doesn't stop spending.
 
 ### 2. Add a $1 budget alarm
 

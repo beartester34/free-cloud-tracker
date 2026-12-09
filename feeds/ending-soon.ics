@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Free cloud offers ending
 BEGIN:VEVENT
 UID:b44309882558097e@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Vercel: ends - Muse Ember 1.1 is free on Vercel AI Gateway through 
  December 15\, then standard billing.
@@ -22,7 +22,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0496450af7f4d469@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:Meta: ends - Muse Ember 1.1 is free on Muse Code and the Meta Model
   API through December 15.
@@ -36,14 +36,14 @@ DESCRIPTION:Ends in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:68d12db399ece84b@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+UID:ace85cc88225ee0a@free-cloud-tracker
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20261231
-SUMMARY:IBM Cloud: ends - 40+ always-free Lite products\; USD 200 credit va
- lid for 30 days for first-time Pay-as-you-go accounts.
+SUMMARY:IBM Cloud: ends - Promotions listed on IBM's free page end on this 
+ date\; the Lite products themselves don't
 URL:https://www.ibm.com/cloud/free
-DESCRIPTION:40+ always-free Lite products\; USD 200 credit valid for 30 day
- s for first-time Pay-as-you-go accounts. https://www.ibm.com/cloud/free
+DESCRIPTION:Promotions listed on IBM's free page end on this date\; the Lit
+ e products themselves don't https://www.ibm.com/cloud/free
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
@@ -51,15 +51,14 @@ DESCRIPTION:Ends in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:593fc029cf00db5e@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+UID:f40c82c731f9c86d@free-cloud-tracker
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20261231
-SUMMARY:Pinecone: ends - Starter: 2 GB storage\, 2M write units/month\, 1M 
- read units/month\, 1 GB egress/month\; Standard trial: $300 credits for 3 
+SUMMARY:Pinecone: ends - Doubled embedding-token promotion ends\; the Start
+ er plan continues
 URL:https://www.pinecone.io/pricing/
-DESCRIPTION:Starter: 2 GB storage\, 2M write units/month\, 1M read units/mo
- nth\, 1 GB egress/month\; Standard trial: $300 credits for 3 weeks. https:
- //www.pinecone.io/pricing/
+DESCRIPTION:Doubled embedding-token promotion ends\; the Starter plan conti
+ nues https://www.pinecone.io/pricing/
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
@@ -67,15 +66,14 @@ DESCRIPTION:Ends in 3 days
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:46f8d50ca4c77b45@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+UID:6c6a77370c9e627d@free-cloud-tracker
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20261231
-SUMMARY:Unkey: ends - 150\,000 billable operations/month\, 1\,000 API keys\
- , 7-day request logs\, 30-day audit logs\; separate $5 first-month Comput
+SUMMARY:Unkey: ends - $5 first-month Compute promotion ends\; the free API 
+ tier continues
 URL:https://www.unkey.com/docs/platform/billing/plans
-DESCRIPTION:150\,000 billable operations/month\, 1\,000 API keys\, 7-day re
- quest logs\, 30-day audit logs\; separate $5 first-month Compute credit. h
- ttps://www.unkey.com/docs/platform/billing/plans
+DESCRIPTION:$5 first-month Compute promotion ends\; the free API tier conti
+ nues https://www.unkey.com/docs/platform/billing/plans
 BEGIN:VALARM
 TRIGGER:-P3D
 ACTION:DISPLAY
@@ -84,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe75674f16c5f6a8@free-cloud-tracker
-DTSTAMP:20261209T071217Z
+DTSTAMP:20261209T072622Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Val Town: ends - Val Town is shutting down
 URL:https://www.val.town/pricing
