@@ -15,7 +15,7 @@
 
 <p align="center"><a href="#whats-new">What's new</a> · <a href="#free-tiers-and-credits">Free tiers</a> · <a href="#vps-prices">VPS prices</a> · <a href="#use-the-data">Use the data</a> · <a href="https://cloud.bearbuilds.dev">Website</a></p>
 
-<p align="center">[💸 $0 stacks](stacks/README.md) · [🪦 Free tier graveyard](graveyard.md) · [📡 RSS feed](https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/news.xml) · [📅 Ending-soon calendar](https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/ending-soon.ics) · Full breakdowns: [Oracle](providers/oracle.md)</p>
+<p align="center"><a href="stacks/README.md">💸 $0 stacks</a> · <a href="graveyard.md">🪦 Free tier graveyard</a> · <a href="https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/news.xml">📡 RSS feed</a> · <a href="https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/ending-soon.ics">📅 Ending-soon calendar</a><br>Full breakdowns: <a href="providers/oracle.md">Oracle</a></p>
 
 ## What's new
 
