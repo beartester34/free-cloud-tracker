@@ -1,0 +1,14 @@
+[
+ {
+  "provider": "PlanetScale",
+  "source": "https://planetscale.com/pricing",
+  "checked": "2026-12-09",
+  "category": "database"
+ },
+ {
+  "provider": "Heroku",
+  "source": "https://www.heroku.com/pricing",
+  "checked": "2026-12-09",
+  "category": "hosting"
+ }
+]

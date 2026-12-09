@@ -1,0 +1,58 @@
+[
+ {
+  "provider": "Hostinger",
+  "plan": "KVM 1",
+  "vcpu": 1,
+  "ram_gb": 4,
+  "disk_gb": 50,
+  "traffic_tb": 4,
+  "usd_month": 6.49,
+  "usd_per_gb_ram": 1.62,
+  "note": "24-month term, paid upfront ($155.76 today); renews at $11.99/mo for 24 months",
+  "gpu": false,
+  "source": "https://www.hostinger.com/vps-hosting",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Hostinger",
+  "plan": "KVM 2",
+  "vcpu": 2,
+  "ram_gb": 8,
+  "disk_gb": 100,
+  "traffic_tb": 8,
+  "usd_month": 8.79,
+  "usd_per_gb_ram": 1.1,
+  "note": "24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24 months",
+  "gpu": false,
+  "source": "https://www.hostinger.com/vps-hosting",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Hostinger",
+  "plan": "KVM 4",
+  "vcpu": 4,
+  "ram_gb": 16,
+  "disk_gb": 200,
+  "traffic_tb": 16,
+  "usd_month": 12.99,
+  "usd_per_gb_ram": 0.81,
+  "note": "24-month term, paid upfront ($311.76 today); renews at $28.99/mo for 24 months",
+  "gpu": false,
+  "source": "https://www.hostinger.com/vps-hosting",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Hostinger",
+  "plan": "KVM 8",
+  "vcpu": 8,
+  "ram_gb": 32,
+  "disk_gb": 400,
+  "traffic_tb": 32,
+  "usd_month": 25.99,
+  "usd_per_gb_ram": 0.81,
+  "note": "24-month term, paid upfront ($623.76 today); renews at $49.99/mo for 24 months",
+  "gpu": false,
+  "source": "https://www.hostinger.com/vps-hosting",
+  "verified": "2026-12-09"
+ }
+]

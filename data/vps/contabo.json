@@ -1,0 +1,44 @@
+[
+ {
+  "provider": "Contabo",
+  "plan": "Cloud VPS 4",
+  "vcpu": 4,
+  "ram_gb": 8,
+  "disk_gb": 100,
+  "traffic_tb": 0,
+  "eur_month": 5.76,
+  "eur_per_gb_ram": 0.72,
+  "note": "Effective monthly rate for a 24-month subscription, including applicable taxes; one-time setup fee applies to new Cloud VPS 4 instances on monthly contracts.",
+  "gpu": false,
+  "source": "https://contabo.com/en/vps/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Contabo",
+  "plan": "Cloud VPS 16",
+  "vcpu": 16,
+  "ram_gb": 64,
+  "disk_gb": 500,
+  "traffic_tb": 0,
+  "eur_month": 32,
+  "eur_per_gb_ram": 0.5,
+  "note": "Effective monthly rate for a 24-month subscription, including applicable taxes.",
+  "gpu": false,
+  "source": "https://contabo.com/en/vps/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Contabo",
+  "plan": "Cloud VPS 18",
+  "vcpu": 18,
+  "ram_gb": 96,
+  "disk_gb": 600,
+  "traffic_tb": 0,
+  "eur_month": 39,
+  "eur_per_gb_ram": 0.41,
+  "note": "Effective monthly rate for a 24-month subscription, including applicable taxes.",
+  "gpu": false,
+  "source": "https://contabo.com/en/vps/",
+  "verified": "2026-12-09"
+ }
+]

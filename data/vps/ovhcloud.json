@@ -1,0 +1,58 @@
+[
+ {
+  "provider": "OVHcloud",
+  "plan": "VPS-1",
+  "vcpu": 2,
+  "ram_gb": 4,
+  "disk_gb": 40,
+  "traffic_tb": 0,
+  "usd_month": 4.54,
+  "usd_per_gb_ram": 1.14,
+  "note": "From $4.54/month; Asia-Pacific regions have a 500 GB monthly traffic quota",
+  "gpu": false,
+  "source": "https://www.ovhcloud.com/en/vps/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "OVHcloud",
+  "plan": "VPS-2",
+  "vcpu": 4,
+  "ram_gb": 8,
+  "disk_gb": 75,
+  "traffic_tb": 0,
+  "usd_month": 8.5,
+  "usd_per_gb_ram": 1.06,
+  "note": "From $8.50/month; Asia-Pacific regions have a 1 TB monthly traffic quota",
+  "gpu": false,
+  "source": "https://www.ovhcloud.com/en/vps/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "OVHcloud",
+  "plan": "VPS-3",
+  "vcpu": 6,
+  "ram_gb": 12,
+  "disk_gb": 100,
+  "traffic_tb": 0,
+  "usd_month": 12.32,
+  "usd_per_gb_ram": 1.03,
+  "note": "From $12.32/month; Asia-Pacific regions have a 1 TB monthly traffic quota",
+  "gpu": false,
+  "source": "https://www.ovhcloud.com/en/vps/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "OVHcloud",
+  "plan": "VPS-4",
+  "vcpu": 8,
+  "ram_gb": 24,
+  "disk_gb": 200,
+  "traffic_tb": 0,
+  "usd_month": 23.37,
+  "usd_per_gb_ram": 0.97,
+  "note": "From $23.37/month; Asia-Pacific regions have a 3 TB monthly traffic quota",
+  "gpu": false,
+  "source": "https://www.ovhcloud.com/en/vps/",
+  "verified": "2026-12-09"
+ }
+]

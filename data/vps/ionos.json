@@ -1,0 +1,58 @@
+[
+ {
+  "provider": "IONOS",
+  "plan": "VPS S+",
+  "vcpu": 1,
+  "ram_gb": 2,
+  "disk_gb": 60,
+  "traffic_tb": 0,
+  "usd_month": 6,
+  "usd_per_gb_ram": 3.0,
+  "note": "Cancel anytime",
+  "gpu": false,
+  "source": "https://www.ionos.com/servers/vps",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "IONOS",
+  "plan": "VPS M+",
+  "vcpu": 2,
+  "ram_gb": 4,
+  "disk_gb": 120,
+  "traffic_tb": 0,
+  "usd_month": 14,
+  "usd_per_gb_ram": 3.5,
+  "note": "Cancel anytime",
+  "gpu": false,
+  "source": "https://www.ionos.com/servers/vps",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "IONOS",
+  "plan": "VPS L+",
+  "vcpu": 4,
+  "ram_gb": 8,
+  "disk_gb": 240,
+  "traffic_tb": 0,
+  "usd_month": 25,
+  "usd_per_gb_ram": 3.12,
+  "note": "Cancel anytime",
+  "gpu": false,
+  "source": "https://www.ionos.com/servers/vps",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "IONOS",
+  "plan": "VPS XL+",
+  "vcpu": 8,
+  "ram_gb": 16,
+  "disk_gb": 480,
+  "traffic_tb": 0,
+  "usd_month": 47,
+  "usd_per_gb_ram": 2.94,
+  "note": "Cancel anytime",
+  "gpu": false,
+  "source": "https://www.ionos.com/servers/vps",
+  "verified": "2026-12-09"
+ }
+]

@@ -1,0 +1,38 @@
+{
+ "built": "2026-12-09",
+ "last_checked": "2026-12-09",
+ "schema_version": 2,
+ "license": "CC-BY-4.0",
+ "count_rule": "vps_plans counts plans with a public price, excluding GPU and unlisted-price plans (same rule as the website)",
+ "counts": {
+  "vps_plans": 361,
+  "vps_plans_in_files": 409,
+  "free_tiers": 64,
+  "news": 6,
+  "providers": 81
+ },
+ "providers_vps": [
+  "atlantic-net",
+  "aws-lightsail",
+  "buyvm",
+  "civo",
+  "contabo",
+  "digitalocean",
+  "hetzner",
+  "hostinger",
+  "hostwinds",
+  "interserver",
+  "ionos",
+  "kamatera",
+  "linode",
+  "netcup",
+  "oracle-cloud",
+  "ovhcloud",
+  "racknerd",
+  "ramnode",
+  "scaleway",
+  "time4vps",
+  "upcloud",
+  "vultr"
+ ]
+}

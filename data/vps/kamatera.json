@@ -1,0 +1,44 @@
+[
+ {
+  "provider": "Kamatera",
+  "plan": "Basic",
+  "vcpu": 1,
+  "ram_gb": 1,
+  "disk_gb": 20,
+  "traffic_tb": 5,
+  "usd_month": 4,
+  "usd_per_gb_ram": 4.0,
+  "note": null,
+  "gpu": false,
+  "source": "https://www.kamatera.com/pricing/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Kamatera",
+  "plan": "Standard",
+  "vcpu": 2,
+  "ram_gb": 2,
+  "disk_gb": 20,
+  "traffic_tb": 5,
+  "usd_month": 25,
+  "usd_per_gb_ram": 12.5,
+  "note": null,
+  "gpu": false,
+  "source": "https://www.kamatera.com/pricing/",
+  "verified": "2026-12-09"
+ },
+ {
+  "provider": "Kamatera",
+  "plan": "Pro",
+  "vcpu": 2,
+  "ram_gb": 4,
+  "disk_gb": 20,
+  "traffic_tb": 5,
+  "usd_month": 39,
+  "usd_per_gb_ram": 9.75,
+  "note": null,
+  "gpu": false,
+  "source": "https://www.kamatera.com/pricing/",
+  "verified": "2026-12-09"
+ }
+]
