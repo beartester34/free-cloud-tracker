@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beartester34/free-cloud-tracker",
+  "title": "Free Cloud Tracker",
+  "description": "Free cloud tiers, credits and VPS prices, each checked on the provider's official page.",
+  "repository": {
+    "url": "https://github.com/beartester34/free-cloud-tracker",
+    "source": "github"
+  },
+  "websiteUrl": "https://cloud.bearbuilds.dev",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cloud.bearbuilds.dev/mcp"
+    }
+  ]
+}
