@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--09-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
-  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-361-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-353-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
   <a href="#use-the-data"><img src="https://img.shields.io/badge/data-JSON-0b0b0b?style=flat-square" alt=""></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-0b0b0b?style=flat-square" alt=""></a>
@@ -182,7 +182,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 |:--|:--|:--|:--:|
 | **[Backblaze B2](https://www.backblaze.com/cloud-storage)**<br><sub>always free</sub> | Free egress up to 3 times average monthly stored data; free API transactions. | Free egress depends on average monthly stored data; no concrete free storage allowance is stated. | ✅&nbsp;No |
 | **[BorgBase](https://www.borgbase.com/)**<br><sub>always free</sub> | 10 GB of backup storage and 2 repositories free forever; no API or data transfer charges. | Limited to 10 GB and 2 backup repositories. | — |
-| **[Cloudflare R2](https://developers.cloudflare.com/r2/pricing/)**<br><sub>always free</sub> | Monthly: 10 GB-month Standard storage, 1 million Class A requests, 10 million Class B requests; direct R2 egress free. | Free tier applies only to Standard storage; excess usage is billed; connected metered services may charge separately. | ✅&nbsp;No |
+| **[Cloudflare R2](https://developers.cloudflare.com/r2/pricing/)**<br><sub>always free</sub> | Monthly: 10 GB-month Standard storage, 1 million Class A requests, 10 million Class B requests; direct R2 egress free. | Free tier applies only to Standard storage; excess usage is billed; connected metered services may charge separately. | — |
 | **[Cloudinary](https://cloudinary.com/pricing)**<br><sub>monthly credits</sub> | Image and Video APIs: 25 credits/month, 3 users, 1 account, free forever. Separate DAM trial: 30 days, 25 GB storage, 3 users, 1 account. | API resources share 25 monthly credits; 2 GB video bandwidth per credit is paid-only. DAM is a separate 30-day trial. | ✅&nbsp;No |
 | **[Filebase](https://filebase.com/pricing/)**<br><sub>always free</sub> | 5 GB shared Object Storage/IPFS storage, 500 pinned files, 10 GB IPFS egress, free object egress, 100K Class A and 1M Class B operations. | For testing and learning; storage is shared across Object Storage and IPFS; additional storage and IPFS bandwidth not included. | — |
 | **[Pinata](https://pinata.cloud/pricing)**<br><sub>always free</sub> | $0/month: 1 GB storage, 500 files, 10 GB bandwidth, 10K requests, and 1 gateway. | Limited to 500 files and 10K requests; private files and custom gateway domains are not included. | — |
@@ -306,7 +306,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 | **[Bugfender](https://bugfender.com/pricing/)**<br><sub>always free</sub> | 100,000 log lines/day with 24-hour retention; 2,000 devices, unlimited team members and unlimited apps. | Free plan excludes crash reporting, user feedback collection, API access and webhooks. | ✅&nbsp;No |
 | **[Comet](https://www.comet.com/site/pricing/)**<br><sub>always free</sub> | Opik Free Cloud: 25,000 spans/month, 60-day retention, up to 10 team members per plan card; self-hosted Open Source is $0. | Free Cloud has no additional spans or retention extensions; Ollie is a free trial, then requires purchased tokens. | — |
 | **[Cronitor](https://cronitor.io/pricing)**<br><sub>always free</sub> | 5 monitors, 1 user, 1 status page, 50 subscribers, 100,000 analytics/error events; email and chat alerts; 5-minute checks. | Marketed for side projects and homelabs; no SMS, on-call integrations, synthetic browser checks, branded or private status pages. | — |
-| **[Datadog](https://www.datadoghq.com/pricing/)**<br><sub>always free</sub> | Infrastructure: up to 5 Basic hosts, 1-day metric retention. Agent Observability: 40K LLM spans/month, 15-day trace retention. | Infrastructure Free tier is available after the trial ends; more hosts or longer metric retention require a paid plan. | ✅&nbsp;No |
+| **[Datadog](https://www.datadoghq.com/pricing/)**<br><sub>always free</sub> | Infrastructure: up to 5 Basic hosts, 1-day metric retention. Agent Observability: 40K LLM spans/month, 15-day trace retention. | Infrastructure Free tier is available after the trial ends; more hosts or longer metric retention require a paid plan. | ⚠️&nbsp;Sometimes<br><sub>Agent observability free plan says no card; card terms for other free products are not stated</sub> |
 | **[Dead Man's Snitch](https://deadmanssnitch.com/docs/faq)**<br><sub>always free</sub> | 1 free Snitch with hourly, daily, weekly, or monthly monitoring intervals; 2 years of history. | Only 1 Snitch and standard intervals; enhanced intervals and premium features require a paid plan. | — |
 | **[Grafana Cloud](https://grafana.com/pricing/)**<br><sub>always free</sub> | Monthly: 10k active metric series; 50 GB each of logs, traces and profiles ingested; 500 virtual user hours; 3 active visualization users. | Free plan has usage limits and 14-day telemetry retention; pay-as-you-go overages require Pro, starting at $19/month plus usage. | ✅&nbsp;No |
 | **[Hyperping](https://hyperping.com/powered-by)**<br><sub>always free</sub> | 1 basic public status page, 20 monitors with 5-minute checks, 1 seat, Hyperping-hosted domain, custom logo, colors and theme. | Marketed for personal projects; no subscriber notifications; custom domains require a paid plan. | ✅&nbsp;No |
@@ -512,7 +512,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 
 </details>
 
-<sub>All 361 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
+<sub>All 353 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
 
 ## Use the data
 

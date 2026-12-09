@@ -63,6 +63,8 @@ def args():
     ap.add_argument("--name-prefix", default=os.environ.get("NAME_PREFIX", "arm"))
     ap.add_argument("--dry-run", action="store_true", help="check everything, launch nothing")
     ap.add_argument("--stats", action="store_true", help="print what the grabber has learned and exit")
+    ap.add_argument("--clear-pending", action="store_true",
+                    help="after YOU checked the Oracle console: forget an unresolved launch that can't be retried safely")
     a = ap.parse_args()
     if a.count * a.ocpus > CAP_OCPU or a.count * a.memory > CAP_MEM:
         ap.error(f"{a.count} x {a.ocpus} OCPU / {a.memory} GB is over the free {CAP_OCPU} OCPU / {CAP_MEM} GB")
@@ -427,11 +429,15 @@ def main_loop(a):
                 save_pending(con, None)
             if pending:
                 ok, why = pending_reusable(con, request)
+                if not ok and not a.clear_pending:
+                    # One re-count is not proof the old attempt created nothing (it may still appear).
+                    # Its token can't be re-sent safely any more, so stop and let a human reconcile.
+                    msg = (f"unresolved launch of {pending[0]} can't be retried safely ({why}) and it isn't visible yet. "
+                           "Check the Oracle console (all compartments). If no such server exists, rerun with --clear-pending.")
+                    notify(f"oracle-arm-grabber: STOPPED: {msg}")
+                    raise Fatal(msg)
                 if not ok:
-                    # reconcile: plan() just re-counted every compartment and the server isn't there,
-                    # so the old attempt didn't create one; its token can't be re-sent safely any more.
-                    log(f"earlier launch of {pending[0]} not found after a full re-count and its token is unusable ({why}); "
-                        "starting a NEW request"); notify(f"oracle-arm-grabber: old launch token for {pending[0]} dropped ({why})")
+                    log(f"--clear-pending: forgetting the unresolved launch of {pending[0]} ({why}) as you checked the console")
                     pending = None
                     save_pending(con, None)
             if pending:

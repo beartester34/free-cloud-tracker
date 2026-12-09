@@ -3,9 +3,9 @@
  "last_checked": "2026-12-09",
  "schema_version": 2,
  "license": "CC-BY-4.0",
- "count_rule": "vps_plans: plans with a public price above $0, excluding GPU and unlisted-price plans (same rule as the website). free_tiers excludes providers with no free tier",
+ "count_rule": "vps_plans: plans with a public price above $0, excluding GPU, unlisted-price and unavailable plans (same rule as the website). free_tiers excludes providers with no free tier",
  "counts": {
-  "vps_plans": 361,
+  "vps_plans": 353,
   "vps_plans_in_files": 409,
   "free_tiers": 290,
   "news": 6,

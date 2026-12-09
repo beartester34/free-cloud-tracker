@@ -1,7 +1,7 @@
 [
  {
   "provider": "Oracle Cloud",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "2 AMD micro VMs (1 GB each); Arm: 1,500 OCPU-hours and 9,000 GB-hours/month (2 OCPUs/12 GB); 200 GB combined boot/block storage.",
   "card": "yes",
   "catch": "Compute and block storage must be in the home region; capacity may be unavailable; idle compute instances may be reclaimed.",
@@ -23,7 +23,7 @@
  },
  {
   "provider": "Google Cloud",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "1 e2-micro instance/month; 5 GB-months Standard Storage; 1 TB BigQuery queries/month; plus $300 credit for new customers.",
   "card": "yes",
   "catch": "Free tier is for eligible customers, within product-specific limits that may change; $300 credit is for new customers only.",
@@ -35,7 +35,7 @@
   "what_formal": "1 e2-micro VM per month, 5 GB-months storage and more; $300 credit for new customers",
   "catch_formal": "Not charged until you upgrade",
   "offer_kind": "always_free",
-  "card_note": "The supplied page does not state whether a payment card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
@@ -67,7 +67,7 @@
  },
  {
   "provider": "Azure",
-  "type": "trial + always free",
+  "type": "credits",
   "what": "$200 credit for 30 days; monthly free amounts of 20+ services for 12 months for new customers and 65+ always-free services.",
   "card": "yes",
   "catch": "Free account is for new customers; move to pay-as-you-go after 30 days or credit exhaustion to keep services, otherwise they are disabled.",
@@ -89,7 +89,7 @@
  },
  {
   "provider": "Vultr",
-  "type": "always free (by application)",
+  "type": "program",
   "what": "Free cloud compute instance: 1 vCPU, 512 MB RAM, 10 GB SSD and IPv4 address; available in Miami, Seattle and Frankfurt.",
   "card": "yes",
   "catch": "Apply for early access; limited quantities, identity and intended-use validation, and randomized admission influenced by a weighted score.",
@@ -123,7 +123,7 @@
   "what_formal": "100,000 requests per day, 10 ms CPU per request",
   "catch_formal": "Free plan also covers limited KV, Pages Functions and Hyperdrive use",
   "offer_kind": "always_free",
-  "card_note": "The page does not state whether a payment card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "daily",
   "ends": null,
@@ -133,7 +133,7 @@
  },
  {
   "provider": "Netlify",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "300 usage credits per month; unlimited deploy previews; global CDN; 1 free member.",
   "card": "unknown",
   "catch": "Hard monthly credit limit; reaching it pauses all projects on the account until the next billing cycle or upgrade.",
@@ -154,7 +154,7 @@
  },
  {
   "provider": "Render",
-  "type": "always free + trial",
+  "type": "always free",
   "what": "750 web-service instance hours/workspace/month; 1 free 1 GB Postgres database for 30 days; 1 free in-memory Key Value instance; free static sites.",
   "card": "no",
   "catch": "Not for production. Web services sleep after 15 min idle and lose local files; Postgres expires after 30 days; Key Value loses data on restart.",
@@ -176,7 +176,7 @@
  },
  {
   "provider": "Railway",
-  "type": "always free + trial",
+  "type": "monthly credits",
   "what": "$5 usage credits/month; 1 project, 3 services; up to 1 vCPU/0.5 GB RAM per service; 0.5 GB volume. New-account trial: $5 once for 30 days.",
   "card": "no",
   "catch": "Free services sleep after 5–10 min without outbound traffic. Trial deployments stop at expiry or credit exhaustion; downgrade and redeploy.",
@@ -197,7 +197,7 @@
  },
  {
   "provider": "Fly.io",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "$5 usage/month with a card; $1 once for 7 days without a card. Covers 1 Developer Postgres cluster costing $4/month within the allowance.",
   "card": "conditional",
   "catch": "Personal organization only, 1 member, up to 3 Machines. Exhausting $5 auto-switches to paid billing for the whole month from the first cent.",
@@ -367,7 +367,7 @@
  {
   "provider": "IBM Cloud",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "40+ always-free Lite products; USD 200 credit valid for 30 days for first-time Pay-as-you-go accounts.",
   "card": "yes",
   "catch": "One Lite instance per service; apps sleep after 10 inactive days; Lite instances deleted after 30. Credit excludes third-party offerings.",
@@ -380,17 +380,18 @@
   "card_note": "Payment details required up front; nominal card verification hold, typically about USD 1.",
   "commercial_use": "unknown",
   "reset_period": "monthly",
-  "ends": "2026-12-31",
   "subcategory": "cloud services",
   "hosting": "hosted",
   "card_source": "page",
   "rechecked": "2026-12-09",
-  "ends_what": "Promotions listed on IBM's free page end on this date; the Lite products themselves don't"
+  "ends_what": "Promotions listed on IBM's free page end on this date; the Lite products themselves don't",
+  "promo_ends": "2026-12-31",
+  "ends": null
  },
  {
   "provider": "Alibaba Cloud",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "credits",
   "what": "ECS: USD 90 credit valid for 3 months; Model Studio free tokens for 400+ models; 2,000 free images; 1,650 seconds of video.",
   "card": "conditional",
   "catch": "First use of each product; one account per user; ECS requires eligible new computing users; enterprise offers require company verification.",
@@ -446,7 +447,7 @@
   "what_formal": "$250 of free credit for the first month you sign up",
   "catch_formal": "For new customers; valid for the first month after signup.",
   "offer_kind": "credits_once",
-  "card_note": "The page does not state whether a card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "one-time",
   "ends": null,
@@ -491,7 +492,7 @@
   "what_formal": "Free 30-day trial",
   "catch_formal": "",
   "offer_kind": "trial",
-  "card_note": "The page does not state whether a card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "one-time",
   "ends": null,
@@ -524,7 +525,7 @@
  {
   "provider": "Deno Deploy",
   "category": "hosting",
-  "type": "always free",
+  "type": "shutting down",
   "what": "$0/month: 1M requests/month, 20 GiB monthly egress, 10 CPU hr, 150 GiB-hr memory, 10 apps, 10 GiB revision storage, 1 GiB KV storage.",
   "card": "unknown",
   "catch": "For personal use and smaller projects; service sunsets in April 2027. Exact shutdown day is not stated.",
@@ -568,7 +569,7 @@
  {
   "provider": "Zeabur",
   "category": "hosting",
-  "type": "trial",
+  "type": "free tool, your cloud bill",
   "what": "$0/month to manage 1 own server; 2C4G build CI, 48-hour log retention, 50 MB single-file uploads. Dev and Pro offer 14 days free.",
   "card": "no",
   "catch": "Free plan manages a server you own elsewhere; build CI specifications are not runtime compute.",
@@ -580,7 +581,7 @@
   "what_formal": "Free plan ($0); new users get a 14-day free trial of Dev or Pro.",
   "catch_formal": "Trial applies to Dev or Pro; Team has no free trial.",
   "offer_kind": "byoc_tool",
-  "card_note": "The supplied page does not state whether a payment card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "none",
   "ends": null,
@@ -591,7 +592,7 @@
  {
   "provider": "Firebase",
   "category": "hosting",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Spark Hosting: 10 GB storage, 360 MB/day transfer; Firestore: 1 GiB storage, 50K reads/day, 20K writes/day. Eligible Blaze upgrades: $300 credit.",
   "card": "no",
   "catch": "Quotas apply per project; reset periods vary by product. $300 credit requires an eligible Blaze upgrade.",
@@ -658,7 +659,7 @@
  {
   "provider": "Val Town",
   "category": "hosting",
-  "type": "always free",
+  "type": "shutting down",
   "what": "100,000 runs/day; unlimited public vals; 15-minute cron intervals; 1-minute runtime/run; 3-day log retention; email yourself.",
   "card": "no",
   "catch": "Shuts down January 10, 2027; no custom domains on Free.",
@@ -669,7 +670,6 @@
   "card_proof": "There is a generous free plan, and no credit card required.",
   "what_formal": "Free plan: 100,000 runs/day, unlimited public vals, 15-minute cron intervals, 1-minute run time, 3-day log retention, and more.",
   "catch_formal": "No custom domains; Val Town is shutting down on January 10, 2027.",
-  "ends": "2027-01-10",
   "ends_what": "Val Town is shutting down",
   "offer_kind": "closing",
   "card_note": "No card requirement is stated.",
@@ -677,7 +677,9 @@
   "reset_period": "daily",
   "subcategory": "serverless functions",
   "hosting": "hosted",
-  "rechecked": "2026-12-09"
+  "rechecked": "2026-12-09",
+  "promo_ends": "2027-01-10",
+  "ends": null
  },
  {
   "provider": "Leapcell",
@@ -706,7 +708,7 @@
   "category": "storage",
   "type": "always free",
   "what": "Monthly: 10 GB-month Standard storage, 1 million Class A requests, 10 million Class B requests; direct R2 egress free.",
-  "card": "no",
+  "card": "unknown",
   "catch": "Free tier applies only to Standard storage; excess usage is billed; connected metered services may charge separately.",
   "proof": "You can use the following amount of storage and operations each month for free.",
   "checked": "2026-12-09",
@@ -716,7 +718,7 @@
   "what_formal": "Monthly free tier: 10 GB-month storage, 1 million Class A requests, 10 million Class B requests, and free egress.",
   "catch_formal": "Free tier applies only to Standard storage, not Infrequent Access storage.",
   "offer_kind": "always_free",
-  "card_note": "No card requirement is stated.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
@@ -727,7 +729,7 @@
  {
   "provider": "Cloudinary",
   "category": "storage",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Image and Video APIs: 25 credits/month, 3 users, 1 account, free forever. Separate DAM trial: 30 days, 25 GB storage, 3 users, 1 account.",
   "card": "no",
   "catch": "API resources share 25 monthly credits; 2 GB video bandwidth per credit is paid-only. DAM is a separate 30-day trial.",
@@ -761,7 +763,7 @@
   "what_formal": "Workers Free: 5 million rows read/day, 100,000 rows written/day, 5 GB total storage, and 10 databases.",
   "catch_formal": "Daily read/write limits and total storage limit apply.",
   "offer_kind": "always_free",
-  "card_note": "The page does not state whether a credit card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "daily",
   "ends": null,
@@ -806,7 +808,7 @@
   "what_formal": "PostgreSQL free plan: $0/month, 1 dedicated VM, 1 CPU, 1 GB RAM, and 1 GB storage; no time limit.",
   "catch_formal": "Cannot select a specific cloud or region; no integrations or connection pooling. Unused services may be shut down.",
   "offer_kind": "always_free",
-  "card_note": "The page does not state whether a credit card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "none",
   "ends": null,
@@ -839,7 +841,7 @@
  {
   "provider": "Redis Cloud",
   "category": "database",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "30 MB storage in 1 database, always free; Pro separately offers the first $200 free.",
   "card": "unknown",
   "catch": "Free uses shared cloud deployment with best-effort SLA and community support; Pro has a $200/month minimum.",
@@ -861,7 +863,7 @@
  {
   "provider": "Pinecone",
   "category": "database",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Starter: 2 GB storage, 2M write units/month, 1M read units/month, 1 GB egress/month; Standard trial: $300 credits for 3 weeks.",
   "card": "unknown",
   "catch": "Starter: AWS us-east-1 only, 5 indexes, 1 project, 2 users; monthly overages blocked until reset or upgrade.",
@@ -874,12 +876,13 @@
   "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "monthly",
-  "ends": "2026-12-31",
   "subcategory": "vector database",
   "hosting": "hosted",
   "card_source": "page",
   "rechecked": "2026-12-09",
-  "ends_what": "Doubled embedding-token promotion ends; the Starter plan continues"
+  "ends_what": "Doubled embedding-token promotion ends; the Starter plan continues",
+  "promo_ends": "2026-12-31",
+  "ends": null
  },
  {
   "provider": "Qdrant Cloud",
@@ -929,7 +932,7 @@
  {
   "provider": "GitLab",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "400 compute minutes per top-level group/month; 10 GiB Git repository and LFS storage/project; 5 users per private top-level group.",
   "card": "conditional",
   "catch": "5-user limit applies only to private top-level groups. Shared runners require a card. Promotional AI credits require a paid plan.",
@@ -973,7 +976,7 @@
  {
   "provider": "CircleCI",
   "category": "devtools",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "30,000 credits/month; up to 6,000 build minutes on small Docker; 5 active users/month; 2 GB storage; 1 GB self-hosted runner network allowance.",
   "card": "no",
   "catch": "Free credits expire after one month without rollover. Build minutes depend on resource class; up to 5 active users/month.",
@@ -1007,7 +1010,7 @@
   "what_formal": "Free Personal plan: 1 user, 100 Docker Hub pulls/hr, 1 private repo; also free Sandboxes, Hardened Images Community, and Docker Sandboxes.",
   "catch_formal": "Free plan is limited to 1 user, 100 Docker Hub pulls per hour, and 1 private repo.",
   "offer_kind": "always_free",
-  "card_note": "The page does not state whether a credit card is required.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "unknown",
   "ends": null,
@@ -1152,7 +1155,7 @@
   "category": "monitoring",
   "type": "always free",
   "what": "Infrastructure: up to 5 Basic hosts, 1-day metric retention. Agent Observability: 40K LLM spans/month, 15-day trace retention.",
-  "card": "no",
+  "card": "conditional",
   "catch": "Infrastructure Free tier is available after the trial ends; more hosts or longer metric retention require a paid plan.",
   "proof": "The Free tier includes up to 40K LLM spans per month with 15-day retention, unlimited context, and unlimited evaluations — no credit card required.",
   "checked": "2026-12-09",
@@ -1160,7 +1163,7 @@
   "what_formal": "Free tier: up to 5 Basic hosts with 1-day metric retention; Agent Observability includes 40K LLM spans/month, 15-day retention, unlimited context and evaluations.",
   "catch_formal": "Limits apply: 5 Basic hosts for infrastructure; Agent Observability free tier allows up to 40K LLM spans per month.",
   "offer_kind": "always_free",
-  "card_note": "Explicitly stated for Agent Observability Free; infrastructure Free tier card requirements are not stated.",
+  "card_note": "Agent observability free plan says no card; card terms for other free products are not stated",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
@@ -1184,7 +1187,7 @@
   "what_formal": "Free-forever plan: 3,000 transactional emails/month (100/day), 1,000 marketing contacts/month, and 10,000 automation runs/month.",
   "catch_formal": "Free plan is limited to 100 transactional emails per day.",
   "offer_kind": "always_free",
-  "card_note": "The page does not state whether a card is required for Free.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "monthly",
   "ends": null,
@@ -1195,7 +1198,7 @@
  {
   "provider": "Mailgun",
   "category": "email-auth",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "100 emails/day; 1 custom sending domain; 1 API key; 1 inbound route; 1-day log retention; 1 user.",
   "card": "no",
   "catch": "Free caps sending at 100 emails/day; Foundation and Scale separately offer 30-day trials before paid subscriptions.",
@@ -1207,7 +1210,7 @@
   "what_formal": "Free plan: 100 emails/day; paid Foundation and Scale plans include a free 30-day trial.",
   "catch_formal": "Free plan is capped at 100 emails/day; the 30-day trial is for paid plans.",
   "offer_kind": "always_free",
-  "card_note": "The page does not state card requirements for Free or the paid-plan trials.",
+  "card_note": "",
   "commercial_use": "unknown",
   "reset_period": "daily",
   "ends": null,
@@ -1437,7 +1440,7 @@
  {
   "provider": "AssemblyAI",
   "category": "ai",
-  "type": "always free",
+  "type": "credits",
   "what": "Up to 185 hours of pre-recorded transcription and up to 333 hours of streaming transcription.",
   "card": "no",
   "catch": "Start free, then pay as you go; free plan allows 5 new streaming connections per minute. No allowance refill is stated.",
@@ -1457,7 +1460,7 @@
  {
   "provider": "Braintrust",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Starter: 1 GB processed data/month, 10,000 scores/month, 10 credits/month ($10 usage), and 14-day data retention.",
   "card": "no",
   "catch": "On-demand charges apply beyond included limits; free Pro access is a separate eligibility-based startup program.",
@@ -1497,7 +1500,7 @@
  {
   "provider": "Composio",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "100,000 tool calls/month; 50,000 trigger events/month; 1M sandbox LLM tokens/month; 3 team members; $2 starting credit.",
   "card": "no",
   "catch": "Usage pauses at caps; managed apps: 20K calls and 10K trigger events/month. Google Maps uses credits from the first call.",
@@ -1517,7 +1520,7 @@
  {
   "provider": "Daytona",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "credits",
   "what": "$200 in free compute included; first 5 GiB of storage free; startups can apply for up to $50,000 in credits.",
   "card": "no",
   "catch": "Signup is described as a free trial; compute-credit expiry and refill terms are unstated. Startup credits are a separate program.",
@@ -1557,7 +1560,7 @@
  {
   "provider": "Exa",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Starter: $10 credits/month plus a $10 bonus; about 2,500 Lite searches/month.",
   "card": "no",
   "catch": "Starter limits: 10 Search QPS, 100 results/search, 50 Agent concurrency. Startup grants require approval and further 1:1 matching.",
@@ -1577,7 +1580,7 @@
  {
   "provider": "Labelbox",
   "category": "ai",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "500 free Labelbox Unit (LBU) credits each month.",
   "card": "conditional",
   "catch": "At the limit, access/export remain available, but new data rows, labels and predictions are blocked until the next billing period.",
@@ -1637,7 +1640,7 @@
  {
   "provider": "Lumenfall",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "credits",
   "what": "$1 signup credit; $0 platform fee, $0 monthly fee, and zero markup on provider pricing.",
   "card": "no",
   "catch": "Model usage costs provider rates; top up after the signup credit is used.",
@@ -1697,7 +1700,7 @@
  {
   "provider": "Modal",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "$30/month compute credits; 3 seats, 250 containers, 10 GPU concurrency, 1 TiB/month free network egress; up to 1 TiB free Volumes.",
   "card": "unknown",
   "catch": "Credits cover Functions and Sandboxes compute, not Model APIs. Tokens are billed from the first request; excess compute is billed.",
@@ -1757,7 +1760,7 @@
  {
   "provider": "Parallel",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Build: $5/month, up to 5,000 free requests/month, up to $80 at signup. Launch: free MCP search. Qualified startups: up to $250 credits.",
   "card": "conditional",
   "catch": "Build bills usage after credits run out; Launch has variable limits suitable for personal/hobbyist use.",
@@ -1777,7 +1780,7 @@
  {
   "provider": "Parseur",
   "category": "ai",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "20 credits/month; 1 credit = 1 page processed. Unlimited mailboxes and extracted fields; 1 user; 90-day document retention.",
   "card": "unknown",
   "catch": "Unused credits expire each billing period; parsing stops at quota until credits are available again. No advanced post-processing.",
@@ -1837,7 +1840,7 @@
  {
   "provider": "Replicate",
   "category": "ai",
-  "type": "trial",
+  "type": "credits",
   "what": "Limited free runs of selected AI models after creating an account; number of free runs unknown.",
   "card": "no",
   "catch": "Selected models only; add billing and purchase credit after the free limit. Commercial rights depend on each model's license.",
@@ -1857,7 +1860,7 @@
  {
   "provider": "Roboflow",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "10 credits/month, enough for approximately 30 model trainings or 80,000 inferences; 20 projects and unlimited admin seats.",
   "card": "no",
   "catch": "Credits do not roll over. Free projects start public; choose Private. Some commercially self-hosted models require an Enterprise add-on.",
@@ -1897,7 +1900,7 @@
  {
   "provider": "supermemory",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "$5 credits/month: 1 million memory-ingestion tokens OR 5 million SuperRAG text tokens OR 1 million searches; 1 team seat, unlimited end users.",
   "card": "unknown",
   "catch": "Included credits reset monthly; usage requires a credit balance. Free Scale for 3 months is a separate qualifying startup/research offer.",
@@ -1917,7 +1920,7 @@
  {
   "provider": "Tavily",
   "category": "ai",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "1,000 free API credits per month.",
   "card": "no",
   "catch": "Credit consumption varies by endpoint, search or extraction depth, and research model.",
@@ -1937,7 +1940,7 @@
  {
   "provider": "Valyu",
   "category": "ai",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "2,000 free credits/month with a work email; 1,000 free credits/month with a personal or university email.",
   "card": "conditional",
   "catch": "No rollover. After the initial standard-source allowance, free credits cover only web search, arXiv and PubMed.",
@@ -1957,7 +1960,7 @@
  {
   "provider": "Zenable",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "5,000 credits per seat per week with hosted inference; separate 14-day Professional trial.",
   "card": "unknown",
   "catch": "Free tier is for individual developers; no team management or BYOK. Credits refill weekly.",
@@ -1977,7 +1980,7 @@
  {
   "provider": "Kiro",
   "category": "programs",
-  "type": "credits",
+  "type": "program",
   "what": "Eligible startups can apply for up to 1 year of free Kiro Pro+; tier limits are 2, 50, or 100 users.",
   "card": "unknown",
   "catch": "Early-stage to Series A VC-backed startups; approval required; active AWS Activate Credits exclude eligibility; overages may cost extra.",
@@ -2017,7 +2020,7 @@
  {
   "provider": "JetBrains AI",
   "category": "ai",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "3 AI credits every 30 days and unlimited IDE AI completion; separate 30-day AI Pro trial on first activation.",
   "card": "unknown",
   "catch": "Commercial IDE versions only; excludes IDEA without Ultimate, PyCharm without Pro, and Android Studio. Credits do not roll over.",
@@ -2037,7 +2040,7 @@
  {
   "provider": "Hookdeck",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Managed Starter: 50,000 events/month free, unlimited seats, 7-day retention. Self-hosted Apache 2.0 software is always free.",
   "card": "unknown",
   "catch": "Managed overage costs $10/million events, billed in 10,000-event chunks; delivery to each destination counts separately.",
@@ -2057,7 +2060,7 @@
  {
   "provider": "Tyk",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "free to self-host",
   "what": "Free self-hosted Tyk Gateway and Pump under MPL 2.0; a separate 14-day Self-Managed trial license is available.",
   "card": "unknown",
   "catch": "Run Community Edition on your own infrastructure. Dashboard, Developer Portal, Operator and MDCB require paid licenses.",
@@ -2077,7 +2080,7 @@
  {
   "provider": "Unkey",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "150,000 billable operations/month, 1,000 API keys, 7-day request logs, 30-day audit logs; separate $5 first-month Compute credit.",
   "card": "conditional",
   "catch": "Free API tier excludes team members. Compute promo is once per user/card; startup credits require application and last one year.",
@@ -2088,17 +2091,18 @@
   "card_note": "A card is required before upgrading; Compute's first-month credit is limited to once per user and card.",
   "commercial_use": "unknown",
   "reset_period": "monthly",
-  "ends": "2026-12-31",
   "subcategory": "api management",
   "hosting": "hosted",
   "card_source": "page",
   "rechecked": "2026-12-09",
-  "ends_what": "$5 first-month Compute promotion ends; the free API tier continues"
+  "ends_what": "$5 first-month Compute promotion ends; the free API tier continues",
+  "promo_ends": "2026-12-31",
+  "ends": null
  },
  {
   "provider": "Cerbos Hub",
   "category": "email-auth",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "PoC: $0/month for 100 monthly active principals, 1 workspace, 2 developers and 2 simultaneous PDPs. Development has a 3-month trial.",
   "card": "unknown",
   "catch": "PoC is for trying Cerbos locally: 5 policy builds/week, 5 custom tenants, 1-week audit logs; PDPs run in your environment.",
@@ -2278,7 +2282,7 @@
  {
   "provider": "Trigger.dev",
   "category": "devtools",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "$5 compute credits/month; 20 concurrent runs; unlimited tasks; 5 team members; 10 schedules; 1-day log retention.",
   "card": "no",
   "catch": "Upgrade required to keep running tasks after monthly credits run out; 1,500 API requests/minute.",
@@ -2578,7 +2582,7 @@
  {
   "provider": "LocalOps",
   "category": "devtools",
-  "type": "always free",
+  "type": "free tool, your cloud bill",
   "what": "Free LocalOps platform tier covers up to 12 vCPU and 24 GB on your own cloud account; underlying infrastructure is not free.",
   "card": "no",
   "catch": "You pay AWS, GCP or Azure directly for underlying infrastructure.",
@@ -2598,7 +2602,7 @@
  {
   "provider": "Mergify",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Merge Queue and Test Engine: unlimited users for open source or 5 active contributors for private teams; 7-day data retention.",
   "card": "unknown",
   "catch": "Private teams: 5 active contributors, measured over the last 30 days. Startup credits and the 14-day Max trial are separate offers.",
@@ -2638,7 +2642,7 @@
  {
   "provider": "RepoForge",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Free forever: 100 MB storage and unlimited public packages for open-source projects. Paid plans have a separate 14-day free trial.",
   "card": "no",
   "catch": "Free tier is for open-source projects and is not for commercial use.",
@@ -2658,7 +2662,7 @@
  {
   "provider": "Semaphore",
   "category": "devtools",
-  "type": "credits",
+  "type": "monthly credits",
   "what": "$15 of free usage every month.",
   "card": "unknown",
   "catch": "The described setup uses an agent to connect to your organization; no signup form.",
@@ -2678,7 +2682,7 @@
  {
   "provider": "Shipfox",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "credits",
   "what": "Cloud: one $10 welcome grant per user who creates a workspace, usable within 30 days. Community: free MIT-licensed self-hosted engine.",
   "card": "unknown",
   "catch": "Unused welcome credits expire after 30 days. Community users supply infrastructure and model keys and pay hosting and model costs.",
@@ -2698,7 +2702,7 @@
  {
   "provider": "SquashTM",
   "category": "devtools",
-  "type": "always free",
+  "type": "free to self-host",
   "what": "Free, open-source SquashTM Server Community edition; pricing lists a free edition for up to 5 users.",
   "card": "unknown",
   "catch": "Self-hosted Server Community edition; cloud hosting, advanced features and professional support are paid.",
@@ -2778,7 +2782,7 @@
  {
   "provider": "Anvil",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "2 users; unlimited UI templates, Workflows and e-sign packets; starter credits: 2,500 PDF fills/generations, 25 Workflows, 25 e-sign packets.",
   "card": "conditional",
   "catch": "Production API/integrated usage is metered. Unlimited free test mode uses watermarks and demo signatures; credit refill is not stated.",
@@ -2818,7 +2822,7 @@
  {
   "provider": "Bubble",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Free development plan: 500 AI credits/month and 50,000 workload units/month; AI credits refresh on the first and do not roll over.",
   "card": "unknown",
   "catch": "Development only; live deployment requires a paid plan. Free plans cannot add workload tiers or enable overages.",
@@ -2838,7 +2842,7 @@
  {
   "provider": "Choreo",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Developer: 5 free components and $100 CDP credits/month. Team: 5 free components for 6 months and $1,000 credits for 6 months.",
   "card": "unknown",
   "catch": "Developer: 2 developers, scales to zero and up to 1 pod; extra resource costs apply. Team promotion requires upgrading with a work email.",
@@ -2878,7 +2882,7 @@
  {
   "provider": "Codename One",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "Free account includes 100 cloud build credits each month.",
   "card": "unknown",
   "catch": "Cloud builds are limited to 100 free credits per month.",
@@ -2918,7 +2922,7 @@
  {
   "provider": "Daestro",
   "category": "cloud",
-  "type": "always free",
+  "type": "free tool, your cloud bill",
   "what": "$0/month: 10 concurrent job runs, 2 compute spawns, 1 cloud provider account, 1 registry auth, 1 cron job, 500 MB logs/metrics.",
   "card": "no",
   "catch": "Links your cloud provider account; no free compute allowance is stated. Logs retained for 1 day.",
@@ -2958,7 +2962,7 @@
  {
   "provider": "Encore",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Starter: 2 Encore Cloud dev environments, 1M tracing events/month, 7-day log/trace retention, 1 concurrent build; free forever.",
   "card": "no",
   "catch": "Per app: 100k requests/day, 100k Pub/Sub messages/day, 1 GB database + 1 GB object storage; cron hourly at most. AWS/GCP usage billed separately.",
@@ -3038,7 +3042,7 @@
  {
   "provider": "IFTTT.ai",
   "category": "devtools",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "1,000 credits/month, unlimited Applets, all services and integrations, AI features, and MCP access.",
   "card": "unknown",
   "catch": "Applet runs, MCP usage, and AI share credits; hourly polling; multiple accounts per service and direct support excluded.",
@@ -3138,7 +3142,7 @@
  {
   "provider": "PandaStack",
   "category": "cloud",
-  "type": "always free + credits",
+  "type": "monthly credits",
   "what": "$5.40 usage credit/month; up to 4 GiB RAM, 2 sustained cores, 5 concurrent sandboxes, 1-hour sandbox lifetime, 1 GiB persistent volume.",
   "card": "unknown",
   "catch": "Workspace pauses when credit runs out. New accounts need paid plans for apps; running compute billing changes January 1, 2027.",
@@ -3238,7 +3242,7 @@
  {
   "provider": "Ravion",
   "category": "devtools",
-  "type": "always free",
+  "type": "free tool, your cloud bill",
   "what": "Free for individuals: 1 user, up to 50 modules, and 2,000 pipeline minutes; underlying cloud infrastructure is billed separately.",
   "card": "unknown",
   "catch": "Individuals only; runs in your AWS account, and you pay your cloud provider directly for infrastructure.",
@@ -3258,7 +3262,7 @@
  {
   "provider": "Read the Docs",
   "category": "hosting",
-  "type": "always free",
+  "type": "program",
   "what": "Free forever documentation hosting for open-source projects on Community; paid Business plans offer a 30-day free trial.",
   "card": "unknown",
   "catch": "Community requires open-source projects and public documentation; hosting is ad-supported. Business trial does not auto-charge.",
@@ -3298,7 +3302,7 @@
  {
   "provider": "Sevalla",
   "category": "hosting",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Free static hosting: 100 sites, 1 GB/site, 100 GB bandwidth, 600 build minutes; new users also receive $20 credits valid for 1 month.",
   "card": "yes",
   "catch": "Static hosting fair-use limits apply; card required by FAQ. New-user credits expire after 1 month.",
@@ -3458,7 +3462,7 @@
  {
   "provider": "Chroma",
   "category": "database",
-  "type": "always free + credits",
+  "type": "credits",
   "what": "$5 in free credits on the Starter plan; $0/month base price plus usage.",
   "card": "unknown",
   "catch": "Usage is billed after free credits; Starter allows 10 databases and 10 team members.",
@@ -3718,7 +3722,7 @@
  {
   "provider": "Zilliz Cloud",
   "category": "database",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "5 GB storage, 2.5M vCUs per month, up to 5 collections; separate $200 evaluation credits.",
   "card": "unknown",
   "catch": "Free plan positioned for learning and personal projects; community support. Standard and Enterprise have separate 30-day trials.",
@@ -4118,7 +4122,7 @@
  {
   "provider": "emailvalidation.io",
   "category": "email-auth",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "100 credits per month; 1 credit per email validation or 10 per email search; 10 requests per minute and 1 API key.",
   "card": "no",
   "catch": "5 concurrent single checks; no catch-all detection or optional overage. Free plan is described as for testing and personal projects.",
@@ -4318,7 +4322,7 @@
  {
   "provider": "MailerSend",
   "category": "email-auth",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "500 emails/month, 100 API requests/day, 1 domain, 1 template; separate 14-day Professional-feature trial.",
   "card": "yes",
   "catch": "Account approval and credit card required; email allowance resets every 30 days.",
@@ -4398,7 +4402,7 @@
  {
   "provider": "Postmark",
   "category": "email-auth",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "100 emails/month on the free Developer plan; never expires.",
   "card": "no",
   "catch": "No overages allowed on the free plan.",
@@ -4478,7 +4482,7 @@
  {
   "provider": "UserCheck",
   "category": "email-auth",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "1,000 credits/month; 1 request/second; limited request log; unlimited user seats; multiple API keys; UserCheck Gates.",
   "card": "no",
   "catch": "Limited to 1,000 credits/month and 1 request/second; request log is limited.",
@@ -4498,7 +4502,7 @@
  {
   "provider": "Verifalia",
   "category": "email-auth",
-  "type": "always free",
+  "type": "monthly credits",
   "what": "25 free credits/day forever; 1 credit verifies 1 email at standard quality, through the API or dashboard.",
   "card": "unknown",
   "catch": "Unused credits expire without accumulating; reset at midnight GMT. Higher-quality verification uses more credits.",
@@ -4598,7 +4602,7 @@
  {
   "provider": "360 Monitoring",
   "category": "monitoring",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Lite free forever: 1 server monitor and 5 site monitors, 10-minute intervals, 24-hour data retention, email alerts.",
   "card": "no",
   "catch": "Limited to 1 server and 5 sites; 10-minute checks, 24-hour retention, email-only alerting.",
@@ -4718,7 +4722,7 @@
  {
   "provider": "Elastic",
   "category": "database",
-  "type": "always free",
+  "type": "free to self-host",
   "what": "Free Basic subscription for self-managed Elasticsearch, Kibana, and Integrations; no numeric resource allowance stated.",
   "card": "unknown",
   "catch": "Self-managed software, not free hosted infrastructure; Basic features are subject to the stated licenses.",
@@ -4818,7 +4822,7 @@
  {
   "provider": "Middleware",
   "category": "monitoring",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Monthly: 100 GB data, 1,000 RUM sessions, 20,000 synthetic checks, 10 browser test runs. Also 2 million OpsAI tokens; refill period unknown.",
   "card": "unknown",
   "catch": "14-day retention and community support; pricing advertises Free Forever, but FAQs describe a 14-day unlimited-ingestion trial.",
@@ -4878,7 +4882,7 @@
  {
   "provider": "PageCrawl",
   "category": "monitoring",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Free Forever: up to 6 pages and 220 checks; AI credits included, quantity unspecified.",
   "card": "no",
   "catch": "For one person. Page says once-daily free checks but pricing lists frequency up to 60 minutes.",
@@ -5298,7 +5302,7 @@
  {
   "provider": "ServerAvatar",
   "category": "devtools",
-  "type": "always free",
+  "type": "free tool, your cloud bill",
   "what": "Free ServerAvatar Lite management panel for unlimited servers and sites on your own VPS, cloud, or dedicated servers.",
   "card": "no",
   "catch": "Supply your own server; install as root on a fresh Ubuntu 22.04 or 24.04 server. Server infrastructure is not included.",
@@ -5318,7 +5322,7 @@
  {
   "provider": "Amplitude",
   "category": "programs",
-  "type": "trial",
+  "type": "program",
   "what": "1 year of Growth free, with either 100 million events/month or 200,000 monthly tracked users; unlimited teammates.",
   "card": "no",
   "catch": "Startups with fewer than 20 employees and under $10M raised; create an account, then apply. Alternative usage meters.",
@@ -5338,7 +5342,7 @@
  {
   "provider": "Knowlarity",
   "category": "cloud",
-  "type": "trial",
+  "type": "program",
   "what": "Free trial with unknown duration and allowance; startup offer: 20% off voice for 12 months; page also advertises 25% off for prepaid.",
   "card": "unknown",
   "catch": "New customers with no prior credits; bootstrapped startups under 3 years or funded up to Series B; LinkedIn and company web profile required.",
@@ -5358,7 +5362,7 @@
  {
   "provider": "Microsoft for Startups",
   "category": "programs",
-  "type": "credits",
+  "type": "program",
   "what": "Up to $5,000 in Startup credits through business verification; up to $150,000 total unlocked over time for eligible Azure services.",
   "card": "unknown",
   "catch": "Program approval required; additional credits depend on Azure adoption and sustained usage. Standard pay-as-you-go applies after credits.",
@@ -5378,7 +5382,7 @@
  {
   "provider": "PostHog",
   "category": "programs",
-  "type": "always free + credits",
+  "type": "program",
   "what": "$50,000 in PostHog credits valid for 12 months; $12,000 in partner benefits. Products also have unspecified monthly free allowances.",
   "card": "unknown",
   "catch": "Company under 2 years old, under $5M raised; company email, eligible signup date and paid plan required. Credits discretionary.",
@@ -5578,7 +5582,7 @@
  {
   "provider": "Kraken.io",
   "category": "devtools",
-  "type": "always free",
+  "type": "credits",
   "what": "100 MB of free testing quota for real image optimizations; free developer sandbox integration.",
   "card": "no",
   "catch": "Testing quota is provided at signup; the page does not state that the free 100 MB refills.",
@@ -5698,7 +5702,7 @@
  {
   "provider": "Plotly",
   "category": "devtools",
-  "type": "always free + credits",
+  "type": "always free",
   "what": "Free plan: 1 Creator, 3 private viewers, 10 Dash or Studio apps, 1,000 charts; includes a 10 Plotly credit trial.",
   "card": "no",
   "catch": "Apps are Plotly-branded; 10 credits are a trial, not a stated recurring allocation; additional credits cost $1 each.",
@@ -5758,7 +5762,7 @@
  {
   "provider": "Seafile",
   "category": "storage",
-  "type": "always free",
+  "type": "free to self-host",
   "what": "Self-hosted Community Edition is free and open source; Pro is free for 3 users. Separate cloud trial: 1 GB, up to 3 users, 30 days.",
   "card": "unknown",
   "catch": "Ongoing free editions are self-hosted; cloud trial is inactivated after 30 days, then deleted within 90 days.",

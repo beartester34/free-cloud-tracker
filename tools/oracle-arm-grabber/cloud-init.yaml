@@ -61,19 +61,26 @@ write_files:
       APT::Periodic::Unattended-Upgrade "1";
 
 runcmd:
-  # Oracle's own firewall loader goes first (Oracle warns UFW can clash with it).
-  - [sh, -c, 'DEBIAN_FRONTEND=noninteractive apt-get remove -y iptables-persistent netfilter-persistent || true']
-  # Clear Oracle's preloaded rules so only UFW's apply.
-  - [sh, -c, 'for t in iptables ip6tables; do $t -P INPUT ACCEPT; $t -P FORWARD ACCEPT; $t -P OUTPUT ACCEPT; $t -F; $t -X; done']
-  - ufw default deny incoming
-  - ufw default allow outgoing
-  - ufw default deny routed
-  - ufw logging low
-  - ufw limit 22/tcp
-  - ufw deny 111
-  - ufw deny 111/tcp
-  - ufw deny 111/udp
-  - ufw --force enable
+  # Firewall. Every step that fails is recorded in arm-firstboot.errors, which makes the proof below FAIL.
+  - - sh
+    - -c
+    - |
+      E=/var/log/arm-firstboot.errors
+      step() { "$@" >/dev/null 2>&1 || echo "failed: $*" >> $E; }
+      # Oracle's own firewall loader goes first (Oracle warns UFW can clash with it); absent is fine.
+      if dpkg -s netfilter-persistent >/dev/null 2>&1 || dpkg -s iptables-persistent >/dev/null 2>&1; then
+        step env DEBIAN_FRONTEND=noninteractive apt-get remove -y iptables-persistent netfilter-persistent
+      fi
+      # Clear Oracle's preloaded rules so only UFW's apply.
+      for t in iptables ip6tables; do step $t -P INPUT ACCEPT; step $t -P FORWARD ACCEPT; step $t -P OUTPUT ACCEPT; step $t -F; step $t -X; done
+      grep -q '^IPV6=yes' /etc/default/ufw || step sed -i 's/^IPV6=.*/IPV6=yes/' /etc/default/ufw
+      step ufw default deny incoming
+      step ufw default allow outgoing
+      step ufw default deny routed
+      step ufw logging low
+      step ufw limit 22/tcp
+      step ufw deny 111
+      step ufw --force enable
   - systemctl enable --now fail2ban
   - systemctl restart fail2ban
   # /run/sshd only exists once ssh has started (socket-activated on 24.04); create it so sshd -t/-T work
@@ -94,6 +101,10 @@ runcmd:
       systemctl is-enabled unattended-upgrades >/dev/null 2>&1 || bad="$bad auto-updates-off"
       ufw status verbose | grep -q "Default: deny (incoming)" || bad="$bad ufw-not-deny-incoming"
       ufw status | grep -Eq "^22/tcp +LIMIT" || bad="$bad ssh-rule-missing"
+      ufw status | grep -Eq "^22/tcp \(v6\) +LIMIT" || bad="$bad ssh-rule-v6-missing"
+      ufw status | grep -Eq "^111 +DENY" || bad="$bad rpc-deny-missing"
+      ip6tables -S INPUT 2>/dev/null | grep -q "^-P INPUT DROP" || bad="$bad ipv6-input-not-drop"
+      iptables -S INPUT 2>/dev/null | grep -q "^-P INPUT DROP" || bad="$bad ipv4-input-not-drop"
       systemctl is-active --quiet ssh || systemctl is-active --quiet ssh.socket || bad="$bad ssh-down"
       # the RUNNING server must refuse passwords (sshd -T only reads the files)
       ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o BatchMode=yes -o PubkeyAuthentication=no \
