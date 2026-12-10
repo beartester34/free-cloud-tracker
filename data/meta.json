@@ -1,5 +1,5 @@
 {
- "built": "2026-12-09",
+ "built": "2026-12-10",
  "last_checked": "2026-12-09",
  "schema_version": 2,
  "license": "CC-BY-4.0",
@@ -8,7 +8,7 @@
   "vps_plans": 353,
   "vps_plans_in_files": 409,
   "free_tiers": 290,
-  "news": 6,
+  "news": 8,
   "providers": 307,
   "vps_providers": 22
  },
