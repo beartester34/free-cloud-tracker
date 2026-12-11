@@ -21,6 +21,13 @@
 <summary>Free models allow 50 requests/day without credits; adding $10 or more in credits once raises the limit to 1,000/day.</summary>
 </entry>
 <entry>
+<title>Cloudflare: Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories.</title>
+<link href="https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"/>
+<id>urn:fct:9670072bd0ce0c00</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories.</summary>
+</entry>
+<entry>
 <title>Oracle Cloud: Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote.</title>
 <link href="https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm"/>
 <id>urn:fct:64fcb5424e95830c</id>

@@ -25,6 +25,16 @@
    ]
   },
   {
+   "id": "9670072bd0ce0c00",
+   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
+   "title": "Cloudflare: Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories.",
+   "content_text": "Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories.",
+   "date_published": "2026-12-10T00:00:00Z",
+   "tags": [
+    "new_free"
+   ]
+  },
+  {
    "id": "64fcb5424e95830c",
    "url": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm",
    "title": "Oracle Cloud: Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote.",
