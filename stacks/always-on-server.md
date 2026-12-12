@@ -16,4 +16,4 @@
 
 **What runs out first:** check the *Watch out for* column; the tightest daily or monthly cap sets your ceiling.
 
-<sub>Built from [`data/free/free-tiers.json`](../data/free/free-tiers.json) on 2026-12-11.</sub>
+<sub>Built from [`data/free/free-tiers.json`](../data/free/free-tiers.json) on 2026-12-12.</sub>
