@@ -32,6 +32,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 |:--|:--|:--|:--|
 | Wed, 09 De | **[Google Cloud](https://docs.cloud.google.com/free/docs/free-cloud-features)** | The $300 Welcome credit can't pay for Gemini platform services for signups or paid-account upgrades on or after November 16, 2026. | — |
 | Wed, 09 De | **[OpenRouter](https://openrouter.ai/blog/tutorials/how-to-get-the-lowest-cost-llm-inference-on-openrouter/)** | Free models allow 50 requests/day without credits; adding $10 or more in credits once raises the limit to 1,000/day. | — |
+| 12&nbsp;Dec | **[Nodaroo](https://nodaroo.com/)** | Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created. | 30&nbsp;Dec |
 | 10&nbsp;Dec | **[Cloudflare](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos)** | Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories. | — |
 | 9&nbsp;Dec | **[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)** | Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote. | — |
 | 8&nbsp;Dec | **[Cloudflare](https://developers.cloudflare.com/r2/pricing/)** | R2 Standard storage goes from $0.015 to $0.0185 per GB-month: from 1 Jan 2027 for new subscriptions, 15 Mar 2027 for existing ones. Free 10 GB and free egress stay. | — |
@@ -48,6 +49,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 |:--|:--|:--|
 | **15&nbsp;Dec** | [Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing. |
 | **15&nbsp;Dec** | [Meta](https://research.meta.ai/blog/muse-ember-1-1) | Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15. |
+| **30&nbsp;Dec** | [Nodaroo](https://nodaroo.com/) | Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created. |
 | **31&nbsp;Dec** | [IBM Cloud](https://www.ibm.com/cloud/free) | Promotions listed on IBM's free page end on this date; the Lite products themselves don't |
 | **31&nbsp;Dec** | [Pinecone](https://www.pinecone.io/pricing/) | Doubled embedding-token promotion ends; the Starter plan continues |
 | **31&nbsp;Dec** | [Unkey](https://www.unkey.com/docs/platform/billing/plans) | $5 first-month Compute promotion ends; the free API tier continues |

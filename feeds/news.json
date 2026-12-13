@@ -25,6 +25,16 @@
    ]
   },
   {
+   "id": "1d157b8772adf914",
+   "url": "https://nodaroo.com/",
+   "title": "Nodaroo: Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created.",
+   "content_text": "Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created. Ends 2026-12-30.",
+   "date_published": "2026-12-12T00:00:00Z",
+   "tags": [
+    "free_tier_removed"
+   ]
+  },
+  {
    "id": "9670072bd0ce0c00",
    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
    "title": "Cloudflare: Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories.",
