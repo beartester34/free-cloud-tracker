@@ -4,40 +4,8 @@ PRODID:-//free-cloud-tracker//ending soon//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Free cloud offers ending
 BEGIN:VEVENT
-UID:b44309882558097e@free-cloud-tracker
-DTSTAMP:20261215T044430Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Vercel: ends - Muse Ember 1.1 is free on Vercel AI Gateway through 
- December 15\, then standard billing.
-URL:https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway
- -for-free
-DESCRIPTION:Muse Ember 1.1 is free on Vercel AI Gateway through December 15
- \, then standard billing. https://vercel.com/changelog/muse-ember-1-1-now-
- available-on-ai-gateway-for-free
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Ends in 3 days
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0496450af7f4d469@free-cloud-tracker
-DTSTAMP:20261215T044430Z
-DTSTART;VALUE=DATE:20261215
-SUMMARY:Meta: ends - Muse Ember 1.1 is free on Muse Code and the Meta Model
-  API through December 15.
-URL:https://research.meta.ai/blog/muse-ember-1-1
-DESCRIPTION:Muse Ember 1.1 is free on Muse Code and the Meta Model API thro
- ugh December 15. https://research.meta.ai/blog/muse-ember-1-1
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Ends in 3 days
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:05ee6412d167f00d@free-cloud-tracker
-DTSTAMP:20261215T044430Z
+DTSTAMP:20261216T044414Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:Nodaroo: ends - Paradise Hosting acquired Nodaroo\; hosting shuts d
  own Dec 30\, 2026\, active free servers remain until then\, and new free 
@@ -53,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ace85cc88225ee0a@free-cloud-tracker
-DTSTAMP:20261215T044430Z
+DTSTAMP:20261216T044414Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:IBM Cloud: ends - Promotions listed on IBM's free page end on this 
  date\; the Lite products themselves don't
@@ -68,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f40c82c731f9c86d@free-cloud-tracker
-DTSTAMP:20261215T044430Z
+DTSTAMP:20261216T044414Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Pinecone: ends - Doubled embedding-token promotion ends\; the Start
  er plan continues
@@ -83,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c6a77370c9e627d@free-cloud-tracker
-DTSTAMP:20261215T044430Z
+DTSTAMP:20261216T044414Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Unkey: ends - $5 first-month Compute promotion ends\; the free API 
  tier continues
@@ -98,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe75674f16c5f6a8@free-cloud-tracker
-DTSTAMP:20261215T044430Z
+DTSTAMP:20261216T044414Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Val Town: ends - Val Town is shutting down
 URL:https://www.val.town/pricing

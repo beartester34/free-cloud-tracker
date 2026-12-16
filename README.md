@@ -47,8 +47,6 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 
 | Ends | Provider | What |
 |:--|:--|:--|
-| **15&nbsp;Dec** | [Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free) | Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing. |
-| **15&nbsp;Dec** | [Meta](https://research.meta.ai/blog/muse-ember-1-1) | Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15. |
 | **30&nbsp;Dec** | [Nodaroo](https://nodaroo.com/) | Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created. |
 | **31&nbsp;Dec** | [IBM Cloud](https://www.ibm.com/cloud/free) | Promotions listed on IBM's free page end on this date; the Lite products themselves don't |
 | **31&nbsp;Dec** | [Pinecone](https://www.pinecone.io/pricing/) | Doubled embedding-token promotion ends; the Starter plan continues |
