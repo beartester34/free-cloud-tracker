@@ -13,7 +13,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.5,
   "price_region": "EU"
  },
@@ -31,7 +31,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.62,
   "price_region": "EU"
  },
@@ -49,7 +49,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.12,
   "price_region": "EU"
  },
@@ -67,7 +67,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.37,
   "price_region": "EU"
  },
@@ -85,7 +85,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.03,
   "price_region": "EU"
  },
@@ -103,7 +103,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.34,
   "price_region": "EU"
  },
@@ -121,7 +121,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 0.94,
   "price_region": "EU"
  },
@@ -139,7 +139,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 1.3,
   "price_region": "EU"
  },
@@ -157,7 +157,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 5.49,
   "price_region": "EU"
  },
@@ -175,7 +175,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 5.0,
   "price_region": "EU"
  },
@@ -193,7 +193,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 4.25,
   "price_region": "EU"
  },
@@ -211,7 +211,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.81,
   "price_region": "EU"
  },
@@ -229,7 +229,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.72,
   "price_region": "EU"
  },
@@ -247,7 +247,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.56,
   "price_region": "EU"
  },
@@ -265,7 +265,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.47,
   "price_region": "EU"
  },
@@ -283,7 +283,7 @@
   "traffic_tb": 1,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 8.99,
   "price_region": "non-EU"
  },
@@ -301,7 +301,7 @@
   "traffic_tb": 2,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 8.12,
   "price_region": "non-EU"
  },
@@ -319,7 +319,7 @@
   "traffic_tb": 3,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 7.87,
   "price_region": "non-EU"
  },
@@ -337,7 +337,7 @@
   "traffic_tb": 4,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 7.56,
   "price_region": "non-EU"
  },
@@ -355,7 +355,7 @@
   "traffic_tb": 5,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 7.45,
   "price_region": "non-EU"
  },
@@ -373,7 +373,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 4.62,
   "price_region": "EU"
  },
@@ -391,7 +391,7 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 4.59,
   "price_region": "EU"
  },
@@ -409,7 +409,7 @@
   "traffic_tb": 30,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.69,
   "price_region": "EU"
  },
@@ -427,7 +427,7 @@
   "traffic_tb": 40,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.67,
   "price_region": "EU"
  },
@@ -445,7 +445,7 @@
   "traffic_tb": 50,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.54,
   "price_region": "EU"
  },
@@ -463,7 +463,7 @@
   "traffic_tb": 60,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-08",
+  "verified": "2026-12-16",
   "eur_per_gb_ram": 3.78,
   "price_region": "EU"
  }
