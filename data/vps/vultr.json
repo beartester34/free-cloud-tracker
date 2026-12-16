@@ -4184,8 +4184,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.68,
-  "available": false
+  "usd_per_gb_ram": 6.68
  },
  {
   "provider": "Vultr",
@@ -4295,8 +4294,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.42,
-  "available": false
+  "usd_per_gb_ram": 10.42
  },
  {
   "provider": "Vultr",
@@ -4313,8 +4311,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 5.73,
-  "available": false
+  "usd_per_gb_ram": 5.73
  },
  {
   "provider": "Vultr",
@@ -4331,8 +4328,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 14.58,
-  "available": false
+  "usd_per_gb_ram": 14.58
  },
  {
   "provider": "Vultr",
@@ -4349,8 +4345,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 13.42,
-  "available": false
+  "usd_per_gb_ram": 13.42
  },
  {
   "provider": "Vultr",
@@ -4367,8 +4362,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 17.3,
-  "available": false
+  "usd_per_gb_ram": 17.3
  },
  {
   "provider": "Vultr",
@@ -4385,8 +4379,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 16.17,
-  "available": false
+  "usd_per_gb_ram": 16.17
  },
  {
   "provider": "Vultr",
@@ -4403,8 +4396,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 14.42,
-  "available": false
+  "usd_per_gb_ram": 14.42
  },
  {
   "provider": "Vultr",
@@ -4421,8 +4413,7 @@
   "cpu": "",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.33,
-  "available": false
+  "usd_per_gb_ram": 9.33
  },
  {
   "provider": "Vultr",
@@ -4815,8 +4806,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 3.65,
-  "available": false
+  "usd_per_gb_ram": 3.65
  },
  {
   "provider": "Vultr",
@@ -4852,8 +4842,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 3.91,
-  "available": false
+  "usd_per_gb_ram": 3.91
  },
  {
   "provider": "Vultr",
@@ -5224,8 +5213,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.97,
-  "available": false
+  "usd_per_gb_ram": 6.97
  },
  {
   "provider": "Vultr",
@@ -5242,8 +5230,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 4.4,
-  "available": false
+  "usd_per_gb_ram": 4.4
  },
  {
   "provider": "Vultr",
@@ -5260,8 +5247,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 4.73,
-  "available": false
+  "usd_per_gb_ram": 4.73
  },
  {
   "provider": "Vultr",
@@ -5278,8 +5264,7 @@
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.97,
-  "available": false
+  "usd_per_gb_ram": 6.97
  },
  {
   "provider": "Vultr",
@@ -5296,8 +5281,7 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 5.99,
-  "available": false
+  "usd_per_gb_ram": 5.99
  },
  {
   "provider": "Vultr",
@@ -5314,7 +5298,6 @@
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
   "verified": "2026-12-16",
-  "usd_per_gb_ram": 5.99,
-  "available": false
+  "usd_per_gb_ram": 5.99
  }
 ]

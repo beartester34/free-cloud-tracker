@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--16-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
-  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-347-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-353-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
   <a href="#use-the-data"><img src="https://img.shields.io/badge/data-JSON-0b0b0b?style=flat-square" alt=""></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-0b0b0b?style=flat-square" alt=""></a>
@@ -515,7 +515,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 
 </details>
 
-<sub>All 347 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
+<sub>All 353 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
 
 ## Use the data
 
