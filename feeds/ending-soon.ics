@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Free cloud offers ending
 BEGIN:VEVENT
 UID:05ee6412d167f00d@free-cloud-tracker
-DTSTAMP:20261217T083443Z
+DTSTAMP:20261217T084811Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:Nodaroo: ends - Paradise Hosting acquired Nodaroo\; hosting shuts d
  own Dec 30\, 2026\, active free servers remain until then\, and new free 
@@ -21,7 +21,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ace85cc88225ee0a@free-cloud-tracker
-DTSTAMP:20261217T083443Z
+DTSTAMP:20261217T084811Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:IBM Cloud: ends - Promotions listed on IBM's free page end on this 
  date\; the Lite products themselves don't
@@ -36,7 +36,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f40c82c731f9c86d@free-cloud-tracker
-DTSTAMP:20261217T083443Z
+DTSTAMP:20261217T084811Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Pinecone: ends - Doubled embedding-token promotion ends\; the Start
  er plan continues
@@ -51,7 +51,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c6a77370c9e627d@free-cloud-tracker
-DTSTAMP:20261217T083443Z
+DTSTAMP:20261217T084811Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:Unkey: ends - $5 first-month Compute promotion ends\; the free API 
  tier continues
@@ -66,7 +66,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe75674f16c5f6a8@free-cloud-tracker
-DTSTAMP:20261217T083443Z
+DTSTAMP:20261217T084811Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Val Town: ends - Val Town is shutting down
 URL:https://www.val.town/pricing

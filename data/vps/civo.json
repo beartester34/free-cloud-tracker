@@ -11,7 +11,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.00744
  },
  {
   "provider": "Civo",
@@ -25,7 +26,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.014881
  },
  {
   "provider": "Civo",
@@ -39,7 +41,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.029762
  },
  {
   "provider": "Civo",
@@ -53,7 +56,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.059524
  },
  {
   "provider": "Civo",
@@ -67,7 +71,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.107137
  },
  {
   "provider": "Civo",
@@ -81,7 +86,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.119048
  },
  {
   "provider": "Civo",
@@ -95,7 +101,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.119055
  },
  {
   "provider": "Civo",
@@ -104,12 +111,13 @@
   "ram_gb": 16,
   "disk_gb": 60,
   "traffic_tb": null,
-  "usd_month": 128,
-  "usd_per_gb_ram": 8.0,
+  "usd_month": 139.05,
+  "usd_per_gb_ram": 8.69,
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.190476
  },
  {
   "provider": "Civo",
@@ -123,7 +131,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.214288
  },
  {
   "provider": "Civo",
@@ -137,7 +146,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.238095
  },
  {
   "provider": "Civo",
@@ -151,7 +161,8 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.238096
  },
  {
   "provider": "Civo",
@@ -165,6 +176,97 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17",
+  "usd_hour": 0.428575
+ },
+ {
+  "provider": "Civo",
+  "plan": "CPU Optimized compute Medium",
+  "vcpu": 16,
+  "ram_gb": 32,
+  "disk_gb": 80,
+  "usd_month": 278.09,
+  "usd_hour": 0.380952,
+  "usd_per_gb_ram": 8.69,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
+ },
+ {
+  "provider": "Civo",
+  "plan": "CPU Optimized compute Large",
+  "vcpu": 32,
+  "ram_gb": 64,
+  "disk_gb": 200,
+  "usd_month": 556.19,
+  "usd_hour": 0.761905,
+  "usd_per_gb_ram": 8.69,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
+ },
+ {
+  "provider": "Civo",
+  "plan": "CPU Optimized compute Extra Large",
+  "vcpu": 64,
+  "ram_gb": 128,
+  "disk_gb": 200,
+  "usd_month": 1112.38,
+  "usd_hour": 1.52381,
+  "usd_per_gb_ram": 8.69,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
+ },
+ {
+  "provider": "Civo",
+  "plan": "Performance compute Large",
+  "vcpu": 16,
+  "ram_gb": 64,
+  "disk_gb": 200,
+  "usd_month": 347.62,
+  "usd_hour": 0.476192,
+  "usd_per_gb_ram": 5.43,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
+ },
+ {
+  "provider": "Civo",
+  "plan": "Performance compute Extra Large",
+  "vcpu": 32,
+  "ram_gb": 128,
+  "disk_gb": 250,
+  "usd_month": 695.24,
+  "usd_hour": 0.952384,
+  "usd_per_gb_ram": 5.43,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
+ },
+ {
+  "provider": "Civo",
+  "plan": "RAM Optimized compute Extra Large",
+  "vcpu": 16,
+  "ram_gb": 128,
+  "disk_gb": 180,
+  "usd_month": 625.71,
+  "usd_hour": 0.857137,
+  "usd_per_gb_ram": 4.89,
+  "note": "Free data transfer",
+  "traffic_tb": null,
+  "gpu": false,
+  "source": "https://www.civo.com/pricing",
+  "verified": "2026-12-17"
  }
 ]

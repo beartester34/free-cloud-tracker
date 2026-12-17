@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--17-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
-  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-640-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-748-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
   <a href="#use-the-data"><img src="https://img.shields.io/badge/data-JSON-0b0b0b?style=flat-square" alt=""></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-0b0b0b?style=flat-square" alt=""></a>
@@ -410,7 +410,6 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 1 | 2 GB | 40 GB | 2 TB | **$3.00** | $1.50 |
 | **[AWS Lightsail](https://aws.amazon.com/lightsail/pricing/)** | `Linux/Unix General Purpose (IPv6 only)`<br><sub>⚠️ IPv6 address only</sub> | 2 | 0.512 GB | 20 GB | 1 TB | **$3.50** | $6.84 |
 | **[BuyVM](https://buyvm.net/kvm-dedicated-server-slices/)** | `SLICE 1024`<br><sub>⚠️ Unmetered bandwidth; fair-share CPU</sub> | 1 | 1 GB | 20 GB | Unmetered | **$3.50** | $3.50 |
-| **[UpCloud](https://upcloud.com/pricing/)** | `Starter — 1 GB RAM, 1 CPU core`<br><sub>⚠️ Limited to 5 concurrent deployments per customer</sub> | 1 | 1 GB | 10 GB | — | **$3.50** | $3.50 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-512mb-10gb` | 1 | 0.5 GB | 10 GB | 500 GB | **$4.00** | $8.00 |
 | **[Kamatera](https://www.kamatera.com/pricing/)** | `Basic` | 1 | 1 GB | 20 GB | 5 TB | **$4.00** | $4.00 |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-1`<br><sub>⚠️ From $4.54/month; Asia-Pacific regions have a 500 GB monthly traffic quota</sub> | 2 | 4 GB | 40 GB | — | **$4.54** | $1.14 |
@@ -424,6 +423,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[RackNerd](https://www.racknerd.com/kvm-vps)** | `1 GB RAM` | 2 | 1 GB | 50 GB | 1 TB | **$17.99** | $17.99 |
 | **[Scaleway](https://www.scaleway.com/en/pricing/virtual-instances/)** | `STARDUST1-S`<br><sub>⚠️ IPv6 only at this price; disk and public IPv4 cost extra</sub> | 1 | 1 GB | — | — | **€0.43** <sub>+VAT</sub> | €0.43 |
 | **[Time4VPS](https://www.time4vps.com/linux-vps/)** | `Linux 2`<br><sub>⚠️ Two-year offer; renews at €5.77/month</sub> | 1 | 2 GB | 25 GB | 4 TB | **€2.88** <sub>+VAT</sub> | €1.44 |
+| **[UpCloud](https://upcloud.com/pricing/)** | `Starter — 1 GB RAM, 1 CPU core`<br><sub>⚠️ Limited to 5 concurrent deployments per customer</sub> | 1 | 1 GB | 10 GB | — | **€3.00** | €3.00 |
 | **[Hetzner](https://www.hetzner.com/cloud/regular-performance/)** | `CPX02` | 1 | 1 GB | 20 GB | 20 TB | **€5.49** <sub>+VAT</sub> | €5.49 |
 | **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 4`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including applicable taxes; one-time setup fee applies to new Cloud VPS 4 instances on monthly contracts.</sub> | 4 | 8 GB | 100 GB | — | **€5.76** <sub>incl. tax</sub> | €0.72 |
 | **[netcup](https://www.netcup.com/en/server/vps)** | `VPS 500 G12.5`<br><sub>⚠️ 12-month contract period</sub> | 2 | 4 GB | 64 GB | — | **€8.26** <sub>+VAT</sub> | €2.06 |
@@ -453,7 +453,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX23` | 2 | 4 GB | 40 GB | 20 TB | **€5.99** <sub>+VAT</sub> | €1.50 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CAX11` | 2 | 4 GB | 40 GB | 20 TB | **€6.49** <sub>+VAT</sub> | €1.62 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX33` | 4 | 8 GB | 80 GB | 20 TB | **€8.99** <sub>+VAT</sub> | €1.12 |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2`<br><sub>⚠️ 24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24 months</sub> | 2 | 8 GB | 100 GB | 8 TB | **$8.79** | $1.10 |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2`<br><sub>⚠️ 24-month term, paid upfront ($215.76 today); renews at $14.99/mo for 24 months</sub> | 2 | 8 GB | 100 GB | 8 TB | **$8.99** | $1.12 |
 | **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 4`<br><sub>⚠️ 24-month term, paid upfront ($311.76 today); renews at $28.99/mo for 24 months</sub> | 4 | 16 GB | 200 GB | 16 TB | **$12.99** | $0.81 |
 | **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 8`<br><sub>⚠️ 24-month term, paid upfront ($623.76 today); renews at $49.99/mo for 24 months</sub> | 8 | 32 GB | 400 GB | 32 TB | **$25.99** | $0.81 |
 | **[Hostwinds](https://www.hostwinds.com/vps/unmanaged-linux)** | `Unmanaged SSD Cloud 2` | 1 | 2 GB | 50 GB | 2 TB | **$9.99** | $5.00 |
@@ -490,9 +490,9 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[Scaleway](https://www.scaleway.com/en/pricing/virtual-instances/)** | `DEV1-M`<br><sub>⚠️ IPv6 only at this price; disk and public IPv4 cost extra</sub> | 3 | 4 GB | — | — | **€14.74** <sub>+VAT</sub> | €3.69 |
 | **[Time4VPS](https://www.time4vps.com/linux-vps/)** | `Linux 24`<br><sub>⚠️ Two-year offer; renews at €46.49/month</sub> | 6 | 24 GB | 300 GB | 48 TB | **€23.25** <sub>+VAT</sub> | €0.97 |
 | **[Time4VPS](https://www.time4vps.com/linux-vps/)** | `Linux 64`<br><sub>⚠️ Two-year offer; renews at €352.49/month</sub> | 16 | 64 GB | 800 GB | 128 TB | **€176.25** <sub>+VAT</sub> | €2.75 |
-| **[UpCloud](https://upcloud.com/pricing/)** | `Premium — 1 GB RAM, 1 CPU core` | 1 | 1 GB | 25 GB | — | **$6.00** | $6.00 |
-| **[UpCloud](https://upcloud.com/pricing/)** | `Starter — 2 GB RAM, 1 CPU core` | 1 | 2 GB | 20 GB | — | **$7.00** | $3.50 |
-| **[UpCloud](https://upcloud.com/pricing/)** | `Starter — 2 GB RAM, 2 CPU cores` | 2 | 2 GB | 30 GB | — | **$10.00** | $5.00 |
+| **[UpCloud](https://upcloud.com/pricing/)** | `Developer — 1 GB RAM, 1 CPU core, 10 GB storage`<br><sub>⚠️ Limit: 2 per customer; Previous-generation plan</sub> | 1 | 1 GB | 10 GB | — | **€3.00** | €3.00 |
+| **[UpCloud](https://upcloud.com/pricing/)** | `Developer — 1 GB RAM, 1 CPU core, 20 GB storage`<br><sub>⚠️ Limit: 5 per customer; Previous-generation plan</sub> | 1 | 1 GB | 20 GB | — | **€4.50** | €4.50 |
+| **[UpCloud](https://upcloud.com/pricing/)** | `Premium — 1 GB RAM, 1 CPU core` | 1 | 1 GB | 25 GB | — | **€5.00** | €5.00 |
 | **[Vultr](https://api.vultr.com/v2/plans)** | `vc2-1c-0.5gb` | 1 | 0.5 GB | 10 GB | 512 GB | **$3.50** | $7.00 |
 | **[Vultr](https://api.vultr.com/v2/plans)** | `vc2-1c-1gb` | 1 | 1 GB | 25 GB | 1.024 TB | **$5.00** | $5.00 |
 | **[Vultr](https://api.vultr.com/v2/plans)** | `vhf-1c-1gb` | 1 | 1 GB | 32 GB | 1.024 TB | **$6.00** | $6.00 |
@@ -509,13 +509,13 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-4` | 24 GB | $23.37 | **$0.97** | From $23.37/month; Asia-Pacific regions have a 3 TB monthly traffic quota |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-3` | 12 GB | $12.32 | **$1.03** | From $12.32/month; Asia-Pacific regions have a 1 TB monthly traffic quota |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-2` | 8 GB | $8.50 | **$1.06** | From $8.50/month; Asia-Pacific regions have a 1 TB monthly traffic quota |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.79 | **$1.10** | 24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24 months |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.99 | **$1.12** | 24-month term, paid upfront ($215.76 today); renews at $14.99/mo for 24 months |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-1` | 4 GB | $4.54 | **$1.14** | From $4.54/month; Asia-Pacific regions have a 500 GB monthly traffic quota |
 | **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 2 GB | $3.00 | **$1.50** | — |
 
 </details>
 
-<sub>All 640 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
+<sub>All 748 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
 
 ## Use the data
 
