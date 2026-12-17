@@ -11,7 +11,7 @@
   "note": null,
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -25,7 +25,7 @@
   "note": null,
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -39,7 +39,7 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -53,7 +53,7 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -67,7 +67,7 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -81,7 +81,7 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -95,7 +95,7 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  },
  {
   "provider": "InterServer",
@@ -109,6 +109,6 @@
   "note": "Managed support included at 8 or more slices.",
   "gpu": false,
   "source": "https://www.interserver.net/vps/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-17"
  }
 ]

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--16-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
+  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--17-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
   <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-379-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
@@ -32,6 +32,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 |:--|:--|:--|:--|
 | Wed, 09 De | **[Google Cloud](https://docs.cloud.google.com/free/docs/free-cloud-features)** | The $300 Welcome credit can't pay for Gemini platform services for signups or paid-account upgrades on or after November 16, 2026. | — |
 | Wed, 09 De | **[OpenRouter](https://openrouter.ai/blog/tutorials/how-to-get-the-lowest-cost-llm-inference-on-openrouter/)** | Free models allow 50 requests/day without credits; adding $10 or more in credits once raises the limit to 1,000/day. | — |
+| 17&nbsp;Dec | **[Google Gemini](https://aistudio.google.com/docs/pricing)** | Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens. | — |
 | 12&nbsp;Dec | **[Nodaroo](https://nodaroo.com/)** | Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created. | 30&nbsp;Dec |
 | 10&nbsp;Dec | **[Cloudflare](https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos)** | Cloudflare Artifacts is generally available to all Cloudflare customers, including free-tier customers, and has grown to more than 40 million repositories. | — |
 | 9&nbsp;Dec | **[Oracle Cloud](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)** | Oracle's own docs put the Always Free Arm allowance at 1,500 OCPU hours and 9,000 GB hours a month: 2 OCPUs and 12 GB, not the 4 OCPU / 24 GB most guides still quote. | — |
@@ -39,7 +40,6 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 | 8&nbsp;Dec | **[Vercel](https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free)** | Muse Ember 1.1 is free on Vercel AI Gateway through December 15, then standard billing. | 15&nbsp;Dec |
 | 8&nbsp;Dec | **[Meta](https://research.meta.ai/blog/muse-ember-1-1)** | Muse Ember 1.1 is free on Muse Code and the Meta Model API through December 15. | 15&nbsp;Dec |
 | 8&nbsp;Dec | **[Supabase](https://supabase.com/builderday)** | Builder Day on Dec 10 in 14 cities; prizes include Supabase credits. | 10&nbsp;Dec |
-| 4&nbsp;Dec | **[Railway](https://railway.com/changelog/2026-12-04-free-plan-5-dollars)** | Free plan raised from $1 to $5 of usage a month, no credit card; existing free workspaces moved automatically | — |
 
 <sub>Older stuff: <a href="data/news/"><code>data/news/</code></a></sub>
 
@@ -397,7 +397,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 
 **No free tier found on the official page:** [PlanetScale](https://planetscale.com/pricing), [Heroku](https://www.heroku.com/pricing), [Koyeb](https://www.koyeb.com/pricing).
 
-<sub>All checked 8&nbsp;Dec–16&nbsp;Dec 2026. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
+<sub>All checked 8&nbsp;Dec–17&nbsp;Dec 2026. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
 
 ## VPS prices
 

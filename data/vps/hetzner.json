@@ -12,9 +12,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.5,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 5.99,
+    "usd_month": 7.09,
+    "eur_hour": 0.0096
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 5.99,
+    "usd_month": 7.09,
+    "eur_hour": 0.0096
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 5.99,
+    "usd_month": 7.09,
+    "eur_hour": 0.0096
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -29,9 +57,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.62,
-  "price_region": "EU"
+  "price_region": "FSN1",
+  "location_prices": [
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 6.49,
+    "usd_month": 7.59,
+    "eur_hour": 0.0104
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 6.49,
+    "usd_month": 7.59,
+    "eur_hour": 0.0104
+   },
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 6.49,
+    "usd_month": 7.59,
+    "eur_hour": 0.0104
+   }
+  ],
+  "locations": [
+   "FSN1",
+   "NBG1",
+   "HEL1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -46,9 +102,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.12,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 8.99,
+    "usd_month": 10.59,
+    "eur_hour": 0.0144
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 8.99,
+    "usd_month": 10.59,
+    "eur_hour": 0.0144
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 8.99,
+    "usd_month": 10.59,
+    "eur_hour": 0.0144
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -63,9 +147,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.37,
-  "price_region": "EU"
+  "price_region": "NBG1",
+  "location_prices": [
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 10.99,
+    "usd_month": 13.09,
+    "eur_hour": 0.0176
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 10.99,
+    "usd_month": 13.09,
+    "eur_hour": 0.0176
+   },
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 10.99,
+    "usd_month": 13.09,
+    "eur_hour": 0.0176
+   }
+  ],
+  "locations": [
+   "NBG1",
+   "FSN1",
+   "HEL1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -80,9 +192,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.03,
-  "price_region": "EU"
+  "price_region": "NBG1",
+  "location_prices": [
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 16.49,
+    "usd_month": 19.09,
+    "eur_hour": 0.0264
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 16.49,
+    "usd_month": 19.09,
+    "eur_hour": 0.0264
+   },
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 16.49,
+    "usd_month": 19.09,
+    "eur_hour": 0.0264
+   }
+  ],
+  "locations": [
+   "NBG1",
+   "FSN1",
+   "HEL1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -97,9 +237,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.34,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 21.49,
+    "usd_month": 25.59,
+    "eur_hour": 0.0344
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 21.49,
+    "usd_month": 25.59,
+    "eur_hour": 0.0344
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 21.49,
+    "usd_month": 25.59,
+    "eur_hour": 0.0344
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -114,9 +282,37 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 0.94,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 29.99,
+    "usd_month": 35.59,
+    "eur_hour": 0.0481
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 29.99,
+    "usd_month": 35.59,
+    "eur_hour": 0.0481
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 29.99,
+    "usd_month": 35.59,
+    "eur_hour": 0.0481
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1"
+  ]
  },
  {
   "provider": "Hetzner",
@@ -131,15 +327,42 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/cost-optimized/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 1.3,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 41.49,
+    "usd_month": 49.09,
+    "eur_hour": 0.0665
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 41.49,
+    "usd_month": 49.09,
+    "eur_hour": 0.0665
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 41.49,
+    "usd_month": 49.09,
+    "eur_hour": 0.0665
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX02",
-  "available": true,
   "vcpu": 1,
   "ram_gb": 1,
   "disk_gb": 20,
@@ -149,15 +372,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 5.49,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 5.49,
+    "usd_month": 6.59,
+    "eur_hour": 0.0088
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 6.49,
+    "usd_month": 8.09,
+    "eur_hour": 0.0104
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 6.49,
+    "usd_month": 8.09,
+    "eur_hour": 0.0104
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 5.49,
+    "usd_month": 6.59,
+    "eur_hour": 0.0088
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 5.49,
+    "usd_month": 6.59,
+    "eur_hour": 0.0088
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 7.99,
+    "usd_month": 9.59,
+    "eur_hour": 0.0128
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX12",
-  "available": true,
   "vcpu": 1,
   "ram_gb": 2,
   "disk_gb": 40,
@@ -167,15 +441,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 5.0,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 9.99,
+    "usd_month": 11.59,
+    "eur_hour": 0.016
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 11.99,
+    "usd_month": 14.09,
+    "eur_hour": 0.0192
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 11.99,
+    "usd_month": 14.09,
+    "eur_hour": 0.0192
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 9.99,
+    "usd_month": 11.59,
+    "eur_hour": 0.016
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 9.99,
+    "usd_month": 11.59,
+    "eur_hour": 0.016
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 15.99,
+    "usd_month": 18.59,
+    "eur_hour": 0.0256
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX22",
-  "available": true,
   "vcpu": 2,
   "ram_gb": 4,
   "disk_gb": 80,
@@ -185,15 +510,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 4.25,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 16.99,
+    "usd_month": 20.09,
+    "eur_hour": 0.0272
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 19.99,
+    "usd_month": 23.59,
+    "eur_hour": 0.032
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 19.99,
+    "usd_month": 23.59,
+    "eur_hour": 0.032
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 16.99,
+    "usd_month": 20.09,
+    "eur_hour": 0.0272
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 16.99,
+    "usd_month": 20.09,
+    "eur_hour": 0.0272
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 26.99,
+    "usd_month": 31.59,
+    "eur_hour": 0.0433
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX32",
-  "available": true,
   "vcpu": 4,
   "ram_gb": 8,
   "disk_gb": 160,
@@ -203,15 +579,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.81,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 30.49,
+    "usd_month": 36.09,
+    "eur_hour": 0.0489
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 35.99,
+    "usd_month": 42.59,
+    "eur_hour": 0.0577
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 35.99,
+    "usd_month": 42.59,
+    "eur_hour": 0.0577
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 30.49,
+    "usd_month": 36.09,
+    "eur_hour": 0.0489
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 30.49,
+    "usd_month": 36.09,
+    "eur_hour": 0.0489
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 49.49,
+    "usd_month": 58.59,
+    "eur_hour": 0.0793
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX42",
-  "available": true,
   "vcpu": 8,
   "ram_gb": 16,
   "disk_gb": 320,
@@ -221,15 +648,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.72,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 59.49,
+    "usd_month": 70.09,
+    "eur_hour": 0.0953
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 69.99,
+    "usd_month": 82.59,
+    "eur_hour": 0.1122
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 69.99,
+    "usd_month": 82.59,
+    "eur_hour": 0.1122
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 59.49,
+    "usd_month": 70.09,
+    "eur_hour": 0.0953
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 59.49,
+    "usd_month": 70.09,
+    "eur_hour": 0.0953
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 93.99,
+    "usd_month": 110.59,
+    "eur_hour": 0.1506
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX52",
-  "available": true,
   "vcpu": 12,
   "ram_gb": 24,
   "disk_gb": 480,
@@ -239,15 +717,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.56,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 85.49,
+    "usd_month": 101.59,
+    "eur_hour": 0.137
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 100.99,
+    "usd_month": 119.59,
+    "eur_hour": 0.1618
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 100.99,
+    "usd_month": 119.59,
+    "eur_hour": 0.1618
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 85.49,
+    "usd_month": 101.59,
+    "eur_hour": 0.137
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 85.49,
+    "usd_month": 101.59,
+    "eur_hour": 0.137
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 134.99,
+    "usd_month": 159.09,
+    "eur_hour": 0.2163
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX62",
-  "available": true,
   "vcpu": 16,
   "ram_gb": 32,
   "disk_gb": 640,
@@ -257,15 +786,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.47,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 110.99,
+    "usd_month": 130.59,
+    "eur_hour": 0.1779
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 130.49,
+    "usd_month": 153.59,
+    "eur_hour": 0.2091
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 130.49,
+    "usd_month": 153.59,
+    "eur_hour": 0.2091
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 110.99,
+    "usd_month": 130.59,
+    "eur_hour": 0.1779
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 110.99,
+    "usd_month": 130.59,
+    "eur_hour": 0.1779
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 172.49,
+    "usd_month": 203.59,
+    "eur_hour": 0.2764
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX11",
-  "available": true,
   "vcpu": 2,
   "ram_gb": 2,
   "disk_gb": 40,
@@ -275,15 +855,34 @@
   "traffic_tb": 1,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 8.99,
-  "price_region": "non-EU"
+  "price_region": "ASH",
+  "location_prices": [
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 17.99,
+    "usd_month": 21.09,
+    "eur_hour": 0.0288
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 17.99,
+    "usd_month": 21.09,
+    "eur_hour": 0.0288
+   }
+  ],
+  "locations": [
+   "ASH",
+   "HIL"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX21",
-  "available": true,
   "vcpu": 3,
   "ram_gb": 4,
   "disk_gb": 80,
@@ -293,15 +892,34 @@
   "traffic_tb": 2,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 8.12,
-  "price_region": "non-EU"
+  "price_region": "ASH",
+  "location_prices": [
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 32.49,
+    "usd_month": 38.09,
+    "eur_hour": 0.0521
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 32.49,
+    "usd_month": 38.09,
+    "eur_hour": 0.0521
+   }
+  ],
+  "locations": [
+   "ASH",
+   "HIL"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX31",
-  "available": true,
   "vcpu": 4,
   "ram_gb": 8,
   "disk_gb": 160,
@@ -311,15 +929,34 @@
   "traffic_tb": 3,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 7.87,
-  "price_region": "non-EU"
+  "price_region": "ASH",
+  "location_prices": [
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 62.99,
+    "usd_month": 74.09,
+    "eur_hour": 0.1009
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 62.99,
+    "usd_month": 74.09,
+    "eur_hour": 0.1009
+   }
+  ],
+  "locations": [
+   "ASH",
+   "HIL"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX41",
-  "available": true,
   "vcpu": 8,
   "ram_gb": 16,
   "disk_gb": 240,
@@ -329,15 +966,34 @@
   "traffic_tb": 4,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 7.56,
-  "price_region": "non-EU"
+  "price_region": "ASH",
+  "location_prices": [
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 120.99,
+    "usd_month": 142.09,
+    "eur_hour": 0.1939
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 120.99,
+    "usd_month": 142.09,
+    "eur_hour": 0.1939
+   }
+  ],
+  "locations": [
+   "ASH",
+   "HIL"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "regular-performance",
   "plan": "CPX51",
-  "available": true,
   "vcpu": 16,
   "ram_gb": 32,
   "disk_gb": 360,
@@ -347,15 +1003,34 @@
   "traffic_tb": 5,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/regular-performance/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 7.45,
-  "price_region": "non-EU"
+  "price_region": "ASH",
+  "location_prices": [
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 238.49,
+    "usd_month": 280.09,
+    "eur_hour": 0.3822
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 238.49,
+    "usd_month": 280.09,
+    "eur_hour": 0.3822
+   }
+  ],
+  "locations": [
+   "ASH",
+   "HIL"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX13",
-  "available": true,
   "vcpu": 2,
   "ram_gb": 8,
   "disk_gb": 80,
@@ -365,15 +1040,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 4.62,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 36.99,
+    "usd_month": 43.09,
+    "eur_hour": 0.0593
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 43.49,
+    "usd_month": 51.09,
+    "eur_hour": 0.0697
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 43.49,
+    "usd_month": 51.09,
+    "eur_hour": 0.0697
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 43.99,
+    "usd_month": 51.59,
+    "eur_hour": 0.0705
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 43.99,
+    "usd_month": 51.59,
+    "eur_hour": 0.0705
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 54.49,
+    "usd_month": 64.09,
+    "eur_hour": 0.0873
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX23",
-  "available": true,
   "vcpu": 4,
   "ram_gb": 16,
   "disk_gb": 160,
@@ -383,15 +1109,66 @@
   "traffic_tb": 20,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 4.59,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 73.49,
+    "usd_month": 86.59,
+    "eur_hour": 0.1178
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 86.49,
+    "usd_month": 102.09,
+    "eur_hour": 0.1386
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 86.49,
+    "usd_month": 102.09,
+    "eur_hour": 0.1386
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 87.99,
+    "usd_month": 103.59,
+    "eur_hour": 0.141
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 87.99,
+    "usd_month": 103.59,
+    "eur_hour": 0.141
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 108.99,
+    "usd_month": 128.59,
+    "eur_hour": 0.1747
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX33",
-  "available": true,
   "vcpu": 8,
   "ram_gb": 32,
   "disk_gb": 240,
@@ -401,15 +1178,66 @@
   "traffic_tb": 30,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.69,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 117.99,
+    "usd_month": 139.09,
+    "eur_hour": 0.1891
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 138.99,
+    "usd_month": 163.59,
+    "eur_hour": 0.2227
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 138.99,
+    "usd_month": 163.59,
+    "eur_hour": 0.2227
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 141.49,
+    "usd_month": 166.59,
+    "eur_hour": 0.2267
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 141.49,
+    "usd_month": 166.59,
+    "eur_hour": 0.2267
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 174.99,
+    "usd_month": 206.59,
+    "eur_hour": 0.2804
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX43",
-  "available": true,
   "vcpu": 16,
   "ram_gb": 64,
   "disk_gb": 360,
@@ -419,15 +1247,66 @@
   "traffic_tb": 40,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.67,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 234.99,
+    "usd_month": 277.09,
+    "eur_hour": 0.3766
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 276.49,
+    "usd_month": 326.09,
+    "eur_hour": 0.4431
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 276.49,
+    "usd_month": 326.09,
+    "eur_hour": 0.4431
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 279.99,
+    "usd_month": 330.09,
+    "eur_hour": 0.4487
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 279.99,
+    "usd_month": 330.09,
+    "eur_hour": 0.4487
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 341.49,
+    "usd_month": 402.59,
+    "eur_hour": 0.5473
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX53",
-  "available": true,
   "vcpu": 32,
   "ram_gb": 128,
   "disk_gb": 600,
@@ -437,15 +1316,66 @@
   "traffic_tb": 50,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.54,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 453.49,
+    "usd_month": 535.59,
+    "eur_hour": 0.7267
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 533.99,
+    "usd_month": 630.09,
+    "eur_hour": 0.8558
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 533.99,
+    "usd_month": 630.09,
+    "eur_hour": 0.8558
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 538.99,
+    "usd_month": 636.09,
+    "eur_hour": 0.8638
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 538.99,
+    "usd_month": 636.09,
+    "eur_hour": 0.8638
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 652.49,
+    "usd_month": 770.09,
+    "eur_hour": 1.0457
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "FSN1",
+   "NBG1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  },
  {
   "provider": "Hetzner",
   "line": "general-purpose",
   "plan": "CCX63",
-  "available": true,
   "vcpu": 48,
   "ram_gb": 192,
   "disk_gb": 960,
@@ -455,8 +1385,60 @@
   "traffic_tb": 60,
   "vat": "excl",
   "source": "https://www.hetzner.com/cloud/general-purpose/",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "eur_per_gb_ram": 3.78,
-  "price_region": "EU"
+  "price_region": "HEL1",
+  "location_prices": [
+   {
+    "dc": "HEL1",
+    "active": true,
+    "eur_month": 725.49,
+    "usd_month": 856.09,
+    "eur_hour": 1.1626
+   },
+   {
+    "dc": "NBG1",
+    "active": true,
+    "eur_month": 853.99,
+    "usd_month": 1007.59,
+    "eur_hour": 1.3686
+   },
+   {
+    "dc": "FSN1",
+    "active": true,
+    "eur_month": 853.99,
+    "usd_month": 1007.59,
+    "eur_hour": 1.3686
+   },
+   {
+    "dc": "ASH",
+    "active": true,
+    "eur_month": 860.49,
+    "usd_month": 1015.09,
+    "eur_hour": 1.379
+   },
+   {
+    "dc": "HIL",
+    "active": true,
+    "eur_month": 860.49,
+    "usd_month": 1015.09,
+    "eur_hour": 1.379
+   },
+   {
+    "dc": "SIN",
+    "active": true,
+    "eur_month": 1036.99,
+    "usd_month": 1224.09,
+    "eur_hour": 1.6618
+   }
+  ],
+  "locations": [
+   "HEL1",
+   "NBG1",
+   "FSN1",
+   "ASH",
+   "HIL",
+   "SIN"
+  ]
  }
 ]

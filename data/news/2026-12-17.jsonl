@@ -1,0 +1,1 @@
+{"provider": "Google Gemini", "what": "Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens.", "type": "new_free", "amount_or_limits": "Free input; paid input $0.10 per 1M tokens; 0 output tokens", "official_url": "https://aistudio.google.com/docs/pricing", "date": "2026-12-17"}

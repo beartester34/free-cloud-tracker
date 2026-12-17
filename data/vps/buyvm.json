@@ -11,7 +11,7 @@
   "note": "Unmetered bandwidth; fair-share CPU",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -26,7 +26,7 @@
   "note": "Unmetered bandwidth; fair-share CPU",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -41,7 +41,7 @@
   "note": "Unmetered bandwidth; dedicated CPU",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -56,7 +56,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -71,7 +71,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -86,7 +86,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -101,7 +101,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -116,7 +116,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  },
  {
@@ -131,7 +131,7 @@
   "note": "Unmetered bandwidth",
   "gpu": false,
   "source": "https://buyvm.net/kvm-dedicated-server-slices/",
-  "verified": "2026-12-09",
+  "verified": "2026-12-17",
   "traffic_unmetered": true
  }
 ]

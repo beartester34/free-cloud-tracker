@@ -25,8 +25,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 5.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 5.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -54,8 +56,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -83,8 +87,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -112,8 +118,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -141,8 +149,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -170,8 +180,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -199,8 +211,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -228,8 +242,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -257,8 +273,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -286,8 +304,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 6.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 6.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -315,8 +335,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 2.5
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 2.5,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -344,8 +366,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 2.5
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 2.5,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -373,8 +397,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 2.67
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 2.67,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -402,8 +428,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 3.2
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 3.2,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -431,8 +459,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 3.2
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 3.2,
+  "regions_available": 31,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -460,8 +490,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -489,8 +521,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -518,8 +552,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 33,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -547,8 +583,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 32,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -576,8 +614,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 31,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -605,8 +645,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 31,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -634,8 +676,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 31,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -663,8 +707,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 9.0
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 9.0,
+  "regions_available": 31,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -681,9 +727,12 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 0,
+  "regions_listed": 33,
+  "available": false
  },
  {
   "provider": "Linode",
@@ -700,9 +749,12 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 0,
+  "regions_listed": 33,
+  "available": false
  },
  {
   "provider": "Linode",
@@ -719,9 +771,12 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 0,
+  "regions_listed": 33,
+  "available": false
  },
  {
   "provider": "Linode",
@@ -738,9 +793,12 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 0,
+  "regions_listed": 33,
+  "available": false
  },
  {
   "provider": "Linode",
@@ -768,8 +826,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.75
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.75,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -797,8 +857,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.75
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.75,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -826,8 +888,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.81
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.81,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -855,8 +919,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.81
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.81,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -884,8 +950,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -913,8 +981,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -942,8 +1012,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -971,8 +1043,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 20,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -989,9 +1063,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 7,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1008,9 +1084,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 7,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1027,9 +1105,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 7,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1046,9 +1126,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 7,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1065,9 +1147,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1084,9 +1168,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1103,9 +1189,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1122,9 +1210,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 3,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1141,9 +1231,11 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 3,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1160,8 +1252,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 17.5
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 17.5,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1178,8 +1272,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 14.67
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 14.67,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1196,8 +1292,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 20.33
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 20.33,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1214,8 +1312,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 20.33
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 20.33,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1232,8 +1332,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 17.5
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 17.5,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1250,8 +1352,10 @@
   "region_prices": [],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 14.67
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 14.67,
+  "regions_available": 5,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1279,9 +1383,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1309,9 +1415,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1339,9 +1447,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1369,9 +1479,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1399,9 +1511,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1429,9 +1543,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1459,9 +1575,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 14,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1489,9 +1607,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 14,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1519,9 +1639,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 14,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1549,9 +1671,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1579,9 +1703,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1609,9 +1735,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1639,9 +1767,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1669,9 +1799,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1699,9 +1831,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 15,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1729,9 +1863,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 14,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1759,9 +1895,11 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
+  "verified": "2026-12-17",
   "price_unlisted": true,
-  "usd_per_gb_ram": null
+  "usd_per_gb_ram": null,
+  "regions_available": 14,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1789,8 +1927,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.75
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.75,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1818,8 +1958,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.75
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.75,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1847,8 +1989,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.81
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.81,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1876,8 +2020,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.81
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.81,
+  "regions_available": 23,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1905,8 +2051,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1934,8 +2082,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1963,8 +2113,10 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 22,
+  "regions_listed": 33
  },
  {
   "provider": "Linode",
@@ -1992,7 +2144,9 @@
   ],
   "successor": null,
   "source": "https://api.linode.com/v4/linode/types",
-  "verified": "2026-12-16",
-  "usd_per_gb_ram": 10.8
+  "verified": "2026-12-17",
+  "usd_per_gb_ram": 10.8,
+  "regions_available": 20,
+  "regions_listed": 33
  }
 ]

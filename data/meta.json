@@ -1,6 +1,6 @@
 {
- "built": "2026-12-16",
- "last_checked": "2026-12-16",
+ "built": "2026-12-17",
+ "last_checked": "2026-12-17",
  "schema_version": 2,
  "license": "CC-BY-4.0",
  "count_rule": "vps_plans: plans with a public price above $0, excluding GPU, unlisted-price and unavailable plans (same rule as the website). free_tiers excludes providers with no free tier",
@@ -8,7 +8,7 @@
   "vps_plans": 379,
   "vps_plans_in_files": 427,
   "free_tiers": 290,
-  "news": 10,
+  "news": 11,
   "providers": 307,
   "vps_providers": 22
  },

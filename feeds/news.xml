@@ -21,6 +21,13 @@
 <summary>Free models allow 50 requests/day without credits; adding $10 or more in credits once raises the limit to 1,000/day.</summary>
 </entry>
 <entry>
+<title>Google Gemini: Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens.</title>
+<link href="https://aistudio.google.com/docs/pricing"/>
+<id>urn:fct:fa5475ebe08c1e55</id>
+<updated>2026-12-17T00:00:00Z</updated>
+<summary>Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens.</summary>
+</entry>
+<entry>
 <title>Nodaroo: Paradise Hosting acquired Nodaroo; hosting shuts down Dec 30, 2026, active free servers remain until then, and new free servers cannot be created.</title>
 <link href="https://nodaroo.com/"/>
 <id>urn:fct:1d157b8772adf914</id>
