@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--17-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
-  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-379-0b0b0b?style=flat-square" alt=""></a>
+  <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-640-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
   <a href="#use-the-data"><img src="https://img.shields.io/badge/data-JSON-0b0b0b?style=flat-square" alt=""></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY%204.0-0b0b0b?style=flat-square" alt=""></a>
@@ -448,8 +448,8 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 16`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including applicable taxes.</sub> | 16 | 64 GB | 500 GB | — | **€32.00** <sub>incl. tax</sub> | €0.50 |
 | **[Contabo](https://contabo.com/en/vps/)** | `Cloud VPS 18`<br><sub>⚠️ Effective monthly rate for a 24-month subscription, including applicable taxes.</sub> | 18 | 96 GB | 600 GB | — | **€39.00** <sub>incl. tax</sub> | €0.41 |
 | **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-1gb` | 1 | 1 GB | 25 GB | 1 TB | **$6.00** | $6.00 |
-| **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-2gb` | 1 | 2 GB | 50 GB | 2 TB | **$12.00** | $6.00 |
-| **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-2vcpu-2gb` | 2 | 2 GB | 60 GB | 3 TB | **$18.00** | $9.00 |
+| **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-1gb-intel` | 1 | 1 GB | 25 GB | 1 TB | **$7.00** | $7.00 |
+| **[DigitalOcean](https://www.digitalocean.com/pricing/droplets)** | `s-1vcpu-1gb-amd` | 1 | 1 GB | 25 GB | 1 TB | **$7.00** | $7.00 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX23` | 2 | 4 GB | 40 GB | 20 TB | **€5.99** <sub>+VAT</sub> | €1.50 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CAX11` | 2 | 4 GB | 40 GB | 20 TB | **€6.49** <sub>+VAT</sub> | €1.62 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX33` | 4 | 8 GB | 80 GB | 20 TB | **€8.99** <sub>+VAT</sub> | €1.12 |
@@ -515,7 +515,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 
 </details>
 
-<sub>All 379 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
+<sub>All 640 plans are in <a href="data/vps/"><code>data/vps/</code></a>. Euro prices are listed after dollar ones, not converted.</sub>
 
 ## Use the data
 
