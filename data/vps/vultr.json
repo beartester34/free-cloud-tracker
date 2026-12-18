@@ -17,7 +17,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": null
  },
  {
@@ -37,7 +37,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -56,7 +56,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.0
  },
  {
@@ -105,7 +105,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -154,7 +154,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -203,7 +203,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -252,7 +252,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -301,7 +301,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -350,7 +350,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -392,14 +392,13 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "scl",
    "itm",
    "man"
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -444,7 +443,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -472,6 +471,7 @@
    "waw",
    "mad",
    "icn",
+   "mia",
    "sgp",
    "sto",
    "mex",
@@ -485,7 +485,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.67
  },
  {
@@ -533,7 +533,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -582,7 +582,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -631,7 +631,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.0
  },
  {
@@ -674,12 +674,13 @@
    "tlv",
    "blr",
    "del",
+   "scl",
    "itm",
    "man"
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -726,7 +727,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -771,7 +772,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -813,7 +814,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -854,7 +855,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -889,7 +890,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.33
  },
  {
@@ -917,14 +918,13 @@
    "mad",
    "icn",
    "mex",
-   "bom",
    "blr",
    "del",
    "man"
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.52
  },
  {
@@ -944,6 +944,7 @@
    "dfw",
    "sea",
    "lax",
+   "atl",
    "ams",
    "lhr",
    "fra",
@@ -954,6 +955,7 @@
    "nrt",
    "waw",
    "mad",
+   "mxp",
    "icn",
    "mia",
    "sgp",
@@ -972,7 +974,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1003,6 +1005,7 @@
    "nrt",
    "waw",
    "mad",
+   "mxp",
    "icn",
    "mia",
    "sgp",
@@ -1021,7 +1024,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1052,6 +1055,7 @@
    "nrt",
    "waw",
    "mad",
+   "mxp",
    "icn",
    "mia",
    "sgp",
@@ -1070,7 +1074,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.0
  },
  {
@@ -1119,7 +1123,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1168,7 +1172,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1217,7 +1221,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1266,7 +1270,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1281,6 +1285,7 @@
   "usd_hour": 0.197,
   "gpu": false,
   "locations": [
+   "ewr",
    "ord",
    "dfw",
    "sea",
@@ -1306,13 +1311,14 @@
    "jnb",
    "tlv",
    "blr",
+   "del",
    "scl",
    "itm",
    "man"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1348,10 +1354,10 @@
    "sgp",
    "sto",
    "mex",
-   "sao",
    "mel",
    "hnl",
    "bom",
+   "jnb",
    "tlv",
    "blr",
    "del",
@@ -1361,7 +1367,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1411,7 +1417,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1461,7 +1467,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.0
  },
  {
@@ -1511,7 +1517,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1561,7 +1567,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1611,7 +1617,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1661,7 +1667,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1711,7 +1717,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -1765,7 +1771,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 14.0
  },
  {
@@ -1819,7 +1825,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -1873,7 +1879,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -1926,7 +1932,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -1979,7 +1985,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -2032,7 +2038,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 11.25
  },
  {
@@ -2085,7 +2091,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -2138,7 +2144,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -2191,7 +2197,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -2245,7 +2251,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.38
  },
  {
@@ -2298,7 +2304,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 11.25
  },
  {
@@ -2351,7 +2357,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -2404,7 +2410,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -2457,7 +2463,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.25
  },
  {
@@ -2510,7 +2516,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -2563,7 +2569,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 11.25
  },
  {
@@ -2607,7 +2613,6 @@
    "tlv",
    "blr",
    "del",
-   "scl",
    "itm",
    "man",
    "cmh",
@@ -2615,7 +2620,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -2668,7 +2673,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -2712,7 +2717,6 @@
    "tlv",
    "blr",
    "del",
-   "scl",
    "itm",
    "man",
    "cmh",
@@ -2720,7 +2724,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -2773,7 +2777,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -2826,7 +2830,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.09
  },
  {
@@ -2879,7 +2883,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -2932,7 +2936,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.69
  },
  {
@@ -2950,13 +2954,16 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
+   "nrt",
    "waw",
    "mad",
    "icn",
@@ -2971,7 +2978,6 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "itm",
    "man",
    "cmh",
@@ -2979,7 +2985,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -3023,7 +3029,6 @@
    "tlv",
    "blr",
    "del",
-   "scl",
    "itm",
    "man",
    "cmh",
@@ -3031,7 +3036,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 11.25
  },
  {
@@ -3052,6 +3057,7 @@
    "lax",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
@@ -3076,7 +3082,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -3128,7 +3134,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3149,6 +3155,7 @@
    "lax",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
@@ -3173,7 +3180,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -3215,7 +3222,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.5
  },
  {
@@ -3267,7 +3274,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3319,7 +3326,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.09
  },
  {
@@ -3370,7 +3377,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -3422,7 +3429,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.69
  },
  {
@@ -3457,7 +3464,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.0
  },
  {
@@ -3478,6 +3485,7 @@
    "lax",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
@@ -3502,7 +3510,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 11.25
  },
  {
@@ -3520,13 +3528,16 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
+   "nrt",
    "waw",
    "mad",
    "icn",
@@ -3541,7 +3552,6 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "itm",
    "man",
    "cmh",
@@ -3549,7 +3559,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -3601,7 +3611,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3630,7 +3640,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 15.0
  },
  {
@@ -3681,7 +3691,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3732,7 +3742,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.13
  },
  {
@@ -3753,6 +3763,7 @@
    "lax",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
@@ -3777,7 +3788,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.0
  },
  {
@@ -3828,7 +3839,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.69
  },
  {
@@ -3846,13 +3857,16 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
+   "nrt",
    "waw",
    "mad",
    "icn",
@@ -3867,7 +3881,6 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "itm",
    "man",
    "cmh",
@@ -3875,7 +3888,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.12
  },
  {
@@ -3926,7 +3939,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3977,7 +3990,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -3998,6 +4011,7 @@
    "lax",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
@@ -4022,7 +4036,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.11
  },
  {
@@ -4073,7 +4087,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.69
  },
  {
@@ -4091,13 +4105,16 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
+   "nrt",
    "waw",
    "mad",
    "icn",
@@ -4112,7 +4129,6 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "itm",
    "man",
    "cmh",
@@ -4120,7 +4136,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -4138,13 +4154,16 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
    "lhr",
+   "fra",
    "sjc",
    "syd",
    "yto",
+   "nrt",
    "waw",
    "mad",
    "icn",
@@ -4159,7 +4178,6 @@
    "jnb",
    "tlv",
    "blr",
-   "del",
    "itm",
    "man",
    "cmh",
@@ -4167,7 +4185,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -4185,6 +4203,7 @@
    "ewr",
    "ord",
    "dfw",
+   "sea",
    "lax",
    "atl",
    "ams",
@@ -4211,7 +4230,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.64
  },
  {
@@ -4254,7 +4273,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.81
  },
  {
@@ -4271,7 +4290,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.68
  },
  {
@@ -4288,6 +4307,7 @@
   "locations": [
    "ewr",
    "ord",
+   "atl",
    "lhr",
    "fra",
    "sjc",
@@ -4297,7 +4317,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.73
  },
  {
@@ -4314,6 +4334,7 @@
   "locations": [
    "ewr",
    "ord",
+   "atl",
    "lhr",
    "fra",
    "sjc",
@@ -4323,7 +4344,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.73
  },
  {
@@ -4342,7 +4363,7 @@
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 14.58
  },
  {
@@ -4357,11 +4378,12 @@
   "usd_hour": 1.712,
   "gpu": true,
   "locations": [
+   "lax",
    "lhr"
   ],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.42
  },
  {
@@ -4378,7 +4400,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.42
  },
  {
@@ -4395,7 +4417,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.73
  },
  {
@@ -4412,7 +4434,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 14.58
  },
  {
@@ -4429,7 +4451,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 13.42
  },
  {
@@ -4446,7 +4468,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 17.3
  },
  {
@@ -4463,7 +4485,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 16.17
  },
  {
@@ -4480,7 +4502,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 14.42
  },
  {
@@ -4497,7 +4519,7 @@
   "locations": [],
   "cpu": "",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 9.33
  },
  {
@@ -4524,7 +4546,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4551,7 +4573,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4578,7 +4600,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4605,7 +4627,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4632,7 +4654,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4659,7 +4681,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4686,7 +4708,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4713,7 +4735,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4739,7 +4761,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4765,7 +4787,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4789,7 +4811,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.48
  },
  {
@@ -4811,7 +4833,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4834,7 +4856,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.47
  },
  {
@@ -4855,7 +4877,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4875,7 +4897,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.48
  },
  {
@@ -4892,7 +4914,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.65
  },
  {
@@ -4911,7 +4933,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.48
  },
  {
@@ -4928,7 +4950,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 3.91
  },
  {
@@ -4958,7 +4980,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.93
  },
  {
@@ -4988,7 +5010,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.38
  },
  {
@@ -5018,7 +5040,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.98
  },
  {
@@ -5048,7 +5070,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5072,11 +5094,12 @@
    "sjc",
    "syd",
    "cdg",
+   "nrt",
    "mxp"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.98
  },
  {
@@ -5100,11 +5123,12 @@
    "sjc",
    "syd",
    "cdg",
+   "nrt",
    "mxp"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5132,7 +5156,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.98
  },
  {
@@ -5160,7 +5184,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5182,7 +5206,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.97
  },
  {
@@ -5199,12 +5223,11 @@
   "locations": [
    "ord",
    "sea",
-   "atl",
    "fra"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5224,7 +5247,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.98
  },
  {
@@ -5244,7 +5267,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5263,7 +5286,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.97
  },
  {
@@ -5282,7 +5305,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5299,7 +5322,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.97
  },
  {
@@ -5316,7 +5339,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.4
  },
  {
@@ -5333,7 +5356,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 4.73
  },
  {
@@ -5350,7 +5373,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 6.97
  },
  {
@@ -5377,7 +5400,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5404,7 +5427,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5431,7 +5454,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5458,7 +5481,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5484,7 +5507,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5508,7 +5531,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5531,7 +5554,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5552,7 +5575,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5573,7 +5596,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 7.3
  },
  {
@@ -5603,7 +5626,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5633,7 +5656,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5657,11 +5680,12 @@
    "sjc",
    "syd",
    "cdg",
+   "nrt",
    "mxp"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5689,7 +5713,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5711,7 +5735,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5727,11 +5751,12 @@
   "gpu": false,
   "locations": [
    "ord",
-   "sea"
+   "sea",
+   "atl"
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5750,7 +5775,7 @@
   ],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5767,7 +5792,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5784,7 +5809,7 @@
   "locations": [],
   "cpu": "AMD",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 10.3
  },
  {
@@ -5801,7 +5826,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.99
  },
  {
@@ -5818,7 +5843,7 @@
   "locations": [],
   "cpu": "Intel",
   "source": "https://api.vultr.com/v2/plans",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_per_gb_ram": 5.99
  }
 ]

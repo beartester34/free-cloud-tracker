@@ -11,7 +11,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.00744
  },
  {
@@ -26,7 +26,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.014881
  },
  {
@@ -41,7 +41,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.029762
  },
  {
@@ -56,7 +56,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.059524
  },
  {
@@ -71,7 +71,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.107137
  },
  {
@@ -86,7 +86,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.119048
  },
  {
@@ -101,7 +101,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.119055
  },
  {
@@ -116,7 +116,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.190476
  },
  {
@@ -131,7 +131,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.214288
  },
  {
@@ -146,7 +146,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.238095
  },
  {
@@ -161,7 +161,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.238096
  },
  {
@@ -176,7 +176,7 @@
   "note": "Free data transfer",
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17",
+  "verified": "2026-12-18",
   "usd_hour": 0.428575
  },
  {
@@ -192,7 +192,7 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  },
  {
   "provider": "Civo",
@@ -207,7 +207,7 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  },
  {
   "provider": "Civo",
@@ -222,7 +222,7 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  },
  {
   "provider": "Civo",
@@ -237,7 +237,7 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  },
  {
   "provider": "Civo",
@@ -252,7 +252,7 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  },
  {
   "provider": "Civo",
@@ -267,6 +267,6 @@
   "traffic_tb": null,
   "gpu": false,
   "source": "https://www.civo.com/pricing",
-  "verified": "2026-12-17"
+  "verified": "2026-12-18"
  }
 ]
