@@ -11,7 +11,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -25,7 +25,7 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -39,7 +39,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -53,7 +53,7 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -67,7 +67,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -81,7 +81,7 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -95,7 +95,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -109,7 +109,7 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -123,7 +123,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -137,7 +137,7 @@
   "note": "IPv6 address only",
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -151,7 +151,7 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  },
  {
   "provider": "AWS Lightsail",
@@ -165,6 +165,6 @@
   "note": null,
   "gpu": false,
   "source": "https://aws.amazon.com/lightsail/pricing/",
-  "verified": "2026-12-09"
+  "verified": "2026-12-19"
  }
 ]

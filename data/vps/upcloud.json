@@ -9,7 +9,7 @@
   "note": "Limited to 5 concurrent deployments per customer",
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 3.0,
   "eur_per_gb_ram": 3.0
@@ -24,7 +24,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Premium",
   "eur_month": 5.0,
   "eur_per_gb_ram": 5.0
@@ -39,7 +39,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 6.0,
   "eur_per_gb_ram": 3.0
@@ -54,7 +54,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 8.0,
   "eur_per_gb_ram": 4.0
@@ -69,7 +69,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 10.0,
   "eur_per_gb_ram": 2.5
@@ -84,7 +84,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Premium",
   "eur_month": 12.0,
   "eur_per_gb_ram": 6.0
@@ -99,7 +99,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 12.0,
   "eur_per_gb_ram": 3.0
@@ -114,7 +114,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Premium",
   "eur_month": 16.0,
   "eur_per_gb_ram": 8.0
@@ -129,7 +129,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 18.0,
   "eur_per_gb_ram": 2.25
@@ -144,7 +144,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 20.0,
   "eur_per_gb_ram": 2.5
@@ -159,7 +159,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 24.0,
   "eur_per_gb_ram": 1.5
@@ -174,7 +174,7 @@
   "note": null,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17",
+  "verified": "2026-12-19",
   "line": "Starter",
   "eur_month": 28.0,
   "eur_per_gb_ram": 1.75
@@ -190,7 +190,7 @@
   "eur_per_gb_ram": 6.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -203,7 +203,7 @@
   "eur_per_gb_ram": 4.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -216,7 +216,7 @@
   "eur_per_gb_ram": 6.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -229,7 +229,7 @@
   "eur_per_gb_ram": 4.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -242,7 +242,7 @@
   "eur_per_gb_ram": 5.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -255,7 +255,7 @@
   "eur_per_gb_ram": 9.25,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -268,7 +268,7 @@
   "eur_per_gb_ram": 4.44,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -281,7 +281,7 @@
   "eur_per_gb_ram": 6.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -294,7 +294,7 @@
   "eur_per_gb_ram": 9.69,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -307,7 +307,7 @@
   "eur_per_gb_ram": 4.19,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -320,7 +320,7 @@
   "eur_per_gb_ram": 6.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -333,7 +333,7 @@
   "eur_per_gb_ram": 9.69,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -346,7 +346,7 @@
   "eur_per_gb_ram": 6.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -359,7 +359,7 @@
   "eur_per_gb_ram": 11.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -372,7 +372,7 @@
   "eur_per_gb_ram": 3.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -385,7 +385,7 @@
   "eur_per_gb_ram": 6.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -398,7 +398,7 @@
   "eur_per_gb_ram": 9.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -411,7 +411,7 @@
   "eur_per_gb_ram": 5.33,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -424,7 +424,7 @@
   "eur_per_gb_ram": 5.33,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -437,7 +437,7 @@
   "eur_per_gb_ram": 5.19,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -450,7 +450,7 @@
   "eur_per_gb_ram": 4.98,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -462,7 +462,7 @@
   "eur_per_gb_ram": 3.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -474,7 +474,7 @@
   "eur_per_gb_ram": 3.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -486,7 +486,7 @@
   "eur_per_gb_ram": 2.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -498,7 +498,7 @@
   "eur_per_gb_ram": 3.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -510,7 +510,7 @@
   "eur_per_gb_ram": 4.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -522,7 +522,7 @@
   "eur_per_gb_ram": 2.12,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -534,7 +534,7 @@
   "eur_per_gb_ram": 4.25,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -546,7 +546,7 @@
   "eur_per_gb_ram": 4.62,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -558,7 +558,7 @@
   "eur_per_gb_ram": 5.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -570,7 +570,7 @@
   "eur_per_gb_ram": 3.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -582,7 +582,7 @@
   "eur_per_gb_ram": 3.25,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -594,7 +594,7 @@
   "eur_per_gb_ram": 3.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -606,7 +606,7 @@
   "eur_per_gb_ram": 3.75,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -618,7 +618,7 @@
   "eur_per_gb_ram": 2.81,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -630,7 +630,7 @@
   "eur_per_gb_ram": 4.06,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -642,7 +642,7 @@
   "eur_per_gb_ram": 4.53,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -654,7 +654,7 @@
   "eur_per_gb_ram": 5.0,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -666,7 +666,7 @@
   "eur_per_gb_ram": 3.33,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -678,7 +678,7 @@
   "eur_per_gb_ram": 3.96,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -690,7 +690,7 @@
   "eur_per_gb_ram": 4.79,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -702,7 +702,7 @@
   "eur_per_gb_ram": 3.44,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -714,7 +714,7 @@
   "eur_per_gb_ram": 4.22,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -726,7 +726,7 @@
   "eur_per_gb_ram": 4.45,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -738,7 +738,7 @@
   "eur_per_gb_ram": 4.69,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -750,7 +750,7 @@
   "eur_per_gb_ram": 2.5,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -762,7 +762,7 @@
   "eur_per_gb_ram": 3.54,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -774,7 +774,7 @@
   "eur_per_gb_ram": 3.96,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -786,7 +786,7 @@
   "eur_per_gb_ram": 2.66,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -798,7 +798,7 @@
   "eur_per_gb_ram": 2.89,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -810,7 +810,7 @@
   "eur_per_gb_ram": 3.59,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -822,7 +822,7 @@
   "eur_per_gb_ram": 2.92,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -834,7 +834,7 @@
   "eur_per_gb_ram": 3.49,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -846,7 +846,7 @@
   "eur_per_gb_ram": 3.65,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -858,7 +858,7 @@
   "eur_per_gb_ram": 2.81,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -870,7 +870,7 @@
   "eur_per_gb_ram": 2.89,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -882,7 +882,7 @@
   "eur_per_gb_ram": 3.2,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -894,7 +894,7 @@
   "eur_per_gb_ram": 2.29,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -906,7 +906,7 @@
   "eur_per_gb_ram": 2.4,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -918,7 +918,7 @@
   "eur_per_gb_ram": 2.55,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -930,7 +930,7 @@
   "eur_per_gb_ram": 2.34,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -942,7 +942,7 @@
   "eur_per_gb_ram": 2.73,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -954,7 +954,7 @@
   "eur_per_gb_ram": 3.52,
   "gpu": false,
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -968,7 +968,7 @@
   "gpu": false,
   "note": "Limit: 2 per customer; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -982,7 +982,7 @@
   "gpu": false,
   "note": "Limit: 5 per customer; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -996,7 +996,7 @@
   "gpu": false,
   "note": "Limit: Unlimited; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1010,7 +1010,7 @@
   "gpu": false,
   "note": "Limit: Unlimited; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1024,7 +1024,7 @@
   "gpu": false,
   "note": "Limit: Unlimited; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1038,7 +1038,7 @@
   "gpu": false,
   "note": "Limit: Unlimited; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1052,7 +1052,7 @@
   "gpu": false,
   "note": "Limit: Unlimited; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1066,7 +1066,7 @@
   "gpu": false,
   "note": "Helsinki €8.1/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1080,7 +1080,7 @@
   "gpu": false,
   "note": "Helsinki €16.2/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1094,7 +1094,7 @@
   "gpu": false,
   "note": "Helsinki €21.6/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1108,7 +1108,7 @@
   "gpu": false,
   "note": "Helsinki €32.4/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1122,7 +1122,7 @@
   "gpu": false,
   "note": "Helsinki €65/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1136,7 +1136,7 @@
   "gpu": false,
   "note": "Helsinki €130/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1150,7 +1150,7 @@
   "gpu": false,
   "note": "Helsinki €260/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1164,7 +1164,7 @@
   "gpu": false,
   "note": "Helsinki €389/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1178,7 +1178,7 @@
   "gpu": false,
   "note": "Helsinki €519/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1192,7 +1192,7 @@
   "gpu": false,
   "note": "Helsinki €778/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1206,7 +1206,7 @@
   "gpu": false,
   "note": "Helsinki €1037/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1220,7 +1220,7 @@
   "gpu": false,
   "note": "Helsinki €1383/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1234,7 +1234,7 @@
   "gpu": false,
   "note": "Helsinki €1842/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1248,7 +1248,7 @@
   "gpu": false,
   "note": "Helsinki €2596/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1262,7 +1262,7 @@
   "gpu": false,
   "note": "Helsinki €3446/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1276,7 +1276,7 @@
   "gpu": false,
   "note": "Helsinki €175/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1290,7 +1290,7 @@
   "gpu": false,
   "note": "Helsinki €208/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1304,7 +1304,7 @@
   "gpu": false,
   "note": "Helsinki €337/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1318,7 +1318,7 @@
   "gpu": false,
   "note": "Helsinki €402/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1332,7 +1332,7 @@
   "gpu": false,
   "note": "Helsinki €745/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1346,7 +1346,7 @@
   "gpu": false,
   "note": "Helsinki €871/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1360,7 +1360,7 @@
   "gpu": false,
   "note": "Helsinki €1482/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1374,7 +1374,7 @@
   "gpu": false,
   "note": "Helsinki €1750/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1388,7 +1388,7 @@
   "gpu": false,
   "note": "Helsinki €54/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1402,7 +1402,7 @@
   "gpu": false,
   "note": "Helsinki €102/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1416,7 +1416,7 @@
   "gpu": false,
   "note": "Helsinki €182/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1430,7 +1430,7 @@
   "gpu": false,
   "note": "Helsinki €368/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1444,7 +1444,7 @@
   "gpu": false,
   "note": "Helsinki €735/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1458,7 +1458,7 @@
   "gpu": false,
   "note": "Helsinki €1145/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1472,7 +1472,7 @@
   "gpu": false,
   "note": "Helsinki €1394/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1486,7 +1486,7 @@
   "gpu": false,
   "note": "Helsinki €2150/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1500,7 +1500,7 @@
   "gpu": false,
   "note": "Helsinki €2916/mo; Previous-generation plan",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1515,7 +1515,7 @@
   "spot_eur_hour": 0.46,
   "note": "Spot €0.46/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1530,7 +1530,7 @@
   "spot_eur_hour": 0.6,
   "note": "Spot €0.6/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1545,7 +1545,7 @@
   "spot_eur_hour": 0.73,
   "note": "Spot €0.73/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1560,7 +1560,7 @@
   "spot_eur_hour": 0.86,
   "note": "Spot €0.86/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1575,7 +1575,7 @@
   "spot_eur_hour": 0.92,
   "note": "Spot €0.92/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1590,7 +1590,7 @@
   "spot_eur_hour": 1.06,
   "note": "Spot €1.06/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1605,7 +1605,7 @@
   "spot_eur_hour": 1.2,
   "note": "Spot €1.2/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1620,7 +1620,7 @@
   "spot_eur_hour": 1.49,
   "note": "Spot €1.49/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1635,7 +1635,7 @@
   "spot_eur_hour": 1.38,
   "note": "Spot €1.38/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1650,7 +1650,7 @@
   "spot_eur_hour": 1.52,
   "note": "Spot €1.52/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1665,7 +1665,7 @@
   "spot_eur_hour": 1.81,
   "note": "Spot €1.81/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1680,7 +1680,7 @@
   "spot_eur_hour": 0.64,
   "note": "Spot €0.64/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1695,7 +1695,7 @@
   "spot_eur_hour": 0.83,
   "note": "Spot €0.83/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1710,7 +1710,7 @@
   "spot_eur_hour": 1.0,
   "note": "Spot €1/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1725,7 +1725,7 @@
   "spot_eur_hour": 1.17,
   "note": "Spot €1.17/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1740,7 +1740,7 @@
   "spot_eur_hour": 1.28,
   "note": "Spot €1.28/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1755,7 +1755,7 @@
   "spot_eur_hour": 1.46,
   "note": "Spot €1.46/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1770,7 +1770,7 @@
   "spot_eur_hour": 1.63,
   "note": "Spot €1.63/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1785,7 +1785,7 @@
   "spot_eur_hour": 2.01,
   "note": "Spot €2.01/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1800,7 +1800,7 @@
   "spot_eur_hour": 1.93,
   "note": "Spot €1.93/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1815,7 +1815,7 @@
   "spot_eur_hour": 2.11,
   "note": "Spot €2.11/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1830,7 +1830,7 @@
   "spot_eur_hour": 2.47,
   "note": "Spot €2.47/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1845,7 +1845,7 @@
   "spot_eur_hour": 1.15,
   "note": "Spot €1.15/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1860,7 +1860,7 @@
   "spot_eur_hour": 2.29,
   "note": "Spot €2.29/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1875,7 +1875,7 @@
   "spot_eur_hour": 4.59,
   "note": "Spot €4.59/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1890,7 +1890,7 @@
   "spot_eur_hour": 9.17,
   "note": "Spot €9.17/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1905,7 +1905,7 @@
   "spot_eur_hour": 1.38,
   "note": "Spot €1.38/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1920,7 +1920,7 @@
   "spot_eur_hour": 2.75,
   "note": "Spot €2.75/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1935,7 +1935,7 @@
   "spot_eur_hour": 5.5,
   "note": "Spot €5.5/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1950,7 +1950,7 @@
   "spot_eur_hour": 11.01,
   "note": "Spot €11.01/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1965,7 +1965,7 @@
   "spot_eur_hour": 3.67,
   "note": "Spot €3.67/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1980,7 +1980,7 @@
   "spot_eur_hour": 7.34,
   "note": "Spot €7.34/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -1995,7 +1995,7 @@
   "spot_eur_hour": 14.68,
   "note": "Spot €14.68/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -2010,7 +2010,7 @@
   "spot_eur_hour": 29.36,
   "note": "Spot €29.36/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -2025,7 +2025,7 @@
   "spot_eur_hour": 4.13,
   "note": "Spot €4.13/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -2040,7 +2040,7 @@
   "spot_eur_hour": 8.26,
   "note": "Spot €8.26/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -2055,7 +2055,7 @@
   "spot_eur_hour": 16.51,
   "note": "Spot €16.51/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  },
  {
   "provider": "UpCloud",
@@ -2070,6 +2070,6 @@
   "spot_eur_hour": 33.03,
   "note": "Spot €33.03/h",
   "source": "https://upcloud.com/pricing/",
-  "verified": "2026-12-17"
+  "verified": "2026-12-19"
  }
 ]
