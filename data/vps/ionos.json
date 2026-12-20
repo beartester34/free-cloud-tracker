@@ -11,7 +11,7 @@
   "note": "Cancel anytime",
   "gpu": false,
   "source": "https://www.ionos.com/servers/vps",
-  "verified": "2026-12-17"
+  "verified": "2026-12-20"
  },
  {
   "provider": "IONOS",
@@ -25,7 +25,7 @@
   "note": "Cancel anytime",
   "gpu": false,
   "source": "https://www.ionos.com/servers/vps",
-  "verified": "2026-12-17"
+  "verified": "2026-12-20"
  },
  {
   "provider": "IONOS",
@@ -39,7 +39,7 @@
   "note": "Cancel anytime",
   "gpu": false,
   "source": "https://www.ionos.com/servers/vps",
-  "verified": "2026-12-17"
+  "verified": "2026-12-20"
  },
  {
   "provider": "IONOS",
@@ -53,6 +53,6 @@
   "note": "Cancel anytime",
   "gpu": false,
   "source": "https://www.ionos.com/servers/vps",
-  "verified": "2026-12-17"
+  "verified": "2026-12-20"
  }
 ]

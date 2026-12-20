@@ -12,7 +12,7 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -26,7 +26,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -41,7 +41,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -52,10 +52,11 @@
   "gpu_count": 1,
   "usd_hour": 0.17,
   "community_usd_hour": 0.17,
-  "stock": "Low",
+  "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20",
+  "available": false
  },
  {
   "provider": "RunPod",
@@ -70,7 +71,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -81,11 +82,10 @@
   "gpu_count": 1,
   "usd_hour": 0.18,
   "community_usd_hour": 0.18,
-  "stock": "None",
+  "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
-  "available": false
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -100,7 +100,7 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -115,7 +115,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -130,7 +130,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -145,7 +145,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -156,10 +156,11 @@
   "gpu_count": 1,
   "usd_hour": 0.23,
   "community_usd_hour": 0.23,
-  "stock": "Low",
+  "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20",
+  "available": false
  },
  {
   "provider": "RunPod",
@@ -170,11 +171,10 @@
   "gpu_count": 1,
   "usd_hour": 0.24,
   "secure_usd_hour": 0.24,
-  "stock": "None",
+  "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
-  "available": false
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -188,7 +188,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -199,10 +199,11 @@
   "gpu_count": 1,
   "usd_hour": 0.27,
   "community_usd_hour": 0.27,
-  "stock": "Low",
+  "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20",
+  "available": false
  },
  {
   "provider": "RunPod",
@@ -213,10 +214,11 @@
   "gpu_count": 1,
   "usd_hour": 0.28,
   "community_usd_hour": 0.28,
-  "stock": "Low",
+  "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20",
+  "available": false
  },
  {
   "provider": "RunPod",
@@ -231,7 +233,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -246,7 +248,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -260,7 +262,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -271,11 +273,10 @@
   "gpu_count": 1,
   "usd_hour": 0.49,
   "community_usd_hour": 0.49,
-  "stock": "None",
+  "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
-  "available": false
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -289,7 +290,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -303,7 +304,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -318,7 +319,7 @@
   "stock": "Medium",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -332,7 +333,7 @@
   "stock": "Medium",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -347,7 +348,7 @@
   "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "available": false
  },
  {
@@ -362,7 +363,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -376,7 +377,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -390,7 +391,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -402,10 +403,11 @@
   "usd_hour": 0.74,
   "secure_usd_hour": 1.09,
   "community_usd_hour": 0.74,
-  "stock": "Low",
+  "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20",
+  "available": false
  },
  {
   "provider": "RunPod",
@@ -420,7 +422,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -432,11 +434,10 @@
   "usd_hour": 0.82,
   "secure_usd_hour": 0.96,
   "community_usd_hour": 0.82,
-  "stock": "None",
+  "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
-  "available": false
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -451,7 +452,7 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -466,7 +467,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -481,7 +482,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -495,7 +496,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -510,7 +511,7 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -525,7 +526,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -540,7 +541,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -552,11 +553,10 @@
   "usd_hour": 1.99,
   "secure_usd_hour": 2.89,
   "community_usd_hour": 1.99,
-  "stock": "None",
+  "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
-  "available": false
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -570,7 +570,7 @@
   "stock": "None",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "available": false
  },
  {
@@ -586,7 +586,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -601,7 +601,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -616,7 +616,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -631,7 +631,7 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -645,7 +645,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -660,7 +660,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -675,7 +675,7 @@
   "stock": "High",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -689,7 +689,7 @@
   "stock": "Low",
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "RunPod",
@@ -702,6 +702,6 @@
   "available": false,
   "note": "Per GPU, per hour. Lowest of Secure and Community Cloud.",
   "source": "https://www.runpod.io/pricing",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  }
 ]

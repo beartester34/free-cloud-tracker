@@ -11,7 +11,7 @@
   "usd_month": 4.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.0
  },
  {
@@ -26,7 +26,7 @@
   "usd_month": 6.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -41,7 +41,7 @@
   "usd_month": 12.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -56,7 +56,7 @@
   "usd_month": 18.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 9.0
  },
  {
@@ -71,7 +71,7 @@
   "usd_month": 24.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -86,7 +86,7 @@
   "usd_month": 48.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -101,7 +101,7 @@
   "usd_month": 96.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 6.0
  },
  {
@@ -116,7 +116,7 @@
   "usd_month": 42.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -131,7 +131,7 @@
   "usd_month": 84.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -146,7 +146,7 @@
   "usd_month": 168.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -161,7 +161,7 @@
   "usd_month": 336.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -176,7 +176,7 @@
   "usd_month": 672.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -191,7 +191,7 @@
   "usd_month": 1008.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 10.5
  },
  {
@@ -206,7 +206,7 @@
   "usd_month": 63.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -221,7 +221,7 @@
   "usd_month": 126.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -236,7 +236,7 @@
   "usd_month": 252.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -251,7 +251,7 @@
   "usd_month": 504.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -266,7 +266,7 @@
   "usd_month": 1008.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -281,7 +281,7 @@
   "usd_month": 1260.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 7.88
  },
  {
@@ -296,7 +296,7 @@
   "usd_month": 84.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -311,7 +311,7 @@
   "usd_month": 168.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -326,7 +326,7 @@
   "usd_month": 336.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -341,7 +341,7 @@
   "usd_month": 672.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -356,7 +356,7 @@
   "usd_month": 1008.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -371,7 +371,7 @@
   "usd_month": 1344.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 5.25
  },
  {
@@ -386,7 +386,7 @@
   "usd_month": 131.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -401,7 +401,7 @@
   "usd_month": 262.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -416,7 +416,7 @@
   "usd_month": 524.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -431,7 +431,7 @@
   "usd_month": 1048.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -446,7 +446,7 @@
   "usd_month": 1572.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -461,7 +461,7 @@
   "usd_month": 2096.0,
   "tab": "Regular",
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19",
+  "verified": "2026-12-20",
   "usd_per_gb_ram": 8.19
  },
  {
@@ -477,7 +477,7 @@
   "usd_hour": 0.01042,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -492,7 +492,7 @@
   "usd_hour": 0.0119,
   "usd_per_gb_ram": 8.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -507,7 +507,7 @@
   "usd_hour": 0.02083,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -522,7 +522,7 @@
   "usd_hour": 0.02381,
   "usd_per_gb_ram": 8.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -537,7 +537,7 @@
   "usd_hour": 0.03125,
   "usd_per_gb_ram": 10.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -552,7 +552,7 @@
   "usd_hour": 0.03571,
   "usd_per_gb_ram": 12.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -567,7 +567,7 @@
   "usd_hour": 0.04167,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -582,7 +582,7 @@
   "usd_hour": 0.04762,
   "usd_per_gb_ram": 8.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -597,7 +597,7 @@
   "usd_hour": 0.07143,
   "usd_per_gb_ram": 6.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -612,7 +612,7 @@
   "usd_hour": 0.08333,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -627,7 +627,7 @@
   "usd_hour": 0.09524,
   "usd_per_gb_ram": 8.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -642,7 +642,7 @@
   "usd_hour": 0.14286,
   "usd_per_gb_ram": 6.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -657,7 +657,7 @@
   "usd_hour": 0.16667,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -672,7 +672,7 @@
   "usd_hour": 0.19048,
   "usd_per_gb_ram": 8.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -687,7 +687,7 @@
   "usd_hour": 0.28571,
   "usd_per_gb_ram": 6.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -702,7 +702,7 @@
   "usd_hour": 0.01042,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -717,7 +717,7 @@
   "usd_hour": 0.02083,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -732,7 +732,7 @@
   "usd_hour": 0.03125,
   "usd_per_gb_ram": 10.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -747,7 +747,7 @@
   "usd_hour": 0.04167,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -762,7 +762,7 @@
   "usd_hour": 0.0625,
   "usd_per_gb_ram": 5.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -777,7 +777,7 @@
   "usd_hour": 0.08333,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -792,7 +792,7 @@
   "usd_hour": 0.125,
   "usd_per_gb_ram": 5.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -807,7 +807,7 @@
   "usd_hour": 0.16667,
   "usd_per_gb_ram": 7.0,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -822,7 +822,7 @@
   "usd_hour": 0.25,
   "usd_per_gb_ram": 5.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -837,7 +837,7 @@
   "usd_hour": 0.10119,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -852,7 +852,7 @@
   "usd_hour": 0.13482,
   "usd_per_gb_ram": 11.32,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -867,7 +867,7 @@
   "usd_hour": 0.20238,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -882,7 +882,7 @@
   "usd_hour": 0.26935,
   "usd_per_gb_ram": 11.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -897,7 +897,7 @@
   "usd_hour": 0.40476,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -912,7 +912,7 @@
   "usd_hour": 0.53869,
   "usd_per_gb_ram": 11.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -927,7 +927,7 @@
   "usd_hour": 0.80952,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -942,7 +942,7 @@
   "usd_hour": 1.07738,
   "usd_per_gb_ram": 11.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -957,7 +957,7 @@
   "usd_hour": 1.61905,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -972,7 +972,7 @@
   "usd_hour": 2.15476,
   "usd_per_gb_ram": 11.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -987,7 +987,7 @@
   "usd_hour": 2.02381,
   "usd_per_gb_ram": 8.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1002,7 +1002,7 @@
   "usd_hour": 2.69345,
   "usd_per_gb_ram": 11.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1017,7 +1017,7 @@
   "usd_hour": 0.1131,
   "usd_per_gb_ram": 9.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1032,7 +1032,7 @@
   "usd_hour": 0.11756,
   "usd_per_gb_ram": 9.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1047,7 +1047,7 @@
   "usd_hour": 0.1372,
   "usd_per_gb_ram": 11.53,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1062,7 +1062,7 @@
   "usd_hour": 0.2247,
   "usd_per_gb_ram": 9.44,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1077,7 +1077,7 @@
   "usd_hour": 0.23512,
   "usd_per_gb_ram": 9.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1092,7 +1092,7 @@
   "usd_hour": 0.27292,
   "usd_per_gb_ram": 11.46,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1107,7 +1107,7 @@
   "usd_hour": 0.4494,
   "usd_per_gb_ram": 9.44,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1122,7 +1122,7 @@
   "usd_hour": 0.47173,
   "usd_per_gb_ram": 9.91,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1137,7 +1137,7 @@
   "usd_hour": 0.54583,
   "usd_per_gb_ram": 11.46,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1152,7 +1152,7 @@
   "usd_hour": 0.9003,
   "usd_per_gb_ram": 9.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1167,7 +1167,7 @@
   "usd_hour": 0.94345,
   "usd_per_gb_ram": 9.91,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1182,7 +1182,7 @@
   "usd_hour": 1.09315,
   "usd_per_gb_ram": 11.48,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1197,7 +1197,7 @@
   "usd_hour": 1.8006,
   "usd_per_gb_ram": 9.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1212,7 +1212,7 @@
   "usd_hour": 1.8869,
   "usd_per_gb_ram": 9.91,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1227,7 +1227,7 @@
   "usd_hour": 2.18631,
   "usd_per_gb_ram": 11.48,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1242,7 +1242,7 @@
   "usd_hour": 2.6994,
   "usd_per_gb_ram": 9.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1257,7 +1257,7 @@
   "usd_hour": 2.82887,
   "usd_per_gb_ram": 9.9,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1272,7 +1272,7 @@
   "usd_hour": 3.27798,
   "usd_per_gb_ram": 11.47,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1287,7 +1287,7 @@
   "usd_hour": 3.37649,
   "usd_per_gb_ram": 9.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1302,7 +1302,7 @@
   "usd_hour": 3.53869,
   "usd_per_gb_ram": 9.91,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1317,7 +1317,7 @@
   "usd_hour": 4.0997,
   "usd_per_gb_ram": 11.48,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1332,7 +1332,7 @@
   "usd_hour": 0.06994,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1347,7 +1347,7 @@
   "usd_hour": 0.09226,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1362,7 +1362,7 @@
   "usd_hour": 0.13988,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1377,7 +1377,7 @@
   "usd_hour": 0.18452,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1392,7 +1392,7 @@
   "usd_hour": 0.27976,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1407,7 +1407,7 @@
   "usd_hour": 0.36905,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1422,7 +1422,7 @@
   "usd_hour": 0.55952,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1437,7 +1437,7 @@
   "usd_hour": 0.7381,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1452,7 +1452,7 @@
   "usd_hour": 1.11905,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1467,7 +1467,7 @@
   "usd_hour": 1.47619,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1482,7 +1482,7 @@
   "usd_hour": 1.67857,
   "usd_per_gb_ram": 11.75,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1497,7 +1497,7 @@
   "usd_hour": 2.21429,
   "usd_per_gb_ram": 15.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1512,7 +1512,7 @@
   "usd_hour": 0.1622,
   "usd_per_gb_ram": 13.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1527,7 +1527,7 @@
   "usd_hour": 0.18155,
   "usd_per_gb_ram": 15.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1542,7 +1542,7 @@
   "usd_hour": 0.23958,
   "usd_per_gb_ram": 20.12,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1557,7 +1557,7 @@
   "usd_hour": 0.3244,
   "usd_per_gb_ram": 13.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1572,7 +1572,7 @@
   "usd_hour": 0.3631,
   "usd_per_gb_ram": 15.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1587,7 +1587,7 @@
   "usd_hour": 0.47917,
   "usd_per_gb_ram": 20.12,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1602,7 +1602,7 @@
   "usd_hour": 0.6503,
   "usd_per_gb_ram": 13.66,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1617,7 +1617,7 @@
   "usd_hour": 0.72768,
   "usd_per_gb_ram": 15.28,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1632,7 +1632,7 @@
   "usd_hour": 0.95982,
   "usd_per_gb_ram": 20.16,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1647,7 +1647,7 @@
   "usd_hour": 1.3006,
   "usd_per_gb_ram": 13.66,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1662,7 +1662,7 @@
   "usd_hour": 1.45536,
   "usd_per_gb_ram": 15.28,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1677,7 +1677,7 @@
   "usd_hour": 1.91964,
   "usd_per_gb_ram": 20.16,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1692,7 +1692,7 @@
   "usd_hour": 1.9494,
   "usd_per_gb_ram": 13.65,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1707,7 +1707,7 @@
   "usd_hour": 2.18155,
   "usd_per_gb_ram": 15.27,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1722,7 +1722,7 @@
   "usd_hour": 2.87798,
   "usd_per_gb_ram": 20.15,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1737,7 +1737,7 @@
   "usd_hour": 2.43899,
   "usd_per_gb_ram": 13.66,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1752,7 +1752,7 @@
   "usd_hour": 2.72917,
   "usd_per_gb_ram": 15.28,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1767,7 +1767,7 @@
   "usd_hour": 3.5997,
   "usd_per_gb_ram": 20.16,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1782,7 +1782,7 @@
   "usd_hour": 0.15476,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1797,7 +1797,7 @@
   "usd_hour": 0.19494,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1812,7 +1812,7 @@
   "usd_hour": 0.30952,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1827,7 +1827,7 @@
   "usd_hour": 0.38988,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1842,7 +1842,7 @@
   "usd_hour": 0.61905,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1857,7 +1857,7 @@
   "usd_hour": 0.77976,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1872,7 +1872,7 @@
   "usd_hour": 1.2381,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1887,7 +1887,7 @@
   "usd_hour": 1.55952,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1902,7 +1902,7 @@
   "usd_hour": 1.85714,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1917,7 +1917,7 @@
   "usd_hour": 2.33929,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1932,7 +1932,7 @@
   "usd_hour": 2.47619,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1947,7 +1947,7 @@
   "usd_hour": 3.11905,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1962,7 +1962,7 @@
   "usd_hour": 0.14732,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1977,7 +1977,7 @@
   "usd_hour": 0.16369,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -1992,7 +1992,7 @@
   "usd_hour": 0.29464,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2007,7 +2007,7 @@
   "usd_hour": 0.32738,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2022,7 +2022,7 @@
   "usd_hour": 0.58929,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2037,7 +2037,7 @@
   "usd_hour": 0.65476,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2052,7 +2052,7 @@
   "usd_hour": 1.17857,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2067,7 +2067,7 @@
   "usd_hour": 1.30952,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2082,7 +2082,7 @@
   "usd_hour": 1.76786,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2097,7 +2097,7 @@
   "usd_hour": 1.96429,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2112,7 +2112,7 @@
   "usd_hour": 2.35714,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2127,7 +2127,7 @@
   "usd_hour": 2.61905,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2142,7 +2142,7 @@
   "usd_hour": 3.53571,
   "usd_per_gb_ram": 6.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2157,7 +2157,7 @@
   "usd_hour": 3.92857,
   "usd_per_gb_ram": 6.88,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2172,7 +2172,7 @@
   "usd_hour": 0.24256,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2187,7 +2187,7 @@
   "usd_hour": 0.48512,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2202,7 +2202,7 @@
   "usd_hour": 0.97024,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2217,7 +2217,7 @@
   "usd_hour": 1.94048,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2232,7 +2232,7 @@
   "usd_hour": 2.91071,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2247,7 +2247,7 @@
   "usd_hour": 3.88095,
   "usd_per_gb_ram": 10.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2262,7 +2262,7 @@
   "usd_hour": 0.19494,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2277,7 +2277,7 @@
   "usd_hour": 0.20685,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2292,7 +2292,7 @@
   "usd_hour": 0.38988,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2307,7 +2307,7 @@
   "usd_hour": 0.41369,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2322,7 +2322,7 @@
   "usd_hour": 0.77976,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2337,7 +2337,7 @@
   "usd_hour": 0.82738,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2352,7 +2352,7 @@
   "usd_hour": 1.55952,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2367,7 +2367,7 @@
   "usd_hour": 1.65476,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2382,7 +2382,7 @@
   "usd_hour": 2.33929,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2397,7 +2397,7 @@
   "usd_hour": 2.48214,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2412,7 +2412,7 @@
   "usd_hour": 3.11905,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2427,7 +2427,7 @@
   "usd_hour": 3.30952,
   "usd_per_gb_ram": 8.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2442,7 +2442,7 @@
   "usd_hour": 4.67857,
   "usd_per_gb_ram": 8.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2457,7 +2457,7 @@
   "usd_hour": 0.07628,
   "usd_per_gb_ram": 14.19,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2472,7 +2472,7 @@
   "usd_hour": 0.07902,
   "usd_per_gb_ram": 14.7,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2487,7 +2487,7 @@
   "usd_hour": 0.08312,
   "usd_per_gb_ram": 15.46,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2502,7 +2502,7 @@
   "usd_hour": 0.09243,
   "usd_per_gb_ram": 8.6,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2517,7 +2517,7 @@
   "usd_hour": 0.09517,
   "usd_per_gb_ram": 8.85,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2532,7 +2532,7 @@
   "usd_hour": 0.09929,
   "usd_per_gb_ram": 9.23,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2547,7 +2547,7 @@
   "usd_hour": 0.1086,
   "usd_per_gb_ram": 6.73,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2562,7 +2562,7 @@
   "usd_hour": 0.11134,
   "usd_per_gb_ram": 6.9,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2577,7 +2577,7 @@
   "usd_hour": 0.11546,
   "usd_per_gb_ram": 7.16,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2592,7 +2592,7 @@
   "usd_hour": 0.12477,
   "usd_per_gb_ram": 5.8,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2607,7 +2607,7 @@
   "usd_hour": 0.12751,
   "usd_per_gb_ram": 5.93,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2622,7 +2622,7 @@
   "usd_hour": 0.13161,
   "usd_per_gb_ram": 6.12,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2637,7 +2637,7 @@
   "usd_hour": 0.14844,
   "usd_per_gb_ram": 13.8,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2652,7 +2652,7 @@
   "usd_hour": 0.15118,
   "usd_per_gb_ram": 14.06,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2667,7 +2667,7 @@
   "usd_hour": 0.15528,
   "usd_per_gb_ram": 14.44,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2682,7 +2682,7 @@
   "usd_hour": 0.18077,
   "usd_per_gb_ram": 8.41,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2697,7 +2697,7 @@
   "usd_hour": 0.18351,
   "usd_per_gb_ram": 8.53,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2712,7 +2712,7 @@
   "usd_hour": 0.18762,
   "usd_per_gb_ram": 8.72,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2727,7 +2727,7 @@
   "usd_hour": 0.21309,
   "usd_per_gb_ram": 6.61,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2742,7 +2742,7 @@
   "usd_hour": 0.21583,
   "usd_per_gb_ram": 6.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2757,7 +2757,7 @@
   "usd_hour": 0.21995,
   "usd_per_gb_ram": 6.82,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2772,7 +2772,7 @@
   "usd_hour": 0.24543,
   "usd_per_gb_ram": 5.71,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2787,7 +2787,7 @@
   "usd_hour": 0.24816,
   "usd_per_gb_ram": 5.77,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2802,7 +2802,7 @@
   "usd_hour": 0.25227,
   "usd_per_gb_ram": 5.87,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2817,7 +2817,7 @@
   "usd_hour": 0.29277,
   "usd_per_gb_ram": 13.61,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2832,7 +2832,7 @@
   "usd_hour": 0.29551,
   "usd_per_gb_ram": 13.74,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2847,7 +2847,7 @@
   "usd_hour": 0.29962,
   "usd_per_gb_ram": 13.93,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2862,7 +2862,7 @@
   "usd_hour": 0.35742,
   "usd_per_gb_ram": 8.31,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2877,7 +2877,7 @@
   "usd_hour": 0.36016,
   "usd_per_gb_ram": 8.37,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2892,7 +2892,7 @@
   "usd_hour": 0.36427,
   "usd_per_gb_ram": 8.47,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2907,7 +2907,7 @@
   "usd_hour": 0.42208,
   "usd_per_gb_ram": 6.54,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2922,7 +2922,7 @@
   "usd_hour": 0.42483,
   "usd_per_gb_ram": 6.58,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2937,7 +2937,7 @@
   "usd_hour": 0.42894,
   "usd_per_gb_ram": 6.65,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2952,7 +2952,7 @@
   "usd_hour": 0.48673,
   "usd_per_gb_ram": 5.66,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2967,7 +2967,7 @@
   "usd_hour": 0.48948,
   "usd_per_gb_ram": 5.69,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2982,7 +2982,7 @@
   "usd_hour": 0.49359,
   "usd_per_gb_ram": 5.74,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -2997,7 +2997,7 @@
   "usd_hour": 0.58142,
   "usd_per_gb_ram": 13.52,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3012,7 +3012,7 @@
   "usd_hour": 0.58417,
   "usd_per_gb_ram": 13.58,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3027,7 +3027,7 @@
   "usd_hour": 0.58828,
   "usd_per_gb_ram": 13.68,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3042,7 +3042,7 @@
   "usd_hour": 0.71074,
   "usd_per_gb_ram": 8.26,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3057,7 +3057,7 @@
   "usd_hour": 0.71348,
   "usd_per_gb_ram": 8.29,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3072,7 +3072,7 @@
   "usd_hour": 0.71759,
   "usd_per_gb_ram": 8.34,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3087,7 +3087,7 @@
   "usd_hour": 0.84005,
   "usd_per_gb_ram": 6.51,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3102,7 +3102,7 @@
   "usd_hour": 0.8428,
   "usd_per_gb_ram": 6.53,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3117,7 +3117,7 @@
   "usd_hour": 0.84691,
   "usd_per_gb_ram": 6.56,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3132,7 +3132,7 @@
   "usd_hour": 0.96937,
   "usd_per_gb_ram": 5.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3147,7 +3147,7 @@
   "usd_hour": 0.97211,
   "usd_per_gb_ram": 5.65,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3162,7 +3162,7 @@
   "usd_hour": 0.97622,
   "usd_per_gb_ram": 5.67,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3177,7 +3177,7 @@
   "usd_hour": 1.15874,
   "usd_per_gb_ram": 13.47,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3192,7 +3192,7 @@
   "usd_hour": 1.16148,
   "usd_per_gb_ram": 13.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3207,7 +3207,7 @@
   "usd_hour": 1.16559,
   "usd_per_gb_ram": 13.55,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3222,7 +3222,7 @@
   "usd_hour": 1.41737,
   "usd_per_gb_ram": 8.24,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3237,7 +3237,7 @@
   "usd_hour": 1.42011,
   "usd_per_gb_ram": 8.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3252,7 +3252,7 @@
   "usd_hour": 1.42422,
   "usd_per_gb_ram": 8.28,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3267,7 +3267,7 @@
   "usd_hour": 1.67599,
   "usd_per_gb_ram": 6.49,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3282,7 +3282,7 @@
   "usd_hour": 1.67874,
   "usd_per_gb_ram": 6.51,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3297,7 +3297,7 @@
   "usd_hour": 1.68285,
   "usd_per_gb_ram": 6.52,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3312,7 +3312,7 @@
   "usd_hour": 1.93464,
   "usd_per_gb_ram": 5.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3327,7 +3327,7 @@
   "usd_hour": 1.93737,
   "usd_per_gb_ram": 5.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3342,7 +3342,7 @@
   "usd_hour": 1.94148,
   "usd_per_gb_ram": 5.64,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3357,7 +3357,7 @@
   "usd_hour": 1.73606,
   "usd_per_gb_ram": 13.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3372,7 +3372,7 @@
   "usd_hour": 1.73879,
   "usd_per_gb_ram": 13.48,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3387,7 +3387,7 @@
   "usd_hour": 1.7429,
   "usd_per_gb_ram": 13.51,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3402,7 +3402,7 @@
   "usd_hour": 2.12401,
   "usd_per_gb_ram": 8.23,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3417,7 +3417,7 @@
   "usd_hour": 2.12675,
   "usd_per_gb_ram": 8.24,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3432,7 +3432,7 @@
   "usd_hour": 2.13085,
   "usd_per_gb_ram": 8.26,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3447,7 +3447,7 @@
   "usd_hour": 2.51195,
   "usd_per_gb_ram": 6.49,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3462,7 +3462,7 @@
   "usd_hour": 2.51469,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3477,7 +3477,7 @@
   "usd_hour": 2.51879,
   "usd_per_gb_ram": 6.51,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3492,7 +3492,7 @@
   "usd_hour": 2.89989,
   "usd_per_gb_ram": 5.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3507,7 +3507,7 @@
   "usd_hour": 2.90263,
   "usd_per_gb_ram": 5.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3522,7 +3522,7 @@
   "usd_hour": 2.90675,
   "usd_per_gb_ram": 5.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3537,7 +3537,7 @@
   "usd_hour": 2.31337,
   "usd_per_gb_ram": 13.45,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3552,7 +3552,7 @@
   "usd_hour": 2.31612,
   "usd_per_gb_ram": 13.46,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3567,7 +3567,7 @@
   "usd_hour": 2.32022,
   "usd_per_gb_ram": 13.49,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3582,7 +3582,7 @@
   "usd_hour": 2.83063,
   "usd_per_gb_ram": 8.23,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3597,7 +3597,7 @@
   "usd_hour": 2.83337,
   "usd_per_gb_ram": 8.23,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3612,7 +3612,7 @@
   "usd_hour": 2.83749,
   "usd_per_gb_ram": 8.25,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3627,7 +3627,7 @@
   "usd_hour": 3.34789,
   "usd_per_gb_ram": 6.49,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3642,7 +3642,7 @@
   "usd_hour": 3.35063,
   "usd_per_gb_ram": 6.49,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3657,7 +3657,7 @@
   "usd_hour": 3.35474,
   "usd_per_gb_ram": 6.5,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3672,7 +3672,7 @@
   "usd_hour": 3.86515,
   "usd_per_gb_ram": 5.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3687,7 +3687,7 @@
   "usd_hour": 3.86789,
   "usd_per_gb_ram": 5.62,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3702,7 +3702,7 @@
   "usd_hour": 3.872,
   "usd_per_gb_ram": 5.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3717,7 +3717,7 @@
   "usd_hour": 0.02398,
   "usd_per_gb_ram": 17.84,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3732,7 +3732,7 @@
   "usd_hour": 0.02671,
   "usd_per_gb_ram": 19.87,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3747,7 +3747,7 @@
   "usd_hour": 0.03082,
   "usd_per_gb_ram": 22.93,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3762,7 +3762,7 @@
   "usd_hour": 0.02801,
   "usd_per_gb_ram": 10.42,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3777,7 +3777,7 @@
   "usd_hour": 0.03075,
   "usd_per_gb_ram": 11.44,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3792,7 +3792,7 @@
   "usd_hour": 0.03487,
   "usd_per_gb_ram": 12.97,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3807,7 +3807,7 @@
   "usd_hour": 0.03206,
   "usd_per_gb_ram": 7.95,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3822,7 +3822,7 @@
   "usd_hour": 0.0348,
   "usd_per_gb_ram": 8.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3837,7 +3837,7 @@
   "usd_hour": 0.03891,
   "usd_per_gb_ram": 9.65,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3852,7 +3852,7 @@
   "usd_hour": 0.04383,
   "usd_per_gb_ram": 16.3,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3867,7 +3867,7 @@
   "usd_hour": 0.04657,
   "usd_per_gb_ram": 17.32,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3882,7 +3882,7 @@
   "usd_hour": 0.05069,
   "usd_per_gb_ram": 18.86,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3897,7 +3897,7 @@
   "usd_hour": 0.05192,
   "usd_per_gb_ram": 9.66,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3912,7 +3912,7 @@
   "usd_hour": 0.05466,
   "usd_per_gb_ram": 10.17,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3927,7 +3927,7 @@
   "usd_hour": 0.05876,
   "usd_per_gb_ram": 10.93,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3942,7 +3942,7 @@
   "usd_hour": 0.06,
   "usd_per_gb_ram": 7.44,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3957,7 +3957,7 @@
   "usd_hour": 0.06274,
   "usd_per_gb_ram": 7.78,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3972,7 +3972,7 @@
   "usd_hour": 0.06685,
   "usd_per_gb_ram": 8.29,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -3987,7 +3987,7 @@
   "usd_hour": 0.08356,
   "usd_per_gb_ram": 15.54,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4002,7 +4002,7 @@
   "usd_hour": 0.0863,
   "usd_per_gb_ram": 16.05,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4017,7 +4017,7 @@
   "usd_hour": 0.09042,
   "usd_per_gb_ram": 16.82,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4032,7 +4032,7 @@
   "usd_hour": 0.09973,
   "usd_per_gb_ram": 9.28,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4047,7 +4047,7 @@
   "usd_hour": 0.10247,
   "usd_per_gb_ram": 9.53,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4062,7 +4062,7 @@
   "usd_hour": 0.10657,
   "usd_per_gb_ram": 9.91,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4077,7 +4077,7 @@
   "usd_hour": 0.11589,
   "usd_per_gb_ram": 7.18,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4092,7 +4092,7 @@
   "usd_hour": 0.11863,
   "usd_per_gb_ram": 7.36,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4107,7 +4107,7 @@
   "usd_hour": 0.12274,
   "usd_per_gb_ram": 7.61,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4122,7 +4122,7 @@
   "usd_hour": 0.12329,
   "usd_per_gb_ram": 15.29,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4137,7 +4137,7 @@
   "usd_hour": 0.12602,
   "usd_per_gb_ram": 15.63,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4152,7 +4152,7 @@
   "usd_hour": 0.13013,
   "usd_per_gb_ram": 16.14,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4167,7 +4167,7 @@
   "usd_hour": 0.14754,
   "usd_per_gb_ram": 9.15,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4182,7 +4182,7 @@
   "usd_hour": 0.15027,
   "usd_per_gb_ram": 9.32,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4197,7 +4197,7 @@
   "usd_hour": 0.15438,
   "usd_per_gb_ram": 9.57,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4212,7 +4212,7 @@
   "usd_hour": 0.17179,
   "usd_per_gb_ram": 7.1,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4227,7 +4227,7 @@
   "usd_hour": 0.17452,
   "usd_per_gb_ram": 7.21,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4242,7 +4242,7 @@
   "usd_hour": 0.17863,
   "usd_per_gb_ram": 7.38,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4257,7 +4257,7 @@
   "usd_hour": 0.16301,
   "usd_per_gb_ram": 15.16,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4272,7 +4272,7 @@
   "usd_hour": 0.16575,
   "usd_per_gb_ram": 15.41,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4287,7 +4287,7 @@
   "usd_hour": 0.16987,
   "usd_per_gb_ram": 15.8,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4302,7 +4302,7 @@
   "usd_hour": 0.19535,
   "usd_per_gb_ram": 9.08,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4317,7 +4317,7 @@
   "usd_hour": 0.19808,
   "usd_per_gb_ram": 9.21,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4332,7 +4332,7 @@
   "usd_hour": 0.20219,
   "usd_per_gb_ram": 9.4,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4347,7 +4347,7 @@
   "usd_hour": 0.22767,
   "usd_per_gb_ram": 7.06,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4362,7 +4362,7 @@
   "usd_hour": 0.23042,
   "usd_per_gb_ram": 7.14,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  },
  {
   "provider": "DigitalOcean",
@@ -4377,6 +4377,6 @@
   "usd_hour": 0.23452,
   "usd_per_gb_ram": 7.27,
   "source": "https://www.digitalocean.com/pricing/droplets",
-  "verified": "2026-12-19"
+  "verified": "2026-12-20"
  }
 ]
