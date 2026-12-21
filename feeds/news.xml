@@ -21,6 +21,13 @@
 <summary>Free models allow 50 requests/day without credits; adding $10 or more in credits once raises the limit to 1,000/day.</summary>
 </entry>
 <entry>
+<title>OpenAI: Starting in December, Plus, Pro, and Business plans will share a usage allowance across ChatGPT and Codex.</title>
+<link href="https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"/>
+<id>urn:fct:8a267b6866ba4c8c</id>
+<updated>Sat, 19 DeT00:00:00Z</updated>
+<summary>Starting in December, Plus, Pro, and Business plans will share a usage allowance across ChatGPT and Codex.</summary>
+</entry>
+<entry>
 <title>Google Gemini: Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens.</title>
 <link href="https://aistudio.google.com/docs/pricing"/>
 <id>urn:fct:fa5475ebe08c1e55</id>

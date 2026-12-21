@@ -440,7 +440,7 @@
   "card": "no",
   "catch": "New customers only; credit is for the first month after signup.",
   "proof": "we offer our new customers $250 of free credit for the first month you sign up",
-  "checked": "2026-12-18",
+  "checked": "2026-12-21",
   "source": "https://www.civo.com/pricing",
   "card_source": "https://www.civo.com/academy/kubernetes-setup/getting-started-with-civo-platform",
   "card_proof": "Create a free Civo account and get $250 in credit. No credit card required to start.",

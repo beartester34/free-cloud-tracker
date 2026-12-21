@@ -25,6 +25,16 @@
    ]
   },
   {
+   "id": "8a267b6866ba4c8c",
+   "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits",
+   "title": "OpenAI: Starting in December, Plus, Pro, and Business plans will share a usage allowance across ChatGPT and Codex.",
+   "content_text": "Starting in December, Plus, Pro, and Business plans will share a usage allowance across ChatGPT and Codex.",
+   "date_published": "Sat, 19 DeT00:00:00Z",
+   "tags": [
+    "free_tier_changed"
+   ]
+  },
+  {
    "id": "fa5475ebe08c1e55",
    "url": "https://aistudio.google.com/docs/pricing",
    "title": "Google Gemini: Gemini Decision 2 is listed with a free tier and $0.10 per 1M input tokens; it generates zero output tokens.",
