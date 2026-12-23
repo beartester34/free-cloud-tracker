@@ -11,7 +11,7 @@
   "note": "From $4.54/month; Asia-Pacific regions have a 500 GB monthly traffic quota",
   "gpu": false,
   "source": "https://www.ovhcloud.com/en/vps/",
-  "verified": "2026-12-20"
+  "verified": "2026-12-23"
  },
  {
   "provider": "OVHcloud",
@@ -25,7 +25,7 @@
   "note": "From $8.50/month; Asia-Pacific regions have a 1 TB monthly traffic quota",
   "gpu": false,
   "source": "https://www.ovhcloud.com/en/vps/",
-  "verified": "2026-12-20"
+  "verified": "2026-12-23"
  },
  {
   "provider": "OVHcloud",
@@ -39,7 +39,7 @@
   "note": "From $12.32/month; Asia-Pacific regions have a 1 TB monthly traffic quota",
   "gpu": false,
   "source": "https://www.ovhcloud.com/en/vps/",
-  "verified": "2026-12-20"
+  "verified": "2026-12-23"
  },
  {
   "provider": "OVHcloud",
@@ -53,6 +53,6 @@
   "note": "From $23.37/month; Asia-Pacific regions have a 3 TB monthly traffic quota",
   "gpu": false,
   "source": "https://www.ovhcloud.com/en/vps/",
-  "verified": "2026-12-20"
+  "verified": "2026-12-23"
  }
 ]

@@ -14,7 +14,7 @@
   "stock_reserved": "available",
   "note": "Per GPU, per hour, in clusters of 8 to 4,000 GPUs.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  },
  {
   "provider": "Together AI",
@@ -31,7 +31,7 @@
   "stock_reserved": "none",
   "note": "Per GPU, per hour, in clusters of 8 to 4,000 GPUs.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  },
  {
   "provider": "Together AI",
@@ -43,12 +43,12 @@
   "usd_hour": 9.29,
   "preemptible_usd_hour": 4.65,
   "reserved_from_usd_hour": 7.99,
-  "stock_on_demand": "available",
+  "stock_on_demand": "limited",
   "stock_preemptible": "available",
-  "stock_reserved": "available",
+  "stock_reserved": "limited",
   "note": "Per GPU, per hour, in clusters of 8 to 4,000 GPUs.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  },
  {
   "provider": "Together AI",
@@ -65,7 +65,7 @@
   "stock_reserved": "contact",
   "note": "Per GPU, per hour, in clusters of 8 to 4,000 GPUs.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  },
  {
   "provider": "Together AI",
@@ -80,7 +80,7 @@
   "price_unlisted": true,
   "note": "Per GPU, per hour, in clusters of 72 to 4,000 GPUs. Contact sales for pricing.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  },
  {
   "provider": "Together AI",
@@ -95,6 +95,6 @@
   "price_unlisted": true,
   "note": "Per GPU, per hour, in clusters of 72 to 4,000 GPUs. Contact sales for pricing.",
   "source": "https://www.together.ai/gpu-clusters",
-  "verified": "2026-12-22"
+  "verified": "2026-12-23"
  }
 ]
