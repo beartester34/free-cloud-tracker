@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--23-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
+  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--24-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
   <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-748-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
@@ -397,7 +397,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 
 **No free tier found on the official page:** [PlanetScale](https://planetscale.com/pricing), [Heroku](https://www.heroku.com/pricing), [Koyeb](https://www.koyeb.com/pricing).
 
-<sub>All checked 8&nbsp;Dec–23&nbsp;Dec 2026. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
+<sub>All checked 8&nbsp;Dec–24&nbsp;Dec 2026. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
 
 ## VPS prices
 
