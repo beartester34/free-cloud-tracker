@@ -11,7 +11,7 @@
   "note": "24-month term, paid upfront ($155.76 today); renews at $11.99/mo for 24 months",
   "gpu": false,
   "source": "https://www.hostinger.com/vps-hosting",
-  "verified": "2026-12-23",
+  "verified": "2026-12-26",
   "renew_usd_month": 11.99,
   "term_months": 24,
   "locations": [
@@ -22,8 +22,6 @@
    "Mumbai 2",
    "Campinas",
    "Kuala Lumpur",
-   "Manchester",
-   "Mumbai",
    "Phoenix",
    "Singapore"
   ]
@@ -40,7 +38,7 @@
   "note": "24-month term, paid upfront ($215.76 today); renews at $14.99/mo for 24 months",
   "gpu": false,
   "source": "https://www.hostinger.com/vps-hosting",
-  "verified": "2026-12-23",
+  "verified": "2026-12-26",
   "renew_usd_month": 14.99,
   "term_months": 24,
   "locations": [
@@ -51,8 +49,6 @@
    "Mumbai 2",
    "Campinas",
    "Kuala Lumpur",
-   "Manchester",
-   "Mumbai",
    "Phoenix",
    "Singapore"
   ]
@@ -69,7 +65,7 @@
   "note": "24-month term, paid upfront ($311.76 today); renews at $28.99/mo for 24 months",
   "gpu": false,
   "source": "https://www.hostinger.com/vps-hosting",
-  "verified": "2026-12-23",
+  "verified": "2026-12-26",
   "renew_usd_month": 28.99,
   "term_months": 24,
   "locations": [
@@ -80,8 +76,6 @@
    "Mumbai 2",
    "Campinas",
    "Kuala Lumpur",
-   "Manchester",
-   "Mumbai",
    "Phoenix",
    "Singapore"
   ]
@@ -98,7 +92,7 @@
   "note": "24-month term, paid upfront ($623.76 today); renews at $49.99/mo for 24 months",
   "gpu": false,
   "source": "https://www.hostinger.com/vps-hosting",
-  "verified": "2026-12-23",
+  "verified": "2026-12-26",
   "renew_usd_month": 49.99,
   "term_months": 24,
   "locations": [
@@ -109,8 +103,6 @@
    "Mumbai 2",
    "Campinas",
    "Kuala Lumpur",
-   "Manchester",
-   "Mumbai",
    "Phoenix",
    "Singapore"
   ]
