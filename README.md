@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2026--12--31-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
+  <a href="#whats-new"><img src="https://img.shields.io/badge/last%20checked-2027--01--01-ffe600?style=flat-square&labelColor=0b0b0b" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/providers-307-0b0b0b?style=flat-square" alt=""></a>
   <a href="#vps-prices"><img src="https://img.shields.io/badge/VPS%20plans-748-0b0b0b?style=flat-square" alt=""></a>
   <a href="#free-tiers-and-credits"><img src="https://img.shields.io/badge/free%20tiers-290-0b0b0b?style=flat-square" alt=""></a>
@@ -47,10 +47,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 
 | Ends | Provider | What |
 |:--|:--|:--|
-| **31&nbsp;Dec** | [IBM Cloud](https://www.ibm.com/cloud/free) | Promotions listed on IBM's free page end on this date; the Lite products themselves don't |
-| **31&nbsp;Dec** | [Pinecone](https://www.pinecone.io/pricing/) | Doubled embedding-token promotion ends; the Starter plan continues |
-| **31&nbsp;Dec** | [Unkey](https://www.unkey.com/docs/platform/billing/plans) | $5 first-month Compute promotion ends; the free API tier continues |
-| **10&nbsp;Jan&nbsp;2027** | [Val Town](https://www.val.town/pricing) | Val Town is shutting down |
+| **10&nbsp;Jan** | [Val Town](https://www.val.town/pricing) | Val Town is shutting down |
 
 <sub>Add these to your calendar: <a href="https://raw.githubusercontent.com/beartester34/free-cloud-tracker/master/feeds/ending-soon.ics"><code>ending-soon.ics</code></a> (reminds you 3 days before).</sub>
 
@@ -396,7 +393,7 @@ curl -s https://cloud.bearbuilds.dev/data/free.json | jq -r '.items[] | select(.
 
 **No free tier found on the official page:** [PlanetScale](https://planetscale.com/pricing), [Heroku](https://www.heroku.com/pricing), [Koyeb](https://www.koyeb.com/pricing).
 
-<sub>All checked 8&nbsp;Dec–31&nbsp;Dec 2026. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
+<sub>All checked 8&nbsp;Dec–1&nbsp;Jan 2027. Exact dates per row in <a href="data/free/free-tiers.json"><code>free-tiers.json</code></a>.</sub>
 
 ## VPS prices
 
@@ -452,7 +449,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX23` | 2 | 4 GB | 40 GB | 20 TB | **€5.99** <sub>+VAT</sub> | €1.50 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CAX11` | 2 | 4 GB | 40 GB | 20 TB | **€6.49** <sub>+VAT</sub> | €1.62 |
 | **[Hetzner](https://www.hetzner.com/cloud/cost-optimized/)** | `CX33` | 4 | 8 GB | 80 GB | 20 TB | **€8.99** <sub>+VAT</sub> | €1.12 |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2`<br><sub>⚠️ 24-month term, paid upfront ($215.76 today); renews at $14.99/mo for 24 months</sub> | 2 | 8 GB | 100 GB | 8 TB | **$8.99** | $1.12 |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2`<br><sub>⚠️ 24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24 months</sub> | 2 | 8 GB | 100 GB | 8 TB | **$8.79** | $1.10 |
 | **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 4`<br><sub>⚠️ 24-month term, paid upfront ($311.76 today); renews at $28.99/mo for 24 months</sub> | 4 | 16 GB | 200 GB | 16 TB | **$12.99** | $0.81 |
 | **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 8`<br><sub>⚠️ 24-month term, paid upfront ($623.76 today); renews at $49.99/mo for 24 months</sub> | 8 | 32 GB | 400 GB | 32 TB | **$25.99** | $0.81 |
 | **[Hostwinds](https://www.hostwinds.com/vps/unmanaged-linux)** | `Unmanaged SSD Cloud 2` | 1 | 2 GB | 50 GB | 2 TB | **$9.99** | $5.00 |
@@ -508,7 +505,7 @@ Cheapest plan from each provider, cheapest first. Monthly, before tax unless mar
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-4` | 24 GB | $23.37 | **$0.97** | From $23.37/month; Asia-Pacific regions have a 3 TB monthly traffic quota |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-3` | 12 GB | $12.32 | **$1.03** | From $12.32/month; Asia-Pacific regions have a 1 TB monthly traffic quota |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-2` | 8 GB | $8.50 | **$1.06** | From $8.50/month; Asia-Pacific regions have a 1 TB monthly traffic quota |
-| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.99 | **$1.12** | 24-month term, paid upfront ($215.76 today); renews at $14.99/mo for 24 months |
+| **[Hostinger](https://www.hostinger.com/vps-hosting)** | `KVM 2` | 8 GB | $8.79 | **$1.10** | 24-month term, paid upfront ($210.96 today); renews at $14.99/mo for 24 months |
 | **[OVHcloud](https://www.ovhcloud.com/en/vps/)** | `VPS-1` | 4 GB | $4.54 | **$1.14** | From $4.54/month; Asia-Pacific regions have a 500 GB monthly traffic quota |
 | **[InterServer](https://www.interserver.net/vps/)** | `1 Slice` | 2 GB | $3.00 | **$1.50** | — |
 

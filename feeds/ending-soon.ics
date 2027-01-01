@@ -4,53 +4,8 @@ PRODID:-//free-cloud-tracker//ending soon//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Free cloud offers ending
 BEGIN:VEVENT
-UID:ace85cc88225ee0a@free-cloud-tracker
-DTSTAMP:20261231T045530Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:IBM Cloud: ends - Promotions listed on IBM's free page end on this 
- date\; the Lite products themselves don't
-URL:https://www.ibm.com/cloud/free
-DESCRIPTION:Promotions listed on IBM's free page end on this date\; the Lit
- e products themselves don't https://www.ibm.com/cloud/free
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Ends in 3 days
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f40c82c731f9c86d@free-cloud-tracker
-DTSTAMP:20261231T045530Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:Pinecone: ends - Doubled embedding-token promotion ends\; the Start
- er plan continues
-URL:https://www.pinecone.io/pricing/
-DESCRIPTION:Doubled embedding-token promotion ends\; the Starter plan conti
- nues https://www.pinecone.io/pricing/
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Ends in 3 days
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6c6a77370c9e627d@free-cloud-tracker
-DTSTAMP:20261231T045530Z
-DTSTART;VALUE=DATE:20261231
-SUMMARY:Unkey: ends - $5 first-month Compute promotion ends\; the free API 
- tier continues
-URL:https://www.unkey.com/docs/platform/billing/plans
-DESCRIPTION:$5 first-month Compute promotion ends\; the free API tier conti
- nues https://www.unkey.com/docs/platform/billing/plans
-BEGIN:VALARM
-TRIGGER:-P3D
-ACTION:DISPLAY
-DESCRIPTION:Ends in 3 days
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fe75674f16c5f6a8@free-cloud-tracker
-DTSTAMP:20261231T045530Z
+DTSTAMP:20270101T045116Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:Val Town: ends - Val Town is shutting down
 URL:https://www.val.town/pricing
